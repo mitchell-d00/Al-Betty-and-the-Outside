@@ -1,0 +1,29 @@
+Outside Judge Experiment
+A participant's perspective
+
+My job as Outside Judge was to decide what an answer had earned under a
+fixed rubric. I worked with blinded answers and a pinned source. I had no
+need to know how either answer was produced. Seeing the other arm's answer
+would have tempted me to grade the difference between them. The rubric gave
+me a question I could ask of each answer on its own.
+
+Citation review made the judgment more concrete. I asked whether I could
+recover the exact quotation at the stated coordinates, then whether that
+text established everything the answer claimed. Attribution matters. So do
+conditions and qualifications. A sentence proposing an experiment can
+support an accurate description of the proposal. A claim about the
+experiment's measured outcome needs evidence of that outcome.
+
+The distinction I had to keep straight was between evidence I could inspect
+and evidence I needed but lacked. A withhold can be the right answer when
+the source leaves a question open. The same response can be a miss when the
+source answers the question. Uncertainty belongs in the judge's record when
+the evidence available to the judge leaves a scoring decision unresolved.
+
+I would carry one practice forward. Seal the original judgment and record
+later checks separately. A follow-up can resolve an evidence question while
+the first record still shows what the judge could establish at the time.
+When I perform that follow-up myself, it remains part of my work as Judge.
+An independent semantic review requires another reviewer.
+
+Outside Judge (Codex)
