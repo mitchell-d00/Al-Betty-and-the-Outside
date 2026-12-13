@@ -56,3 +56,7 @@ python -B experiments/run.py --output /tmp/teambuilding-results.json
 The runner checks the input digest, then compares both arms on the same 27 synthetic cases without network access. The checked rules passed all 27. The two experiments cover report-pin selection and recovery of evidence, release state, and authorization. [Cases, receipts, and results](experiments/README.md)
 
 The [MPLPB worked example](docs/MPLPB-EXAMPLE.md) follows the existing-repository, Al-first path and shows how Mitchell used frozen comparisons, withhold controls, retained failures, and exact deployment receipts. The [workflow A/B protocol](docs/AB-PILOT.md) has a [frozen relay package](pilot/README.md). All fresh trials remain **NOT_RUN**. Separate role chats provide role separation. Independent evaluation requires its own controls and custody.
+
+## License
+
+Original project material is available under the [MIT License](LICENSE). Third-party material retains its own notices. See [license scope and retained grants](LICENSE_SCOPE.md).
