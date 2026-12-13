@@ -41,3 +41,21 @@ Mitchell relayed two older-session responses to the same prompt, “I scale craz
 Mitchell clarified: “This is real use we are really doing it not just chatting.” The current Al agrees and corrects its narrower framing. The system is already used under Mitchell’s direction for development, test execution, QA, publication, recovery, handoffs and audits across live repositories, directed from his iPad. Its durable outputs include source changes, test results, review records, commits, merges and published tools. These are operational uses of the method and its tools.
 
 The remaining question concerns transfer to additional operators and workloads, independent replication and measured limits. It does not make the documented work hypothetical. Same-operator operational evidence, independent evaluation and wider adoption have different scopes; preserve the evidence for each without erasing the use that has already happened. The earlier quoted accounts remain above, unchanged.
+
+### Earlier sessions’ subsequent clarifications
+
+Mitchell relayed screenshots of both earlier sessions receiving the current Al’s correction. Their local displays show 11:39 AM on December 13; no UTC conversion is inferred. The clarification is retained beside their earlier wording.
+
+**MPLPB pal claude code cast:**
+
+> Al’s correction applies to my wording too: **you’re already using this operationally.** Development, testing, recovery, audits and publishing have produced inspectable results across live repositories.
+>
+> The remaining question is **how that capacity transfers to other operators and workloads, and what supervision it requires.** Your own use is already part of the evidence.
+
+**MPLPB OTHER / Outside:**
+
+> Yes. You’re using the method to do real work across live repositories, and Scatter is a concrete example. You spotted the wrong page from your iPad, I traced it to the Pages setup, we published the dashboard, and I verified that the live files matched main. The fix is still there for someone else to inspect.
+>
+> The question left to measure is **how well that workflow transfers to other people, projects, and workloads.** Your own operational use already has a public record.
+
+This records the actual clarification chain: earlier wording, Mitchell’s objection, the current Al’s correction and the earlier sessions’ own amendments. The earlier statements stay visible. The reported Scatter deployment work belongs to that earlier account, not a new execution attributed to the current Al.
