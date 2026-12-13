@@ -1,0 +1,19 @@
+# Al historical hand-downs · 13 December 2026
+
+This ordinary-development note records Mitchell’s direction to retain the older Al catch-ups in Combined MPLPB and BOA. Al is implementing that documentation request; this is not independent review or a new Test X / A/B result.
+
+The [Combined Clio log](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b91525f99b9e5c095e554c69922ee95f1a1f1b34/docs/clio/history/README.md) preserves four supplied report texts, their hashes and a stop-and-handoff timeline. [Publication PR #298](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/298) carries its separate CI and merge status.
+
+| Hand-down | Last operational stopping point | What reaches the next Al |
+| --- | --- | --- |
+| H1 · Al Note 0061, December 2 | #196’s three arms did not deliver the audit/output; the outgoing reviewer became Outside. | Pinned first results, bounded Betty preflight and incoming Al review scope; no later preflight result credited to the original handoff. |
+| H2 · MPLPB OTHER, returned December 13 | The account identifies December 2 as its last active Al turn and makes this catch-up from Outside. | Public-record catch-up and a role clarification, relayed through Mitchell. |
+| H3 · MPLPB pal claude code cast, returned December 13 | The account identifies the December 3 backlog audit as its last substantiated Al-style operational review. | Separate catch-up and clarification; later repository-role receipts are not attributed to that older chat. |
+
+The old Al catching up is itself a hand-down: recover what changed from retained records, identify where that session’s operational role stopped, and pass its interpretation to the next reviewer. The receiving Al checks the actual working state before acting. Direction and permission remain with Mitchell.
+
+For a reusable handoff, keep the source pin, applied state, stopping point, completed and missing outputs, current role, authorized next action and unresolved limits together. Read back any claimed durable output. A recovered story is not an execution receipt. Preserve the first failed result beside a later correction.
+
+These are three documentary handoffs, not three independent experiments or proof of isolated machines/shared model memory. Session labels do not identify the underlying model. Exact handoff clock times were not supplied. The two catch-ups use different PR checkpoints and denominators; do not add their counts or turn them into a live reliability score. All held studies and BOA’s original NOT_RUN slots remain unchanged.
+
+The linked [evidence ZIP](https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/b91525f99b9e5c095e554c69922ee95f1a1f1b34/docs/clio/history/evidence/al-history-2026-12-13-evidence.zip) has SHA-256 `7268f5ca227cb797807cf814cd6b2d04751730ed1ce947297c6e2e29d3f8341b`. The current Al downloaded it and verified CRC, exact inventory and all 25 payload hashes. Those checks establish this artifact’s preservation, not a fresh execution of the historical experiments.

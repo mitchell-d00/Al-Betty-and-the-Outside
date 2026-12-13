@@ -60,3 +60,7 @@ The [MPLPB worked example](docs/MPLPB-EXAMPLE.md) follows the existing-repositor
 ## License
 
 Original project material is available under the [MIT License](LICENSE). Third-party material retains its own notices. See [license scope and retained grants](LICENSE_SCOPE.md).
+
+## Historical hand-downs
+
+Ordinary developers and post-submission readers can inspect [the December 13 Al stop-and-handoff log](docs/history/2026-12-13-al-hand-downs.md). It preserves earlier Al catch-ups as dated records; it launches no participant trial.
