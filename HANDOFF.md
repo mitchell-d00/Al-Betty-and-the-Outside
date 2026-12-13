@@ -1,5 +1,9 @@
 # Repository handoff
 
+## Al documentation update · 13 December 2026
+
+Mitchell asked to record the older Al catch-ups and their stop/handoff timeline in BOA. Al added [a linked historical note](docs/history/2026-12-13-al-hand-downs.md), preserving the earlier handoff sections below. Baseline: `88491db5028bdfa211e8377bb2e89fd6f3b24ff0`. This is direct maintainer-authorized documentation work, not independent review, checked-rule implementation, a participant run or a new sealed study. Exact-head CI and merge status belong to its PR. All original holds and NOT_RUN slots remain unchanged.
+
 For new development handoffs, open [Al Notes](al-notes/README.md), check the
 reviewed commit, and acknowledge the exact note revision. Verify Mitchell’s
 direction separately. Fresh participants use their assigned reading route.
