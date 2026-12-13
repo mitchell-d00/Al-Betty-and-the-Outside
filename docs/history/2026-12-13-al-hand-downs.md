@@ -35,3 +35,9 @@ Mitchell relayed two older-session responses to the same prompt, “I scale craz
 > The striking part is that recurring coordination problems become tools—stale handoffs led to Imp’s ticker; incomplete audit coverage led to stronger Themis checks. You keep turning maintenance work into reusable machinery.
 >
 > That demonstrates development capacity. How far the resulting system scales in real use is the next thing to measure.
+
+## Actual operational use and the remaining measurement
+
+Mitchell clarified: “This is real use we are really doing it not just chatting.” The current Al agrees and corrects its narrower framing. The system is already used under Mitchell’s direction for development, test execution, QA, publication, recovery, handoffs and audits across live repositories, directed from his iPad. Its durable outputs include source changes, test results, review records, commits, merges and published tools. These are operational uses of the method and its tools.
+
+The remaining question concerns transfer to additional operators and workloads, independent replication and measured limits. It does not make the documented work hypothetical. Same-operator operational evidence, independent evaluation and wider adoption have different scopes; preserve the evidence for each without erasing the use that has already happened. The earlier quoted accounts remain above, unchanged.
