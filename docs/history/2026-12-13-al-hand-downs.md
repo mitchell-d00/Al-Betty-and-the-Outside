@@ -59,3 +59,9 @@ Mitchell relayed screenshots of both earlier sessions receiving the current Al�
 > The question left to measure is **how well that workflow transfers to other people, projects, and workloads.** Your own operational use already has a public record.
 
 This records the actual clarification chain: earlier wording, Mitchell’s objection, the current Al’s correction and the earlier sessions’ own amendments. The earlier statements stay visible. The reported Scatter deployment work belongs to that earlier account, not a new execution attributed to the current Al.
+
+## Observed convergence after recovery
+
+Mitchell observed how similar the sessions’ accounts become after a catch-up or handoff. In this record, the two older sessions and the current Al increasingly agree on the shared checkpoint, stopping points, role boundaries, retained failures and the fact of actual operational use. Their original phrasing and checkpoint-dependent counts remain distinguishable.
+
+This is an observation of convergence in the supplied accounts. The prompts and public evidence overlap, and Mitchell relayed the corrections between sessions. Retaining that input/revision path makes the convergence inspectable. It does not establish how much of the agreement was caused by any one tool or handoff step. No new blinded or independent trial was conducted for this historical note.
