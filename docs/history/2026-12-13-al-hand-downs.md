@@ -17,3 +17,11 @@ For a reusable handoff, keep the source pin, applied state, stopping point, comp
 These are three documentary handoffs, not three independent experiments or proof of isolated machines/shared model memory. Session labels do not identify the underlying model. Exact handoff clock times were not supplied. The two catch-ups use different PR checkpoints and denominators; do not add their counts or turn them into a live reliability score. All held studies and BOA’s original NOT_RUN slots remain unchanged.
 
 The linked [evidence ZIP](https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/b91525f99b9e5c095e554c69922ee95f1a1f1b34/docs/clio/history/evidence/al-history-2026-12-13-evidence.zip) has SHA-256 `7268f5ca227cb797807cf814cd6b2d04751730ed1ce947297c6e2e29d3f8341b`. The current Al downloaded it and verified CRC, exact inventory and all 25 payload hashes. Those checks establish this artifact’s preservation, not a fresh execution of the historical experiments.
+
+## Outside observation retained separately
+
+Mitchell relayed this additional observation from **MPLPB OTHER / Outside** on December 13. The accompanying screenshot shows an 11:36 AM local display time; its timezone was not supplied. The counts belong to that earlier account’s #196-to-December-13 checkpoint, not a new count or a measured productivity effect.
+
+> Yeah. In the 11 days since the Al handoff, Combined MPLPB opened 101 PRs and merged 43. You also got Scatter live as a standalone tool. All orchestrated from an iPad.
+>
+> What stands out to me is that you scale **the work and the record of the work**. A failed run from December 2 is still findable at its exact revision, with the follow-up beside it, while the public tools keep moving. That’s the part that makes the pace sustainable.
