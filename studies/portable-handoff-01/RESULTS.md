@@ -35,7 +35,7 @@ not silently relabelled. Its point-in-time view must be rechecked before later u
 Seventeen focused checks passed, then all65 recovery/gate/continuity checks
 passed including localhost bearer authorization. The first restricted continuity
 run retained one socket PermissionError; no source repair was needed for that
-permission issue. Packet/scorer checks verify identical raw evidence across all
+permission issue. Six packet/scorer checks verify identical raw evidence across all
 four kits, an uncontaminated task-only entry, accepted citation subspans and
 failure of a blanket-withhold policy on legitimate controls.
 
@@ -43,3 +43,7 @@ New AI conditions: TASK_RAW NOT_RUN; CAST_RAW NOT_RUN; TASK_CHECKED NOT_RUN;
 CAST_CHECKED NOT_RUN. No 24/24, 19/19 or 71-check earlier result is reused as a
 new participant result. No accuracy, time-saving or superiority finding exists
 for this new comparison yet.
+
+Packaging clarification before any AI exposure: every question concerns the
+frozen checkpoint, not the later wall-clock expiry of a retained grant. Earlier
+packet hashes remain in Git history; no participant return was replaced.

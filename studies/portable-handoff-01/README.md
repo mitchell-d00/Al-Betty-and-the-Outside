@@ -20,7 +20,7 @@ control and interpretation: ordinary task-only help (§8), status distinctions
 | [CAST_CHECKED](participant-kits/CAST_CHECKED.zip) | 3 | Same originals and checked view, public workflow |
 
 The raw task-only control gets no Cast prompt or extra evidence-discipline
-instruction. Every arm has the same task, file facts and capabilities. These
+instruction. Every arm has the same task, file facts and capabilities. The questions concern the recorded checkpoint, not later wall-clock expiry. These
 are MPLPB-produced records: their native structure is shared evidence, not a
 method removed from the control. Thus this tests recovery/interpretation of
 those records, not whether MPLPB is necessary to produce them. The checked
