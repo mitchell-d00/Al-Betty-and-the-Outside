@@ -58,5 +58,13 @@
       "prior_turn_evidence": "docs/testing/notes/prior-turn-and-error-evidence.md",
       "prior_turn_evidence_sha256": "bcb085bf8860c34d838cf3a11c48cd9d5f4b1b71b5cd2c9c197c9234301d6f36"
     }
-  ]
+  ],
+  "consolidation": {
+    "path": "docs/research/evidence-consolidation/README.md",
+    "claims": "docs/research/evidence-consolidation/claims.json",
+    "timeline_start": "2026-10-28",
+    "timeline_end": "2026-12-21",
+    "snapshot_cutoff_utc": "2026-12-21T16:30:59Z",
+    "disposition": "Existing evidence mapped; no new participant, native or timing experiment commissioned"
+  }
 }

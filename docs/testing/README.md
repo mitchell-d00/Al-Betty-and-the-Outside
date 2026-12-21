@@ -10,6 +10,14 @@ start that history over or claim that the Cast was first used today.
 | [Combined MPLPB / Nabu](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages) | Canonical native gates, source fixtures, work store and retained execution evidence. |
 | [B-Tests](https://github.com/mitchell-d00/B-Tests) | Separately scoped comparisons, benchmarks and research protocols. |
 
+## Consolidated evidence and operating timeline
+
+[Current claim map](../research/evidence-consolidation/README.md) links existing
+results to their supported conclusions and remaining questions. The [timeline](../research/evidence-consolidation/TIMELINE.md)
+covers 28 October–21 December 2026, with retained public query metadata and an
+offline interactive page. This is a retrospective synthesis, not another study.
+Choose an unresolved claim from the map before designing any new run.
+
 ## Existing turn evidence comes first
 
 [Prior turn and error evidence](notes/prior-turn-and-error-evidence.md) recovers
@@ -26,9 +34,8 @@ eight fixed families reused across four configurations,32 dependent final case
 outcomes,12 actual stage returns including4 initial blockers. All arms already
 had MPLPB-produced records. This compares repeated review/summary additions
 on that foundation, not MPLPB against an untreated ordinary workflow. MPLPB
-supplies continuity; the Cast organizes turns. A separate turn-management test
-with distinct jobs and changing artifacts is the next direction, not yet designed
-or run. Original grades, first failures and recovery outcomes are unchanged.
+supplies continuity; the Cast organizes turns. Earlier source-changing turns are already documented below. Any additional
+turn comparison first needs a specific unresolved contrast from the claim map. Original grades, first failures and recovery outcomes are unchanged.
 
 ## Current follow-up assessment
 

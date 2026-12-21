@@ -1,3 +1,31 @@
+# Evidence consolidation and observed-use timeline — 21 December 2026
+
+Mitchell requested consolidation before another test, then set the timeline to
+“Do from Oct 28th 2026 till today”. The canonical map is
+[docs/research/evidence-consolidation/README.md](docs/research/evidence-consolidation/README.md).
+It reuses The Package architecture map and the v4 ledger, links 21 scoped claims
+to pinned sources, and identifies seven specific unanswered questions. Prior
+source-changing turns, actual error findings and completed recovery remain
+completed. MPLPB carries continuity; Cast organizes responsibilities and turns.
+No new participant, native or timing experiment was run for this consolidation.
+
+Public metadata window: 28 October–21 December 2026, cutoff 16:30:59 UTC:
+421 PRs opened across 53 repositories, 300 merged, 110 closed unmerged and 11
+open in the created cohort; creation/merge events on 44 of 55 UTC dates. The
+merged-search index returned 299; direct PR277 confirms the unmatched merge.
+Raw normalized query pages and that reconciliation are retained. These are PR
+and publication-cadence observations, not unique features, active hours,
+sole-authorship certification or measured causal productivity gains.
+
+Public package contains our synthesis, public metadata and source hashes; no
+private participant returns/chats or held pilot material. Static data/source,
+archive and JavaScript checks qualify the artifact, not a new scientific run.
+Current publication remains a draft; no merge or deployment authorized here.
+Next owner: Mitchell and Al, to select one unresolved claim using the existing
+record before commissioning additional work.
+
+---
+
 # Prior turn/error evidence recovered — current next-step correction
 
 Mitchell: “We did that in past”. Recovered B-Tests source

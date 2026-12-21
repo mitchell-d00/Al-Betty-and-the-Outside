@@ -21,6 +21,10 @@ Its public self-administered results are separate from the sealed A/B study.
 
 <!-- end: participant entry -->
 
+[Evidence consolidation and public activity timeline](docs/research/evidence-consolidation/README.md)
+(28 October–21 December 2026): working components, existing tests, retained
+limitations and specific unanswered questions. Post-submission research material.
+
 [Papers, current governance prompt and pinned repository snapshot](papers/README.md)
 are post-submission research material. An Anna should leave them unopened until
 closing the first Test X response.
