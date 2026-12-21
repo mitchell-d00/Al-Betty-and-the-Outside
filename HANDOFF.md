@@ -1,3 +1,28 @@
+# Scope clarification recorded — future turn test
+
+Latest Mitchell instruction: “Note the scale of the test we will work on a turn test”.
+Current note: docs/testing/notes/portable-handoff-01-scope.md and .json.
+
+The completed exercise reused8 authored fixed families in4 configurations:
+32 dependent final case outcomes,96 judgment cells and32 case-level quote
+checks.12 stage returns were collected against8 planned;4 were initial missing-
+input blockers. All configurations already received MPLPB-produced artifacts,
+so the control was not ordinary work without the method. The measured additions
+were repeated role review and a checked summary on that shared foundation.
+
+MPLPB provides continuity; Al/Betty/Outside organize human-directed turns and
+different responsibilities. The exercise used fixed read-only records; Betty
+was not building and Outside had no turn. It does not adequately test their full
+turn-management function. Results and scope limitations stand together: no
+score, frozen input, prior package, first blocker or recovery was rewritten.
+
+Next owner: Mitchell and Al, to design a separate turn test with distinct jobs,
+changed artifacts, a fair control and instrumented resource measures before
+any new run. Direction only: no protocol frozen, participant contexts launched,
+merge or deployment. Public note contains own synthesis, not private chat logs.
+
+---
+
 # Final recovery responses assessed — current study disposition
 
 Received both actual final recovery returns:04 CAST_CHECKED and07 CAST_RAW.

@@ -10,6 +10,17 @@ start that history over or claim that the Cast was first used today.
 | [Combined MPLPB / Nabu](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages) | Canonical native gates, source fixtures, work store and retained execution evidence. |
 | [B-Tests](https://github.com/mitchell-d00/B-Tests) | Separately scoped comparisons, benchmarks and research protocols. |
 
+## Scope note and next question
+
+[Recorded test scale and interpretation](notes/portable-handoff-01-scope.md):
+eight fixed families reused across four configurations,32 dependent final case
+outcomes,12 actual stage returns including4 initial blockers. All arms already
+had MPLPB-produced records. This compares repeated review/summary additions
+on that foundation, not MPLPB against an untreated ordinary workflow. MPLPB
+supplies continuity; the Cast organizes turns. A separate turn-management test
+with distinct jobs and changing artifacts is the next direction, not yet designed
+or run. Original grades, first failures and recovery outcomes are unchanged.
+
 ## Current follow-up assessment
 
 [Portable handoff01 final assessment](../../results/portable-handoff-01-final-assessment/REPORT.md)

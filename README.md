@@ -90,3 +90,8 @@ Cast-final accuracy score or added checked-view accuracy benefit is established.
 — all four available finals agree on all eight cases; recovered Cast handoffs
 carry original predecessors and failures. First blockers and reported budget
 breaches remain; no added accuracy benefit was observed on these cases.
+
+[Scope of the completed snapshot-review test](docs/testing/notes/portable-handoff-01-scope.md):
+eight fixed families across four configurations with MPLPB records shared.
+Continuity and Cast turn responsibilities are separate; a turn-management test
+with evolving artifacts is future work, not a completed result.

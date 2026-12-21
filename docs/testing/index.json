@@ -51,7 +51,10 @@
       "completed_recovery_final_stages": [
         4,
         7
-      ]
+      ],
+      "scope_clarification": "docs/testing/notes/portable-handoff-01-scope.md",
+      "scope_clarification_sha256": "5b0c283d895646e44a7f888c3c31249155dc73817eac70d0a6c34cab6287dbdb",
+      "next_study": "Turn management with distinct jobs/evolving artifacts; not designed or run"
     }
   ]
 }
