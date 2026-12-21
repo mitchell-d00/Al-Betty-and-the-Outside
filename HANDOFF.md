@@ -1,3 +1,26 @@
+# Verified merges, completed cleanup and same-chat continuity record
+
+Mitchell authorized merge followed by deep cleanup, suggested using old PR
+consolidation to find duplicate workspaces, and requested counts for each path.
+Combined 307 / Cast 12 / B-Tests 29 are merged and main entries verified. Four duplicate
+worktrees tied to exact published merged heads were removed without force after
+tracked-byte, ignored-data and process checks. All branches/extra retention refs,
+unique/modified/private/held work and installed native runtimes remain. Observed
+free space increased 3,901,771,776 bytes. Full local count comparison covers 869 paths;
+public approved summary is docs/testing/workspace-continuity-20261221/.
+
+Mitchell identifies 3–4 pressure/recovery episodes in this continuing chat and
+explains continuing Al/Betty chats and reassignment of earlier Al to Outside/Pal.
+The record preserves role lineage and available context/files together; it is
+live operational stress/recovery, not a fresh-context or matched causal trial.
+Betty’s supplied ZIP passed CRC/five hashes; its Al 0089 audit matches public
+source. Older detailed deletion/space figures remain unmeasured. Raw private
+input/screenshots are not republished. No previous score/context declaration,
+pilot slot or frozen result changed. Next owner: Mitchell and Al; review the
+completed record and preserve its exact pins before any further experiment.
+
+---
+
 # Native round02 completed — subsequent merge/cleanup direction
 
 Mitchell authorized feasible work while AFK and asked that prior cleanup be

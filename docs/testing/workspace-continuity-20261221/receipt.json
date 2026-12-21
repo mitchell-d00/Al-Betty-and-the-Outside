@@ -1,0 +1,173 @@
+{
+  "schema": "workspace-continuity-cleanup-receipt-v1",
+  "date": "2026-12-21",
+  "kind": "Live same-conversation operational observation; no new AI participant experiment",
+  "merges_before_cleanup": {
+    "Combined": {
+      "merged": true,
+      "main_entry_verified": true,
+      "pr": 307,
+      "expected_head": "d1ad1557a2d665a2870289c092582b1dff9b756c",
+      "merge_commit": "3fd43f03133ceb9a384c39c4e5a93a6bace3d31c",
+      "exact_head_checks_passed": 16
+    },
+    "Cast": {
+      "merged": true,
+      "main_entry_verified": true,
+      "pr": 12,
+      "expected_head": "db1ca1734044ee1dc0a9a35310d4f4a886b19ec6",
+      "merge_commit": "8afe0e71f3151113b3f278b5af6d152bef0a9431",
+      "exact_head_checks_passed": 2
+    },
+    "B-Tests": {
+      "merged": true,
+      "main_entry_verified": true,
+      "pr": 29,
+      "expected_head": "143936c5c3baaed03e2a7884d750642864616c28",
+      "merge_commit": "d7d068a17c922d30b32bbfdae41bcc8cbb1a3628",
+      "exact_head_checks_passed": 5
+    }
+  },
+  "per_removed_workspace": [
+    {
+      "path": "/workspace/betty-casting-9b-01",
+      "files_before": 78687,
+      "files_after": 0,
+      "logical_bytes_before": 3434550571,
+      "logical_bytes_after": 0,
+      "tracked_files_byte_verified": 78686,
+      "explicit_sparse_paths_absent": 0,
+      "retained_commit": "deed495027bf024ee6b6a18606d17e0d4a4fa4e9",
+      "retained_ref": "refs/retained-workspace/20261221/betty-casting-9b-01",
+      "merged_pr": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/271",
+      "status": "removed_verified_duplicate_worktree"
+    },
+    {
+      "path": "/workspace/combined-oneowner-product-route-20261215",
+      "files_before": 79500,
+      "files_after": 0,
+      "logical_bytes_before": 3696194638,
+      "logical_bytes_after": 0,
+      "tracked_files_byte_verified": 79497,
+      "explicit_sparse_paths_absent": 0,
+      "retained_commit": "4509476994ffc49f717bd4d1d691a8a99c5746b2",
+      "retained_ref": "refs/retained-workspace/20261221/combined-oneowner-product-route-20261215",
+      "merged_pr": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/302",
+      "status": "removed_verified_duplicate_worktree"
+    },
+    {
+      "path": "/workspace/mplpb-argus-setting",
+      "files_before": 1491,
+      "files_after": 0,
+      "logical_bytes_before": 36295888,
+      "logical_bytes_after": 0,
+      "tracked_files_byte_verified": 1365,
+      "explicit_sparse_paths_absent": 78160,
+      "retained_commit": "35af2098eaab06f12b694fe55de0cc5d87c261b8",
+      "retained_ref": "refs/retained-workspace/20261221/mplpb-argus-setting",
+      "merged_pr": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/304",
+      "status": "removed_verified_duplicate_worktree"
+    },
+    {
+      "path": "/workspace/package-combined-20261219",
+      "files_before": 1817,
+      "files_after": 0,
+      "logical_bytes_before": 131428861,
+      "logical_bytes_after": 0,
+      "tracked_files_byte_verified": 1809,
+      "explicit_sparse_paths_absent": 77718,
+      "retained_commit": "2c9f8745fcf342aa9a8e87ee3fcce4345a1c4442",
+      "retained_ref": "refs/retained-workspace/20261221/package-combined-20261219",
+      "merged_pr": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/305",
+      "status": "removed_verified_duplicate_worktree"
+    }
+  ],
+  "free_bytes_before": 66707456,
+  "free_bytes_after": 3968479232,
+  "observed_free_space_increase_bytes": 3901771776,
+  "count_coverage": {
+    "workspace_paths_in_full_before_after_union": 869,
+    "before_window": [
+      "2026-12-21T17:54:07.203191+00:00",
+      "2026-12-21T17:54:31.061183+00:00"
+    ],
+    "after_window": [
+      "2026-12-21T18:13:36.655479+00:00",
+      "2026-12-21T18:13:55.035071+00:00"
+    ],
+    "full_private_csv_sha256": "2bff80effd548ba8482c8314e42a2c6001c51a1bde5869e3ec807b722b526938",
+    "full_census_publication": "Retained in operator workspace; private directory/status details are not copied into this public receipt",
+    "scope": "Immediate workspace paths, recursively counted; no symlink traversal, excluded environment internals, non-atomic observation; logical path bytes differ from volume free space"
+  },
+  "preservation": {
+    "unique_local_data_removed": false,
+    "branches_deleted": false,
+    "shared_git_object_store_retained": true,
+    "original_failures_and_grades_unchanged": true,
+    "private_and_held_material_unpublished": true,
+    "installed_python_runtimes_verified_after": [
+      "3.8.20",
+      "3.10.22",
+      "3.12.14"
+    ],
+    "native_saved_outcomes_verified_after": true
+  },
+  "continuity": {
+    "kind": "Live operational continuity observation",
+    "date": "2026-12-21",
+    "one_continuing_conversation": true,
+    "operator_identifies_recovery_episode_count_range": [
+      3,
+      4
+    ],
+    "documented_sources": [
+      "Earlier extraction cleanup directly recorded in this chat",
+      "Retained duplicate-object cleanup receipt (2232 objects)",
+      "Current workspace pressure, cache/duplicate recovery and continued native testing/publication"
+    ],
+    "count_caveat": "Episodes are operator-identified groups, not an exhaustive independent count of every command or cache removal",
+    "available_continuity_inputs": [
+      "Earlier conversation/context/continuity summary",
+      "MPLPB and research artifacts",
+      "Git source, archived results and custody records"
+    ],
+    "observed_result": "Continued changed-artifact work with tested records preserved",
+    "model_context_reset_claimed": false,
+    "separate_context_versus_record_causal_contribution_measured": false,
+    "not_a_fresh_chat_recovery_test": true,
+    "role_lineage": {
+      "operator_description": "Continuing Al and Betty chats; earlier Al chats can be reassigned as Outside/Pal while retaining histories",
+      "screenshot_observation": "Named ongoing conversations visible in the supplied application sidebar",
+      "history_basis": "Role reassignment history supplied by Mitchell; screenshot is not a complete transcript or provider identity attestation",
+      "new_role_implies_new_context": false,
+      "controlled_study_history": "Do not retroactively change frozen study context/exposure declarations; ordinary-use lineage is recorded separately",
+      "screenshot_republished": false
+    },
+    "team_history_extension": {
+      "operator_report": "Betty also cleaned her workspace earlier",
+      "attribution": "Betty, not this Al episode",
+      "receipt_status": "Locating any retained public/approved metadata; no private conversation opened",
+      "scope": "Continuing team operational history; preserve separate chat/role attribution"
+    }
+  },
+  "betty_packet_review": {
+    "received_zip_sha256": "f0e1db9435d647f18be969df45c9a22c467716e501389bc602348f309ca9fe83",
+    "crc_verified": true,
+    "five_member_hashes_verified": true,
+    "published_source_archive_sha256": "d2ab5703f2bc89a9b41cb4ba5eb79d17dc47e4908bbeb969ea01260a6878361d",
+    "published_audit_member_exact_match": true,
+    "audit_member_sha256": "e31c3e8d8e3696de7bfaaa785851fe6a084c94ce8f6c569dcfbf8aa311a89889",
+    "source_commit": "b2dcd4985427c8de2238be01b957f9d0a9d203f8",
+    "source_url": "https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/b2dcd4985427c8de2238be01b957f9d0a9d203f8/handoff/al-notes/packets/0089/llm-data-rule-gates-note.zip",
+    "evidence_scope": "Betty retrospective cleanup method/direction and reported follow-up; included machine audit belongs to Al and is verified against public source",
+    "exact_historical_removed_paths": "not retained in supplied record",
+    "historical_recovered_space": "unmeasured",
+    "raw_user_zip_published": false
+  },
+  "metadata_verification_limits": [
+    "This is the same continuing conversation, with both prior context/summary and source records available.",
+    "Role reassignment history is described by Mitchell; screenshot shows named ongoing conversations and remains unpublished.",
+    "Same-chat live recovery is operational evidence, not isolation of context versus MPLPB or a matched superiority estimate.",
+    "Betty packet reconstructs the older cleanup method/direction; exact historical deletion paths/space remain unmeasured."
+  ]
+}

@@ -74,5 +74,14 @@
       "sha256": "2ed4799998ab69a9b0dd6fa26d4f99438aa9ef0f7d2cb94767139fc9604ea8c9",
       "status": "native_complete_no_new_ai_trial"
     }
+  ],
+  "operational_observations": [
+    {
+      "id": "workspace-continuity-20261221",
+      "path": "docs/testing/workspace-continuity-20261221/README.md",
+      "receipt": "docs/testing/workspace-continuity-20261221/receipt.json",
+      "sha256": "33e54bc81bd0bd17b63825ca1a029ad3c70690c4668522c1aee915e8a1eeaf86",
+      "scope": "Live same-chat continuity/role lineage and verified post-merge cleanup; no new participant trial"
+    }
   ]
 }

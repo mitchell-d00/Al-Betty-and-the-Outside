@@ -18,6 +18,13 @@ covers 28 October–21 December 2026, with retained public query metadata and an
 offline interactive page. This is a retrospective synthesis, not another study.
 Choose an unresolved claim from the map before designing any new run.
 
+## Live workspace continuity and completed cleanup
+
+[Same-chat operational case and cleanup receipt](workspace-continuity-20261221/README.md)
+records the verified merges, four retained-source worktree removals, updated
+counts for every workspace path, and continuing Al/Betty/Outside/Pal role
+lineage. Betty’s supplied retrospective packet is verified and scoped separately.
+
 ## Subsequent native composition and continuity round
 
 [Round02](notes/composed-boundaries-02.md) records new combined native conditions
