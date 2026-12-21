@@ -21,6 +21,8 @@ Its public self-administered results are separate from the sealed A/B study.
 
 <!-- end: participant entry -->
 
+**Current operating record · 21 December 2026:** [native composition round](docs/testing/notes/composed-boundaries-02.md), [same-chat continuity, role lineage and completed cleanup](docs/testing/workspace-continuity-20261221/README.md), and [Nabu evidence guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/observations/2026-12-21-continuity/). These are post-submission research records. Continuing role chats and reassigned Al → Outside/Pal histories are recorded separately from frozen study context declarations.
+
 [Evidence consolidation and public activity timeline](docs/research/evidence-consolidation/README.md)
 (28 October–21 December 2026): working components, existing tests, retained
 limitations and specific unanswered questions. Post-submission research material.

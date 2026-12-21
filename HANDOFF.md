@@ -1,3 +1,9 @@
+# Documentation and Nabu catch-up
+
+Mitchell requested: “Very good make sure documentation Readme etc is caught up make sure nabu is caught up”. Current root entry now links native round02, the completed cleanup/role-lineage case and the Nabu evidence route. No frozen input, score, previous receipt or participant boundary changed. Direct Al maintenance, no new experimental run. Nabu source and Combined/B-Tests entry sync are coordinated separately with exact publication receipts.
+
+---
+
 # Verified merges, completed cleanup and same-chat continuity record
 
 Mitchell authorized merge followed by deep cleanup, suggested using old PR
