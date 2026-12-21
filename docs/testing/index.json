@@ -30,8 +30,12 @@
       "id": "portable-handoff-01",
       "path": "studies/portable-handoff-01/README.md",
       "protocol_freeze": "27dab7246e5e1945ba7a25d9fc8d5ad705a8e795",
-      "status": "PREPARED_AI_NOT_RUN",
-      "eight_chat_delivery": "deliveries/portable-handoff-eight/READ_ME_FIRST.md"
+      "status": "FIRST_RETURNS_PARTIAL_BLOCKED",
+      "eight_chat_delivery": "deliveries/portable-handoff-eight/READ_ME_FIRST.md",
+      "assessment": "results/portable-handoff-01-attempt-01/assessment.json",
+      "assessment_sha256": "3d305bd95be1f6d160ac05c82ea910cd04e7c896167a7e27e504b6a9fdca7d98",
+      "completed_final_conditions": 2,
+      "blocked_final_conditions": 2
     }
   ]
 }

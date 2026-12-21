@@ -80,3 +80,8 @@ Native recovery checks ran; all four new AI conditions remain NOT_RUN.
 [Eight numbered handoff-study ZIPs](deliveries/portable-handoff-eight/READ_ME_FIRST.md)
 — one explicitly assigned packet per fresh chat, with its return filename and
 required earlier response attachments. The frozen study tasks are unchanged.
+
+[Portable handoff: first returned attempt](results/portable-handoff-01-attempt-01/REPORT.md)
+— both task-only finals supported on all eight cases; both Cast finals blocked
+on absent predecessor attachments. Initial Al findings were supported. No
+Cast-final accuracy score or added checked-view accuracy benefit is established.

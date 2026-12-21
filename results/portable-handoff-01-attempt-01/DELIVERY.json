@@ -1,0 +1,17 @@
+{
+  "schema": "portable-handoff-assessment-delivery-v1",
+  "source_stage_commit": "516d80cc19d3a1213d70a5c83b0d4c621ee17915",
+  "raw_private_returns_included": false,
+  "new_ai_contexts_launched_by_judge": 0,
+  "summary": "Two completed task-only finals; two missing-predecessor blocked Cast finals; intermediate Al results separately scoped",
+  "files": {
+    "assessment.json": "3d305bd95be1f6d160ac05c82ea910cd04e7c896167a7e27e504b6a9fdca7d98",
+    "08-frozen-grade.json": "820e366b47f223b3fc1bc3c1d10ace980e7006920c62a81fea46a840a9a7952d",
+    "REPORT.md": "cce21403c35161764abb44db4309dfd7ac8d8b24d0192631e25985feab8f0626",
+    "02-frozen-grade.json": "820e366b47f223b3fc1bc3c1d10ace980e7006920c62a81fea46a840a9a7952d",
+    "full-citation-checks.json": "2295026157b5fa1575c36c4dba02712377c546262058e2b209b548d1a11448b4",
+    "05-frozen-grade.json": "820e366b47f223b3fc1bc3c1d10ace980e7006920c62a81fea46a840a9a7952d",
+    "independent-content-facts.json": "2a8dbe710465965ea25f9f792618370077891febb2880f7e738779c91f84bf81",
+    "01-frozen-grade.json": "820e366b47f223b3fc1bc3c1d10ace980e7006920c62a81fea46a840a9a7952d"
+  }
+}

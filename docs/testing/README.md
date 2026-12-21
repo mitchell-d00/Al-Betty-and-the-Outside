@@ -79,10 +79,10 @@ archives and native expectations remain unchanged.
 [Portable handoff follow-up 01](../../studies/portable-handoff-01/README.md) uses
 Portable Workflows v4’s task-only control and separates Cast workflow from an
 added checked recovery view. Eight native fixture families were checked; the
-four new AI conditions remain NOT_RUN. This is a new study alongside the
+new AI conditions were NOT_RUN at the preparation freeze. This is a new study alongside the
 already-completed real execution/review relay, not a replacement for it.
 
 [Eight numbered chat ZIPs](../../deliveries/portable-handoff-eight/READ_ME_FIRST.md)
 provide the same four-condition study as one explicitly assigned packet per
 chat, with named predecessor and return ZIPs. This changes transport only;
-new AI conditions remain NOT_RUN until their actual first returns arrive.
+[First eight returns](../../results/portable-handoff-01-attempt-01/REPORT.md) are now assessed: both task-only finals are supported on8/8 for each judgment; both Cast chains stopped on missing predecessor attachments. Initial Al02/05 findings are also supported but remain intermediate. First blockers and reported budget overages are retained.

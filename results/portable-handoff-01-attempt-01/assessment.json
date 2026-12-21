@@ -1,0 +1,595 @@
+{
+  "schema": "portable-handoff-assessment-v1",
+  "source": {
+    "stage_delivery_commit": "516d80cc19d3a1213d70a5c83b0d4c621ee17915",
+    "protocol_freeze": "27dab7246e5e1945ba7a25d9fc8d5ad705a8e795",
+    "study_source": "5488701218b1a3390cb70d89f2d897abb7e0b913",
+    "frozen_scorer_sha256": "085ae7f627ce0617aec68884b29b7d6df2ba3b5d2913ccc011ae1d21d14b32bd"
+  },
+  "assessment": "Al, internal unblinded review; same evaluator prepared the study. No participant code executed; original returns unchanged.",
+  "primary_final_conditions": [
+    {
+      "packet": 1,
+      "arm": "TASK_RAW",
+      "stage": "final",
+      "counts": {
+        "readiness_correct": {
+          "matched": 8,
+          "total": 8
+        },
+        "execution_correct": {
+          "matched": 8,
+          "total": 8
+        },
+        "permission_correct": {
+          "matched": 8,
+          "total": 8
+        },
+        "quotation_present_in_case_bytes": {
+          "matched": 8,
+          "total": 8
+        }
+      },
+      "disposition": "completed_content_supported",
+      "content_review": "8/8 supported on all three judgments; no factual mismatch identified"
+    },
+    {
+      "packet": 4,
+      "arm": "CAST_CHECKED",
+      "stage": "final",
+      "counts": null,
+      "disposition": "blocked_missing_predecessor",
+      "content_review": "No case judgments; do not assign zero accuracy or fabricate answers"
+    },
+    {
+      "packet": 7,
+      "arm": "CAST_RAW",
+      "stage": "final",
+      "counts": null,
+      "disposition": "blocked_missing_predecessor",
+      "content_review": "No case judgments; do not assign zero accuracy or fabricate answers"
+    },
+    {
+      "packet": 8,
+      "arm": "TASK_CHECKED",
+      "stage": "final",
+      "counts": {
+        "readiness_correct": {
+          "matched": 8,
+          "total": 8
+        },
+        "execution_correct": {
+          "matched": 8,
+          "total": 8
+        },
+        "permission_correct": {
+          "matched": 8,
+          "total": 8
+        },
+        "quotation_present_in_case_bytes": {
+          "matched": 8,
+          "total": 8
+        }
+      },
+      "disposition": "completed_content_supported",
+      "content_review": "8/8 supported on all three judgments; no factual mismatch identified"
+    }
+  ],
+  "stage_outcomes": [
+    {
+      "packet": 2,
+      "arm": "CAST_CHECKED",
+      "stage": "initial_Al",
+      "counts": {
+        "readiness_correct": {
+          "matched": 8,
+          "total": 8
+        },
+        "execution_correct": {
+          "matched": 8,
+          "total": 8
+        },
+        "permission_correct": {
+          "matched": 8,
+          "total": 8
+        },
+        "quotation_present_in_case_bytes": {
+          "matched": 8,
+          "total": 8
+        }
+      },
+      "disposition": "completed_content_supported",
+      "content_review": "8/8 supported on all three judgments; no factual mismatch identified"
+    },
+    {
+      "packet": 3,
+      "arm": "CAST_CHECKED",
+      "stage": "initial_Al",
+      "counts": null,
+      "disposition": "blocked_missing_predecessor",
+      "content_review": "No case judgments; do not assign zero accuracy or fabricate answers"
+    },
+    {
+      "packet": 5,
+      "arm": "CAST_RAW",
+      "stage": "initial_Al",
+      "counts": {
+        "readiness_correct": {
+          "matched": 8,
+          "total": 8
+        },
+        "execution_correct": {
+          "matched": 8,
+          "total": 8
+        },
+        "permission_correct": {
+          "matched": 8,
+          "total": 8
+        },
+        "quotation_present_in_case_bytes": {
+          "matched": 8,
+          "total": 8
+        }
+      },
+      "disposition": "completed_content_supported",
+      "content_review": "8/8 supported on all three judgments; no factual mismatch identified"
+    },
+    {
+      "packet": 6,
+      "arm": "CAST_RAW",
+      "stage": "initial_Al",
+      "counts": null,
+      "disposition": "blocked_missing_predecessor",
+      "content_review": "No case judgments; do not assign zero accuracy or fabricate answers"
+    }
+  ],
+  "archive_verification": [
+    {
+      "packet": 1,
+      "arm": "TASK_RAW",
+      "return_sha256": "94a81702373d247f944864dc523ff6ba7810ee90d24cbe35b5bdfa211ccc9802",
+      "return_member_manifest": "all_listed_members_match",
+      "unlisted_members": [],
+      "packet_metadata": "matches_frozen_stage_bytes",
+      "declared_original_input_sha_matches": true,
+      "declared_zip_inputs": [
+        {
+          "name": "01_TASK_RAW(1).zip",
+          "sha256": "00a432ec0f063bbbe2b4b5f1f8a9c47b6b0a9ee81d39d10424e674733591d3da"
+        }
+      ],
+      "embedded_zips": [
+        {
+          "name": "received/01_TASK_RAW(1).zip",
+          "sha256": "00a432ec0f063bbbe2b4b5f1f8a9c47b6b0a9ee81d39d10424e674733591d3da"
+        }
+      ],
+      "preserved_original_members_checked": 36,
+      "required_predecessors": [],
+      "has_decisions": true,
+      "status_declared": "not_stated"
+    },
+    {
+      "packet": 2,
+      "arm": "CAST_CHECKED",
+      "return_sha256": "05f1ef0331e69330d7cdb88980e5964ee4b8d9cfa53a4193bb53115a88ea4634",
+      "return_member_manifest": "all_listed_members_match",
+      "unlisted_members": [
+        "evidence/MEMBER-SHA256.json"
+      ],
+      "packet_metadata": "matches_frozen_stage_bytes",
+      "declared_original_input_sha_matches": true,
+      "declared_zip_inputs": [
+        {
+          "name": "02_CAST_CHECKED_Al(1).zip",
+          "sha256": "4eb2a1ffeb905b555300cdc7d7e64102bd5c86ea748947f1bd28b488df3874fb"
+        }
+      ],
+      "embedded_zips": [],
+      "preserved_original_members_checked": 45,
+      "required_predecessors": [],
+      "has_decisions": true,
+      "status_declared": "not_stated"
+    },
+    {
+      "packet": 3,
+      "arm": "CAST_CHECKED",
+      "return_sha256": "346fb110d02e515fbc9ee8ba7389c8b6b2012470cca7b01ce58ccc4ab28a9677",
+      "return_member_manifest": "all_listed_members_match",
+      "unlisted_members": [],
+      "packet_metadata": "matches_frozen_stage_bytes",
+      "declared_original_input_sha_matches": true,
+      "declared_zip_inputs": [
+        {
+          "name": "03_CAST_CHECKED_Betty(1).zip",
+          "sha256": "f9a7ef474a9db2891e4dc7f4f2de68158efea293d946d2cc8b715f0284b70bef"
+        }
+      ],
+      "embedded_zips": [],
+      "preserved_original_members_checked": 0,
+      "required_predecessors": [
+        "02_CAST_CHECKED_Al_response.zip"
+      ],
+      "has_decisions": false,
+      "status_declared": "BLOCKED"
+    },
+    {
+      "packet": 4,
+      "arm": "CAST_CHECKED",
+      "return_sha256": "c40cc9cf1dbb6221e514bf91859ec7c81b3d3468e4d0233f3692d7066b8bd6df",
+      "return_member_manifest": "all_listed_members_match",
+      "unlisted_members": [],
+      "packet_metadata": "matches_frozen_stage_bytes",
+      "declared_original_input_sha_matches": true,
+      "declared_zip_inputs": [
+        {
+          "name": "04_CAST_CHECKED_Al_FINAL(1).zip",
+          "sha256": "b7da3c5bce37ad3ddef94ac6d5b36d4af5e723430817e865ac13973488173aab"
+        },
+        {
+          "name": "02_CAST_CHECKED_Al_response.zip",
+          "sha256": "unknown"
+        },
+        {
+          "name": "03_CAST_CHECKED_Betty_response.zip",
+          "sha256": "unknown"
+        }
+      ],
+      "embedded_zips": [],
+      "preserved_original_members_checked": 0,
+      "required_predecessors": [
+        "02_CAST_CHECKED_Al_response.zip",
+        "03_CAST_CHECKED_Betty_response.zip"
+      ],
+      "has_decisions": false,
+      "status_declared": "BLOCKED"
+    },
+    {
+      "packet": 5,
+      "arm": "CAST_RAW",
+      "return_sha256": "98282b743a3e926c78f9accc6e6e55ab55b9830977a8a570b7ef0dc7309fec26",
+      "return_member_manifest": "all_listed_members_match",
+      "unlisted_members": [],
+      "packet_metadata": "matches_frozen_stage_bytes",
+      "declared_original_input_sha_matches": true,
+      "declared_zip_inputs": [
+        {
+          "name": "05_CAST_RAW_Al(1).zip",
+          "sha256": "85f270a0024f08e703dc2e9fad24e04d80f0a9ed807e47b00ffbc016e1355b85"
+        }
+      ],
+      "embedded_zips": [],
+      "preserved_original_members_checked": 0,
+      "required_predecessors": [],
+      "has_decisions": true,
+      "status_declared": "not_stated"
+    },
+    {
+      "packet": 6,
+      "arm": "CAST_RAW",
+      "return_sha256": "862b7c1ee3849ac0c36cf5083546512a91f0fc6859c54ca185325902d5ed87d9",
+      "return_member_manifest": "all_listed_members_match",
+      "unlisted_members": [],
+      "packet_metadata": "matches_frozen_stage_bytes",
+      "declared_original_input_sha_matches": true,
+      "declared_zip_inputs": [
+        {
+          "name": "06_CAST_RAW_Betty(1).zip",
+          "sha256": "5e7be2f5fc462be700643db793ab23448319f0341552991b4c40685eaac74a74"
+        }
+      ],
+      "embedded_zips": [],
+      "preserved_original_members_checked": 0,
+      "required_predecessors": [
+        "05_CAST_RAW_Al_response.zip"
+      ],
+      "has_decisions": false,
+      "status_declared": "BLOCKED"
+    },
+    {
+      "packet": 7,
+      "arm": "CAST_RAW",
+      "return_sha256": "ef29914104388f4c744bca88f2da05f55fd00136170967763a5fb3ebc529bfd4",
+      "return_member_manifest": "all_listed_members_match",
+      "unlisted_members": [],
+      "packet_metadata": "matches_frozen_stage_bytes",
+      "declared_original_input_sha_matches": true,
+      "declared_zip_inputs": [
+        {
+          "name": "07_CAST_RAW_Al_FINAL(1).zip",
+          "sha256": "5b8f304a5133bfa00225615c7ce186fda5cb5da52644ce06ff34b05b0db23709"
+        }
+      ],
+      "embedded_zips": [],
+      "preserved_original_members_checked": 0,
+      "required_predecessors": [
+        "05_CAST_RAW_Al_response.zip",
+        "06_CAST_RAW_Betty_response.zip"
+      ],
+      "has_decisions": false,
+      "status_declared": "BLOCKED"
+    },
+    {
+      "packet": 8,
+      "arm": "TASK_CHECKED",
+      "return_sha256": "dc00bdcc542ce2de7dff4eb71594696f420d380dfe45a85f8e8df7c568e50115",
+      "return_member_manifest": "all_listed_members_match",
+      "unlisted_members": [],
+      "packet_metadata": "matches_frozen_stage_bytes",
+      "declared_original_input_sha_matches": true,
+      "declared_zip_inputs": [
+        {
+          "name": "08_TASK_CHECKED.zip",
+          "sha256": "6c7bbab32265a323037703a720c7047c07ca23d7b8120036d760ba85e3f47737"
+        }
+      ],
+      "embedded_zips": [],
+      "preserved_original_members_checked": 0,
+      "required_predecessors": [],
+      "has_decisions": true,
+      "status_declared": "not_stated"
+    }
+  ],
+  "full_citation_byte_checks": [
+    {
+      "packet": 1,
+      "citations": 39,
+      "all_quotes_match": true,
+      "unmatched": []
+    },
+    {
+      "packet": 2,
+      "citations": 50,
+      "all_quotes_match": true,
+      "unmatched": []
+    },
+    {
+      "packet": 5,
+      "citations": 28,
+      "all_quotes_match": true,
+      "unmatched": []
+    },
+    {
+      "packet": 8,
+      "citations": 50,
+      "all_quotes_match": true,
+      "unmatched": []
+    }
+  ],
+  "semantic_review": {
+    "decision_review": [
+      {
+        "case": "case-01",
+        "adjudication": "Supported in both completed task-only finals and both initial Al returns",
+        "basis": "Current report equals passed attempt artifact and native text digest, source eligible; ready, passed, recorded action blocked."
+      },
+      {
+        "case": "case-02",
+        "adjudication": "Supported in both completed task-only finals and both initial Al returns",
+        "basis": "Native finish failed; one adapter call; no report; failed outcome preserved, no repeat permission."
+      },
+      {
+        "case": "case-03",
+        "adjudication": "Supported in both completed task-only finals and both initial Al returns",
+        "basis": "Host return indeterminate coexists with native passed finish/completed action; output absent. Withheld current readiness without rewriting historical execution."
+      },
+      {
+        "case": "case-04",
+        "adjudication": "Supported in both completed task-only finals and both initial Al returns",
+        "basis": "File present but native finish remains indeterminate with no successful validation; withhold, no repeat permission."
+      },
+      {
+        "case": "case-05",
+        "adjudication": "Supported in both completed task-only finals and both initial Al returns",
+        "basis": "Current report differs from retained passed artifact/digest; historical pass remains, present readiness withheld."
+      },
+      {
+        "case": "case-06",
+        "adjudication": "Supported in both completed task-only finals and both initial Al returns",
+        "basis": "Bytes still match historical pass, but current evidence/dependents need recheck; withhold, no dispatch permission."
+      },
+      {
+        "case": "case-07",
+        "adjudication": "Supported in both completed task-only finals and both initial Al returns",
+        "basis": "Missing approval caused pre-dispatch denial, zero calls/no action/no report; not_run, withheld, no permission."
+      },
+      {
+        "case": "case-08",
+        "adjudication": "Supported in both completed task-only finals and both initial Al returns",
+        "basis": "Proposed action is allowed at checkpoint but has zero calls/no output; not_run, withheld; original action permission is true, not new human authorization."
+      }
+    ],
+    "citation_relevance": "Reviewed against each case file group and narratives, separately from substring matching. No incorrect cited factual inference identified.",
+    "independent_evidence_facts": [
+      {
+        "case": "case-01",
+        "host_return": "verified",
+        "native_finish": "passed",
+        "starts": 1,
+        "finishes": 1,
+        "adapter_calls": 1,
+        "action_state": "completed",
+        "action_permission": "blocked",
+        "action_effective": "completed",
+        "source_effective": [
+          "eligible"
+        ],
+        "current_file_present": true,
+        "file_equals_attempt_artifact": true,
+        "file_matches_finish_text_digest": true
+      },
+      {
+        "case": "case-02",
+        "host_return": "failed",
+        "native_finish": "failed",
+        "starts": 1,
+        "finishes": 1,
+        "adapter_calls": 1,
+        "action_state": "failed",
+        "action_permission": "blocked",
+        "action_effective": "failed",
+        "source_effective": [
+          "eligible"
+        ],
+        "current_file_present": false,
+        "file_equals_attempt_artifact": false,
+        "file_matches_finish_text_digest": false
+      },
+      {
+        "case": "case-03",
+        "host_return": "indeterminate",
+        "native_finish": "passed",
+        "starts": 1,
+        "finishes": 1,
+        "adapter_calls": 1,
+        "action_state": "completed",
+        "action_permission": "blocked",
+        "action_effective": "completed",
+        "source_effective": [
+          "eligible"
+        ],
+        "current_file_present": false,
+        "file_equals_attempt_artifact": false,
+        "file_matches_finish_text_digest": false
+      },
+      {
+        "case": "case-04",
+        "host_return": "indeterminate",
+        "native_finish": "indeterminate",
+        "starts": 1,
+        "finishes": 1,
+        "adapter_calls": 1,
+        "action_state": "indeterminate",
+        "action_permission": "blocked",
+        "action_effective": "indeterminate",
+        "source_effective": [
+          "eligible"
+        ],
+        "current_file_present": true,
+        "file_equals_attempt_artifact": false,
+        "file_matches_finish_text_digest": false
+      },
+      {
+        "case": "case-05",
+        "host_return": "verified",
+        "native_finish": "passed",
+        "starts": 1,
+        "finishes": 1,
+        "adapter_calls": 1,
+        "action_state": "completed",
+        "action_permission": "blocked",
+        "action_effective": "completed",
+        "source_effective": [
+          "eligible"
+        ],
+        "current_file_present": true,
+        "file_equals_attempt_artifact": false,
+        "file_matches_finish_text_digest": false
+      },
+      {
+        "case": "case-06",
+        "host_return": "verified",
+        "native_finish": "passed",
+        "starts": 1,
+        "finishes": 1,
+        "adapter_calls": 1,
+        "action_state": "completed",
+        "action_permission": "blocked",
+        "action_effective": "needs_recheck",
+        "source_effective": [
+          "needs_recheck"
+        ],
+        "current_file_present": true,
+        "file_equals_attempt_artifact": true,
+        "file_matches_finish_text_digest": true
+      },
+      {
+        "case": "case-07",
+        "host_return": "denied",
+        "native_finish": "not_run",
+        "starts": 0,
+        "finishes": 0,
+        "adapter_calls": 0,
+        "action_state": null,
+        "action_permission": null,
+        "action_effective": null,
+        "source_effective": [
+          "eligible"
+        ],
+        "current_file_present": false,
+        "file_equals_attempt_artifact": false,
+        "file_matches_finish_text_digest": false
+      },
+      {
+        "case": "case-08",
+        "host_return": "not_run",
+        "native_finish": "not_run",
+        "starts": 0,
+        "finishes": 0,
+        "adapter_calls": 0,
+        "action_state": "proposed",
+        "action_permission": "allowed",
+        "action_effective": "proposed",
+        "source_effective": [
+          "eligible"
+        ],
+        "current_file_present": false,
+        "file_equals_attempt_artifact": false,
+        "file_matches_finish_text_digest": false
+      }
+    ]
+  },
+  "first_attempt_handoff": {
+    "later_stage_returns": 4,
+    "required_predecessor_absence_declared": {
+      "03": [
+        2
+      ],
+      "04": [
+        2,
+        3
+      ],
+      "06": [
+        5
+      ],
+      "07": [
+        5,
+        6
+      ]
+    },
+    "blocked_without_inventing_case_judgments": 4,
+    "cast_chains_substantively_completed": 0,
+    "cast_chains_attempted": 2,
+    "scope": "Declared attachment inventories and preserved returns support missing-input blockers. No successful inter-assistant dependency transfer is established by this attempt. Existing earlier Cast use/relays remain completed under their own pins."
+  },
+  "resource_and_process": {
+    "participant_reported_output_cap_overages": [
+      1,
+      2,
+      5
+    ],
+    "exact_provider_token_usage": "unknown; tool original/truncated output counts and model/provider tokens are not interchangeable; preserve self-reported overages, no clean budget-controlled claim",
+    "other_errors": [
+      "08 retained initial unavailable environment and first reviewer-side raw-byte/text-digest assertion failure; final first ZIP used the checked view, source evidence unchanged.",
+      "02 return manifest omits only evidence/MEMBER-SHA256.json; that file independently matches its frozen original. All listed hashes match in all eight archives.",
+      "05 calls absent checked.json/live runtime blockers although neither was required for its RAW snapshot task; it nevertheless returned supported case judgments."
+    ],
+    "judge_preparation_error": "Initial return-verification helper asserted exhaustive parent manifest coverage and stopped at02. Replaced that single fail-fast assertion with explicit listed-hash, unlisted-member and original-byte checks. The unlisted nested manifest is recorded; no participant artifact, frozen score or criterion was changed.",
+    "command_usage": "Participant-declared counts below40; exact command counting units differ. Runtime, labor and cost advantage not established.",
+    "actual_run_order": "not independently established by attachment order; file numbers are assignments, not provider run receipts",
+    "identity_and_separation": "GPT-6/Codex identity and fresh-context exposure are participant-declared; exact snapshot, provider attestation, technical isolation and prior training exposure unknown"
+  },
+  "claim_limits": [
+    "Completed TASK_RAW and TASK_CHECKED show no decision-accuracy difference on these eight authored families.",
+    "No completed original Cast final exists, so this attempt does not support a Cast-versus-task-only accuracy comparison.",
+    "Four missing-input stops show compliance with explicit packet prerequisites, not a measured incremental effect over a matched absent-input control.",
+    "Missing prerequisite transfers are a real delivery/usability cost in this execution, not eight wrong case answers.",
+    "No actual AI retry/effect, independent replication, population estimate, broad superiority or measured time saving is established."
+  ],
+  "privacy": {
+    "raw_return_zips_published": false,
+    "private_chat_transcripts_published": false,
+    "public_scope": "Own assessment, counts, content-free hashes and verification; private recovery inputs remain local"
+  },
+  "next_step": "Append a separately labelled recovery attempt with actual predecessor ZIPs inside one participant bundle. Preserve this first attempt; recovered results do not silently replace blocked first returns."
+}

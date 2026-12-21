@@ -1,3 +1,40 @@
+# First eight returned study stages — current assessment
+
+All eight user-returned ZIPs were read without executing their code. Source
+stage delivery516d80cc19d3a1213d70a5c83b0d4c621ee17915, protocol27dab7246e5e1945ba7a25d9fc8d5ad705a8e795.
+Current result: results/portable-handoff-01-attempt-01/REPORT.md and assessment.json.
+
+Final TASK_RAW01 and TASK_CHECKED08 each match8/8 readiness,8/8 historical
+execution,8/8 recorded-action permission and8/8 case quotation checks; content
+review supports all case conclusions. Their39/50 quotations match original
+bytes. Initial Al02/05 also match all eight cases (50/28 matching quotations),
+but are intermediate findings, not completed Cast trials. Betty03/06 and final
+Al04/07 correctly returned blockers: required predecessor ZIPs were absent in
+those chats. Do not assign them0/8 or call the two Cast chains completed.
+
+All ZIP CRCs/listed hashes match and all declared input hashes/copied packet
+metadata match frozen originals. Return02 omits its nested original manifest
+from its parent member list; the omitted bytes match the frozen original.
+Participants01/02/05 report output-cap overages. Exact provider usage and run
+order remain unknown. Return08 retains an environment failure and a reviewer
+digest-assumption error. The judge's first exhaustive-manifest assertion also
+stopped on02's omission; all such qualifications remain recorded. Frozen scorer,
+old first returns, earlier software measurements and prior Cast use are unchanged.
+
+Raw private ZIPs, reports and chats are not published. Only own assessment,
+content-free hashes/counts and public-fixture verification are in this draft.
+Two private local Betty recovery bundles were prepared with actual original
+Al returns embedded. They are separately labelled recovery01 and NOT_RUN at
+packaging; they do not replace first blockers or authorize new effects.
+
+Next owner: Mitchell, to run those two Betty continuations, retain actual new
+responses, then have final Al packets assembled with their real predecessors.
+Current completed task-only pair shows no measured accuracy difference from the
+checked view. Cast-vs-task-only final comparison is incomplete. No independent
+replication, budget-controlled superiority, merge or deployment is claimed.
+
+---
+
 # Eight numbered study deliveries — current transport update
 
 Mitchell: “Set it up as 8 zips I’ll return them to you to judge”. Al split the

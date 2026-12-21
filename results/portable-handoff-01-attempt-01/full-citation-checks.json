@@ -1,0 +1,26 @@
+[
+  {
+    "packet": 1,
+    "citations": 39,
+    "all_quotes_match": true,
+    "unmatched": []
+  },
+  {
+    "packet": 2,
+    "citations": 50,
+    "all_quotes_match": true,
+    "unmatched": []
+  },
+  {
+    "packet": 5,
+    "citations": 28,
+    "all_quotes_match": true,
+    "unmatched": []
+  },
+  {
+    "packet": 8,
+    "citations": 50,
+    "all_quotes_match": true,
+    "unmatched": []
+  }
+]
