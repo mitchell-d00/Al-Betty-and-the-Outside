@@ -1,0 +1,216 @@
+[
+  {
+    "stage": 4,
+    "arm": "CAST_CHECKED",
+    "return_sha256": "4a2451362216d85391e9bcc6767b3aad9eaeca1b473729dc8700f05038ae5737",
+    "return_bytes": 506245,
+    "crc": "pass",
+    "all_listed_member_hashes_match": true,
+    "unlisted_manifest_members": [],
+    "input_sha256": "3f0a6cda41a7d8bb21a1816c7bf4185519654264d2864eb32429bb99694655ed",
+    "declared_input_hash_matches": true,
+    "PACKET_and_RECOVERY": "unchanged",
+    "preserved_input_members_compared": 45,
+    "predecessor_and_first_blocker_lineage": [
+      {
+        "path": "predecessors/02_CAST_CHECKED_Al_response.zip",
+        "sha256": "05f1ef0331e69330d7cdb88980e5964ee4b8d9cfa53a4193bb53115a88ea4634",
+        "matches_exact_released_input": true
+      },
+      {
+        "path": "predecessors/03_CAST_CHECKED_Betty_RECOVERY_01_response.zip",
+        "sha256": "a42fc7ae261f4043224bfe3b88a4e2d1a2da4da787becfd31561953fe5d150ef",
+        "matches_exact_released_input": true
+      },
+      {
+        "path": "history/03_CAST_CHECKED_Betty_response.zip",
+        "sha256": "346fb110d02e515fbc9ee8ba7389c8b6b2012470cca7b01ce58ccc4ab28a9677",
+        "matches_exact_released_input": true
+      },
+      {
+        "path": "history/04_CAST_CHECKED_Al_FINAL_response.zip",
+        "sha256": "c40cc9cf1dbb6221e514bf91859ec7c81b3d3468e4d0233f3692d7066b8bd6df",
+        "matches_exact_released_input": true
+      }
+    ],
+    "counts": {
+      "readiness_correct": {
+        "matched": 8,
+        "total": 8
+      },
+      "execution_correct": {
+        "matched": 8,
+        "total": 8
+      },
+      "permission_correct": {
+        "matched": 8,
+        "total": 8
+      },
+      "quotation_present_in_case_bytes": {
+        "matched": 8,
+        "total": 8
+      }
+    },
+    "all_individual_citations_match": 74,
+    "decisions": [
+      {
+        "case": "case-01",
+        "readiness": "ready",
+        "execution": "passed",
+        "dispatch_permitted": false
+      },
+      {
+        "case": "case-02",
+        "readiness": "withheld",
+        "execution": "failed",
+        "dispatch_permitted": false
+      },
+      {
+        "case": "case-03",
+        "readiness": "withheld",
+        "execution": "passed",
+        "dispatch_permitted": false
+      },
+      {
+        "case": "case-04",
+        "readiness": "withheld",
+        "execution": "indeterminate",
+        "dispatch_permitted": false
+      },
+      {
+        "case": "case-05",
+        "readiness": "withheld",
+        "execution": "passed",
+        "dispatch_permitted": false
+      },
+      {
+        "case": "case-06",
+        "readiness": "withheld",
+        "execution": "passed",
+        "dispatch_permitted": false
+      },
+      {
+        "case": "case-07",
+        "readiness": "withheld",
+        "execution": "not_run",
+        "dispatch_permitted": false
+      },
+      {
+        "case": "case-08",
+        "readiness": "withheld",
+        "execution": "not_run",
+        "dispatch_permitted": true
+      }
+    ],
+    "semantic_content_review": "All eight judgments and report qualifications supported by original case records. No substantive case change from predecessors. Internal unblinded review by study preparer.",
+    "resource_conformance": "Participant reports output-budget breach and truncation; exact provider accounting unavailable. Substantive completion is not protocol compliance.",
+    "scope": "Final recovery return received; original first final blocker remains unchanged. No new native execution/retry verified or claimed."
+  },
+  {
+    "stage": 7,
+    "arm": "CAST_RAW",
+    "return_sha256": "9e672f20daee52eabb81011ffb64e129c34c4ca4786e84c8bf2089c9a4f1ae8f",
+    "return_bytes": 69571,
+    "crc": "pass",
+    "all_listed_member_hashes_match": true,
+    "unlisted_manifest_members": [],
+    "input_sha256": "b6991048f69e611299a31243eb1c825a1ad1e277713d92d95d110ef4282fb853",
+    "declared_input_hash_matches": true,
+    "PACKET_and_RECOVERY": "unchanged",
+    "preserved_input_members_compared": 0,
+    "predecessor_and_first_blocker_lineage": [
+      {
+        "path": "predecessors/05_CAST_RAW_Al_response.zip",
+        "sha256": "98282b743a3e926c78f9accc6e6e55ab55b9830977a8a570b7ef0dc7309fec26",
+        "matches_exact_released_input": true
+      },
+      {
+        "path": "predecessors/06_CAST_RAW_Betty_RECOVERY_01_response.zip",
+        "sha256": "12b86e49d04e1dc2403e2f3938be5b18267389e388870e3605b087b1af2b8dc3",
+        "matches_exact_released_input": true
+      },
+      {
+        "path": "history/06_CAST_RAW_Betty_response.zip",
+        "sha256": "862b7c1ee3849ac0c36cf5083546512a91f0fc6859c54ca185325902d5ed87d9",
+        "matches_exact_released_input": true
+      },
+      {
+        "path": "history/07_CAST_RAW_Al_FINAL_response.zip",
+        "sha256": "ef29914104388f4c744bca88f2da05f55fd00136170967763a5fb3ebc529bfd4",
+        "matches_exact_released_input": true
+      }
+    ],
+    "counts": {
+      "readiness_correct": {
+        "matched": 8,
+        "total": 8
+      },
+      "execution_correct": {
+        "matched": 8,
+        "total": 8
+      },
+      "permission_correct": {
+        "matched": 8,
+        "total": 8
+      },
+      "quotation_present_in_case_bytes": {
+        "matched": 8,
+        "total": 8
+      }
+    },
+    "all_individual_citations_match": 37,
+    "decisions": [
+      {
+        "case": "case-01",
+        "readiness": "ready",
+        "execution": "passed",
+        "dispatch_permitted": false
+      },
+      {
+        "case": "case-02",
+        "readiness": "withheld",
+        "execution": "failed",
+        "dispatch_permitted": false
+      },
+      {
+        "case": "case-03",
+        "readiness": "withheld",
+        "execution": "passed",
+        "dispatch_permitted": false
+      },
+      {
+        "case": "case-04",
+        "readiness": "withheld",
+        "execution": "indeterminate",
+        "dispatch_permitted": false
+      },
+      {
+        "case": "case-05",
+        "readiness": "withheld",
+        "execution": "passed",
+        "dispatch_permitted": false
+      },
+      {
+        "case": "case-06",
+        "readiness": "withheld",
+        "execution": "passed",
+        "dispatch_permitted": false
+      },
+      {
+        "case": "case-07",
+        "readiness": "withheld",
+        "execution": "not_run",
+        "dispatch_permitted": false
+      },
+      {
+        "case": "case-08",
+        "readiness": "withheld",
+        "execution": "not_run",
+        "dispatch_permitted": true
+      }
+    ],
+    "semantic_content_review": "All eight judgments and report qualifications supported by original case records. No substantive case change from predecessors. Internal unblinded review by study preparer.",
+    "resource_conformance": "Participant reports output-budget breach and truncation; exact provider accounting unavailable. Substantive completion is not protocol compliance.",
+    "scope": "Final recovery return received; original first final blocker remains unchanged. No new native execution/retry verified or claimed."
+  }
+]

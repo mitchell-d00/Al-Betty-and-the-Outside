@@ -85,3 +85,8 @@ required earlier response attachments. The frozen study tasks are unchanged.
 — both task-only finals supported on all eight cases; both Cast finals blocked
 on absent predecessor attachments. Initial Al findings were supported. No
 Cast-final accuracy score or added checked-view accuracy benefit is established.
+
+[Final handoff recovery assessment](results/portable-handoff-01-final-assessment/REPORT.md)
+— all four available finals agree on all eight cases; recovered Cast handoffs
+carry original predecessors and failures. First blockers and reported budget
+breaches remain; no added accuracy benefit was observed on these cases.

@@ -30,19 +30,25 @@
       "id": "portable-handoff-01",
       "path": "studies/portable-handoff-01/README.md",
       "protocol_freeze": "27dab7246e5e1945ba7a25d9fc8d5ad705a8e795",
-      "status": "RECOVERY_BETTY_COMPLETE_FINAL_PENDING",
+      "status": "RECOVERY_FINALS_CONTENT_SUPPORTED_WITH_PROCESS_BREACHES",
       "eight_chat_delivery": "deliveries/portable-handoff-eight/READ_ME_FIRST.md",
-      "assessment": "results/portable-handoff-01-attempt-01/assessment.json",
-      "assessment_sha256": "3d305bd95be1f6d160ac05c82ea910cd04e7c896167a7e27e504b6a9fdca7d98",
-      "completed_final_conditions": 2,
-      "blocked_final_conditions": 2,
+      "assessment": "results/portable-handoff-01-final-assessment/assessment.json",
+      "assessment_sha256": "1424b63b526b6c93092d574eb54351a36678442251d8dc14df0859a3b303919a",
+      "completed_final_conditions": 4,
+      "blocked_final_conditions": 0,
       "recovery_betty_assessment": "results/portable-handoff-01-recovery-betty-01/verification.json",
       "recovery_betty_assessment_sha256": "91a76a966eadc700d6955cccec6483e298e7b591b0b625e1f5289eb2922df0a0",
       "completed_recovery_Betty_stages": [
         3,
         6
       ],
-      "pending_recovery_final_stages": [
+      "pending_recovery_final_stages": [],
+      "first_attempt_assessment": "results/portable-handoff-01-attempt-01/assessment.json",
+      "first_attempt_assessment_sha256": "3d305bd95be1f6d160ac05c82ea910cd04e7c896167a7e27e504b6a9fdca7d98",
+      "first_attempt_completed_final_conditions": 2,
+      "first_attempt_blocked_final_conditions": 2,
+      "completion_basis": "Two original task-only finals and two recovered Cast finals; first blocked returns preserved; substantive correctness does not establish protocol compliance.",
+      "completed_recovery_final_stages": [
         4,
         7
       ]

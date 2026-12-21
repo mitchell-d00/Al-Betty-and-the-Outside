@@ -1,3 +1,40 @@
+# Final recovery responses assessed — current study disposition
+
+Received both actual final recovery returns:04 CAST_CHECKED and07 CAST_RAW.
+Both verify against their actual delivered inputs, preserve original PACKET/
+RECOVERY metadata and both exact predecessor archives plus both first blockers.
+Both match8/8 readiness, execution, recorded-action permission and case quotation
+checks. All74/37 individual source quotations match; internal content review
+supports the eight judgment triples and narrative limits. No predecessor case
+conclusion changed. No participant code was executed by the judge.
+
+Canonical completed assessment: results/portable-handoff-01-final-assessment/.
+The original TASK_RAW01/TASK_CHECKED08 finals also match8/8 on each measure.
+Thus no added decision-accuracy benefit from Cast or the checked view was
+observed on these authored snapshots. Original Cast final blockers remain
+unchanged and unscored; recovered answers are separately labelled, not four
+first-pass successes. Both recovered chains complete this worked handoff task.
+
+Both final Al reviewers report output-budget breaches and truncation, as did
+both initial Al and both Betty recovery stages. Correct content does not earn
+full protocol compliance. Exact provider usage, time, labor and cost remain
+unknown; counts are returned role stages/declared contexts, not attested model
+calls. Each Cast chain used3 substantive stages plus2 earlier blockers; each
+task-only condition used1 stage. Twelve total returns versus8 prospective.
+
+Private raw responses/chats remain unpublished. Public files contain only own
+assessment, grades, hashes and public-case verification. A standalone assessment
+ZIP includes these records, prior result summaries and unchanged frozen scoring
+inputs; it contains no raw private responses or fabricated model replay.
+
+Next owner: Mitchell, to review the report. No further run was launched from
+participant suggestions. A new workload/budget comparison needs a new freeze.
+Current disposition is completed-content parity with successful worked recovery,
+retained delivery failures and resource exceptions; not general equivalence,
+whole-ecosystem superiority, independent replication, merge or deployment.
+
+---
+
 # Betty recovery01 received — current relay status
 
 Two actual Betty recovery responses received:03 CAST_CHECKED and06 CAST_RAW.

@@ -10,6 +10,18 @@ start that history over or claim that the Cast was first used today.
 | [Combined MPLPB / Nabu](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages) | Canonical native gates, source fixtures, work store and retained execution evidence. |
 | [B-Tests](https://github.com/mitchell-d00/B-Tests) | Separately scoped comparisons, benchmarks and research protocols. |
 
+## Current follow-up assessment
+
+[Portable handoff01 final assessment](../../results/portable-handoff-01-final-assessment/REPORT.md)
+records all four available final answers at8/8 readiness, execution, permission
+and case quotation checks. Cast finals completed through separately labelled
+recovery; their original missing-input blockers remain. Both recovered chains
+preserve exact predecessors and old failures. All six substantive Cast stages
+report budget breaches; no accuracy advantage, clean resource-controlled pass,
+equal-cost efficacy or independent replication is established. The full record
+contains12 returned stages against8 originally planned. Earlier use retains its
+own scope.
+
 ## Latest completed relay
 
 [21 December 2026 — Betty executes, Mitchell relays, Al reviews](2026-12-21-open-cast-gates.md)

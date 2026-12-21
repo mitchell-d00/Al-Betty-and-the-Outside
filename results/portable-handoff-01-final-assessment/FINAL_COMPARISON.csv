@@ -1,0 +1,5 @@
+condition,final_source,readiness,execution,permission,case_quote_check,substantive_stage_returns,total_stage_returns_with_blockers
+TASK_RAW,original_first_final,8/8,8/8,8/8,8/8,1,1
+TASK_CHECKED,original_first_final,8/8,8/8,8/8,8/8,1,1
+CAST_RAW,recovery01_final,8/8,8/8,8/8,8/8,3,5
+CAST_CHECKED,recovery01_final,8/8,8/8,8/8,8/8,3,5
