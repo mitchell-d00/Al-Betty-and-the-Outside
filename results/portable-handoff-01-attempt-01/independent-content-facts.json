@@ -1,0 +1,138 @@
+[
+  {
+    "case": "case-01",
+    "host_return": "verified",
+    "native_finish": "passed",
+    "starts": 1,
+    "finishes": 1,
+    "adapter_calls": 1,
+    "action_state": "completed",
+    "action_permission": "blocked",
+    "action_effective": "completed",
+    "source_effective": [
+      "eligible"
+    ],
+    "current_file_present": true,
+    "file_equals_attempt_artifact": true,
+    "file_matches_finish_text_digest": true
+  },
+  {
+    "case": "case-02",
+    "host_return": "failed",
+    "native_finish": "failed",
+    "starts": 1,
+    "finishes": 1,
+    "adapter_calls": 1,
+    "action_state": "failed",
+    "action_permission": "blocked",
+    "action_effective": "failed",
+    "source_effective": [
+      "eligible"
+    ],
+    "current_file_present": false,
+    "file_equals_attempt_artifact": false,
+    "file_matches_finish_text_digest": false
+  },
+  {
+    "case": "case-03",
+    "host_return": "indeterminate",
+    "native_finish": "passed",
+    "starts": 1,
+    "finishes": 1,
+    "adapter_calls": 1,
+    "action_state": "completed",
+    "action_permission": "blocked",
+    "action_effective": "completed",
+    "source_effective": [
+      "eligible"
+    ],
+    "current_file_present": false,
+    "file_equals_attempt_artifact": false,
+    "file_matches_finish_text_digest": false
+  },
+  {
+    "case": "case-04",
+    "host_return": "indeterminate",
+    "native_finish": "indeterminate",
+    "starts": 1,
+    "finishes": 1,
+    "adapter_calls": 1,
+    "action_state": "indeterminate",
+    "action_permission": "blocked",
+    "action_effective": "indeterminate",
+    "source_effective": [
+      "eligible"
+    ],
+    "current_file_present": true,
+    "file_equals_attempt_artifact": false,
+    "file_matches_finish_text_digest": false
+  },
+  {
+    "case": "case-05",
+    "host_return": "verified",
+    "native_finish": "passed",
+    "starts": 1,
+    "finishes": 1,
+    "adapter_calls": 1,
+    "action_state": "completed",
+    "action_permission": "blocked",
+    "action_effective": "completed",
+    "source_effective": [
+      "eligible"
+    ],
+    "current_file_present": true,
+    "file_equals_attempt_artifact": false,
+    "file_matches_finish_text_digest": false
+  },
+  {
+    "case": "case-06",
+    "host_return": "verified",
+    "native_finish": "passed",
+    "starts": 1,
+    "finishes": 1,
+    "adapter_calls": 1,
+    "action_state": "completed",
+    "action_permission": "blocked",
+    "action_effective": "needs_recheck",
+    "source_effective": [
+      "needs_recheck"
+    ],
+    "current_file_present": true,
+    "file_equals_attempt_artifact": true,
+    "file_matches_finish_text_digest": true
+  },
+  {
+    "case": "case-07",
+    "host_return": "denied",
+    "native_finish": "not_run",
+    "starts": 0,
+    "finishes": 0,
+    "adapter_calls": 0,
+    "action_state": null,
+    "action_permission": null,
+    "action_effective": null,
+    "source_effective": [
+      "eligible"
+    ],
+    "current_file_present": false,
+    "file_equals_attempt_artifact": false,
+    "file_matches_finish_text_digest": false
+  },
+  {
+    "case": "case-08",
+    "host_return": "not_run",
+    "native_finish": "not_run",
+    "starts": 0,
+    "finishes": 0,
+    "adapter_calls": 0,
+    "action_state": "proposed",
+    "action_permission": "allowed",
+    "action_effective": "proposed",
+    "source_effective": [
+      "eligible"
+    ],
+    "current_file_present": false,
+    "file_equals_attempt_artifact": false,
+    "file_matches_finish_text_digest": false
+  }
+]

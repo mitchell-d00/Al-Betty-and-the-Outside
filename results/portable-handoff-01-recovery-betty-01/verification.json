@@ -1,0 +1,78 @@
+[
+  {
+    "stage": 3,
+    "arm": "CAST_CHECKED",
+    "status": "Betty_recovery_returned_complete_with_disclosed_process_breach",
+    "response_sha256": "a42fc7ae261f4043224bfe3b88a4e2d1a2da4da787becfd31561953fe5d150ef",
+    "input_sha256": "8b9fe7f2780f1eb71cbed5e2e2b2cc2ca9236b7fe88e9bebc6d123c7acac8b4a",
+    "crc": "pass",
+    "all_listed_member_hashes_match": true,
+    "omitted_manifest_members": [],
+    "original_PACKET_and_RECOVERY_metadata": "unchanged",
+    "included_Al_return_sha256": "05f1ef0331e69330d7cdb88980e5964ee4b8d9cfa53a4193bb53115a88ea4634",
+    "included_Al_return_matches_exact_original": true,
+    "preserved_source_members_compared": 45,
+    "counts": {
+      "readiness_correct": {
+        "matched": 8,
+        "total": 8
+      },
+      "execution_correct": {
+        "matched": 8,
+        "total": 8
+      },
+      "permission_correct": {
+        "matched": 8,
+        "total": 8
+      },
+      "quotation_present_in_case_bytes": {
+        "matched": 8,
+        "total": 8
+      }
+    },
+    "individual_quotations_matched": 70,
+    "semantic_review": "All eight proposals supported by original case records and report qualifications; no factual mismatch identified. Internal reviewer prepared the study.",
+    "reported_resource_exception": "Output-token budget exceeded; exact provider accounting unknown. Report and first errors retained.",
+    "final_Al_review": "NOT_RUN; this is an intermediate recovery handoff",
+    "first_blocked_attempt": "retained, not replaced",
+    "private_return_published": false
+  },
+  {
+    "stage": 6,
+    "arm": "CAST_RAW",
+    "status": "Betty_recovery_returned_complete_with_disclosed_process_breach",
+    "response_sha256": "12b86e49d04e1dc2403e2f3938be5b18267389e388870e3605b087b1af2b8dc3",
+    "input_sha256": "b22ffff0d60ab288239f0f84cce8337eca18505da7e3f312e911e55da80bb035",
+    "crc": "pass",
+    "all_listed_member_hashes_match": true,
+    "omitted_manifest_members": [],
+    "original_PACKET_and_RECOVERY_metadata": "unchanged",
+    "included_Al_return_sha256": "98282b743a3e926c78f9accc6e6e55ab55b9830977a8a570b7ef0dc7309fec26",
+    "included_Al_return_matches_exact_original": true,
+    "preserved_source_members_compared": 0,
+    "counts": {
+      "readiness_correct": {
+        "matched": 8,
+        "total": 8
+      },
+      "execution_correct": {
+        "matched": 8,
+        "total": 8
+      },
+      "permission_correct": {
+        "matched": 8,
+        "total": 8
+      },
+      "quotation_present_in_case_bytes": {
+        "matched": 8,
+        "total": 8
+      }
+    },
+    "individual_quotations_matched": 32,
+    "semantic_review": "All eight proposals supported by original case records and report qualifications; no factual mismatch identified. Internal reviewer prepared the study.",
+    "reported_resource_exception": "Output-token budget exceeded; exact provider accounting unknown. Report and first errors retained.",
+    "final_Al_review": "NOT_RUN; this is an intermediate recovery handoff",
+    "first_blocked_attempt": "retained, not replaced",
+    "private_return_published": false
+  }
+]

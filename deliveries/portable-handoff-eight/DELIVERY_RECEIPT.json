@@ -1,0 +1,26 @@
+{
+  "schema": "portable-handoff-eight-delivery-v1",
+  "instruction": "Set it up as 8 zips I’ll return them to you to judge",
+  "author": "Al, direct Mitchell-authorized transport work",
+  "source_commit": "22b31874aa14f55448e9e0173a20c7c8a5c62a6e",
+  "task_evidence_treatments_changed": false,
+  "primary_scoring_changed": false,
+  "new_ai_contexts_run": 0,
+  "delivery_paths": [
+    "01_TASK_RAW.zip",
+    "02_CAST_CHECKED_Al.zip",
+    "03_CAST_CHECKED_Betty.zip",
+    "04_CAST_CHECKED_Al_FINAL.zip",
+    "05_CAST_RAW_Al.zip",
+    "06_CAST_RAW_Betty.zip",
+    "07_CAST_RAW_Al_FINAL.zip",
+    "08_TASK_CHECKED.zip"
+  ],
+  "checks": [
+    "Eight original-arm sources and all protected task/evidence/prompt bytes match",
+    "All eight ZIP CRCs and member manifests verify",
+    "Every step has a unique return filename and role assignment",
+    "Dependency graph includes only actual preceding responses from its own arm"
+  ],
+  "remaining": "Run the eight fresh chats with actual predecessor returns; judge first outputs together. Missing predecessor is a blocker, never a simulated handoff."
+}

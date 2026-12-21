@@ -1,0 +1,20 @@
+{
+  "window_start_utc": "2026-10-28T00:00:00Z",
+  "window_end_date_inclusive": "2026-12-21",
+  "snapshot_cutoff_utc": "2026-12-21T16:30:59Z",
+  "calendar_dates_inclusive": 55,
+  "public_PRs_opened": 421,
+  "public_PRs_merged": 300,
+  "public_PRs_closed_unmerged": 110,
+  "open_in_captured_created_cohort": 11,
+  "repositories_with_captured_PRs": 53,
+  "UTC_dates_with_PR_creation_or_merge": 44,
+  "merged_on_same_UTC_date_as_creation": 288,
+  "median_PR_open_to_merge_minutes": 22.058333333333334,
+  "recorded_PR_authors": {
+    "mitchell-d00": 421
+  },
+  "scope": "Public PR lifecycle metadata across owned repositories; not every commit, deployed feature, hour worked, code contribution or use session. Includes documentation, tests and maintenance. PR opening often follows implementation; creation-to-merge is not total task time. Today is partial at snapshot cutoff.",
+  "query_reconciliation": "Created/merged/closed-unmerged searches fully paginated (10 pages). Merged-search returned299; union exposes300. Direct PR277 record confirms the extra merge; discrepancy retained.",
+  "causal_limit": "Observational operator/publication cadence, not proof the method caused speed or outperformed a control. Model calls, labor and active work hours remain unknown."
+}

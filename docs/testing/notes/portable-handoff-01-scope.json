@@ -1,0 +1,25 @@
+{
+  "schema": "portable-handoff-scope-clarification-v1",
+  "recorded_after_assessment": "e4d014f439f8cad7d3dbdf460eb9bc939ee4af2a",
+  "original_case_families": 8,
+  "configurations": 4,
+  "dependent_final_case_outcomes": 32,
+  "judgment_dimensions": 3,
+  "judgment_cells": 96,
+  "case_quote_checks": 32,
+  "planned_stage_returns": 8,
+  "received_stage_returns": 12,
+  "substantive_stage_returns": 8,
+  "first_blocker_stage_returns": 4,
+  "shared_foundation": "MPLPB-produced source/effect/state records; not an untreated non-MPLPB control",
+  "measured_additions": [
+    "Repeated role-based review of fixed evidence",
+    "Additional checked summary of the same evidence"
+  ],
+  "continuity_function": "MPLPB artifacts and state",
+  "Cast_function": "Human-directed turns and division of responsibilities",
+  "turn_test_status": "DIRECTION_RECORDED_NOT_DESIGNED_NOT_RUN",
+  "historical_results_changed": false,
+  "scope_note_path": "docs/testing/notes/portable-handoff-01-scope.md",
+  "scope_note_sha256": "5b0c283d895646e44a7f888c3c31249155dc73817eac70d0a6c34cab6287dbdb"
+}

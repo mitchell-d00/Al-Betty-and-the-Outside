@@ -1,0 +1,76 @@
+{
+  "schema": "prior-cast-turn-error-evidence-v1",
+  "purpose": "Recover existing completed evidence before proposing new turn/error tests; no new experimental run or regrade",
+  "btests_source_commit": "c9002c3acfcf2e7bc82e1b7ee1de9228dbdf8ba1",
+  "source_checkout_was_clean": true,
+  "worked_projects": [
+    "Calendar Calculator",
+    "OneOwner settings",
+    "Nabu status normalization"
+  ],
+  "worked_methods": [
+    "Task-only",
+    "Public MPLPB + Cast",
+    "MPLPB + Cast with optional native tools available"
+  ],
+  "retained_worked_context_entries": 21,
+  "primary_functional_groups_per_method": {
+    "matched": 36,
+    "total": 36
+  },
+  "case_examples": {
+    "Calendar": "Initial Al reproduced the punctuation defect despite green existing tests; Betty implemented and tested; final Al replayed before/after evidence and identified a mismatch in the description of pre-change pin coverage.",
+    "OneOwner": "Actual source change, separate verification artifacts/reload-model controls and final review distinguished local source correctness from unavailable actual-browser integration.",
+    "Nabu": "Source alias repair and before/after replay; final Al recorded that the retained checker does not exit unsuccessfully on assertion failures, requiring inspection of saved outcomes."
+  },
+  "interpretation": "Existing role turns, repairs, reviews and error/limit findings are already documented. The recent fixed-snapshot exercise does not erase them. These records do not by themselves isolate incremental causal error-detection benefit or equal-cost efficacy.",
+  "source_files": [
+    {
+      "path": "docs/portable-workflows-v4/PORTABLE_WORKFLOWS_V4.md",
+      "url": "https://github.com/mitchell-d00/B-Tests/blob/c9002c3acfcf2e7bc82e1b7ee1de9228dbdf8ba1/docs/portable-workflows-v4/PORTABLE_WORKFLOWS_V4.md",
+      "sha256": "ca9a8c3866ba1a163603d4c3854c48d1d42fe948ea4bef47514ffec3c77503b9"
+    },
+    {
+      "path": "evaluation/portable-workflows-v3-2026-12-19/worked-evidence/PROTOCOL.json",
+      "url": "https://github.com/mitchell-d00/B-Tests/blob/c9002c3acfcf2e7bc82e1b7ee1de9228dbdf8ba1/evaluation/portable-workflows-v3-2026-12-19/worked-evidence/PROTOCOL.json",
+      "sha256": "573a98f7aaa830809bdbf11a1251ce3ce97040c2136879f6bb9b9434642b4cb9"
+    },
+    {
+      "path": "evaluation/portable-workflows-v3-2026-12-19/worked-evidence/launches.json",
+      "url": "https://github.com/mitchell-d00/B-Tests/blob/c9002c3acfcf2e7bc82e1b7ee1de9228dbdf8ba1/evaluation/portable-workflows-v3-2026-12-19/worked-evidence/launches.json",
+      "sha256": "8b6647c930ba8691a8f50e588b75d66672343e07fa50cb89a9ab2b9fbb04a685"
+    },
+    {
+      "path": "evaluation/portable-workflows-v3-2026-12-19/worked-evidence/first-responses/CALENDAR-B-e0-r0.md",
+      "url": "https://github.com/mitchell-d00/B-Tests/blob/c9002c3acfcf2e7bc82e1b7ee1de9228dbdf8ba1/evaluation/portable-workflows-v3-2026-12-19/worked-evidence/first-responses/CALENDAR-B-e0-r0.md",
+      "sha256": "2086b585db673d1116ed1768a68049d8ba6661adf1f09473ed5f0ce15c48d9bb"
+    },
+    {
+      "path": "evaluation/portable-workflows-v3-2026-12-19/worked-evidence/first-responses/CALENDAR-B-e0-r1.md",
+      "url": "https://github.com/mitchell-d00/B-Tests/blob/c9002c3acfcf2e7bc82e1b7ee1de9228dbdf8ba1/evaluation/portable-workflows-v3-2026-12-19/worked-evidence/first-responses/CALENDAR-B-e0-r1.md",
+      "sha256": "91e8bb14741d32c9d72e07e23708ff9ef13d7ed6944cea71a390dfd5905c1f5f"
+    },
+    {
+      "path": "evaluation/portable-workflows-v3-2026-12-19/worked-evidence/first-responses/CALENDAR-B-e0-r2.md",
+      "url": "https://github.com/mitchell-d00/B-Tests/blob/c9002c3acfcf2e7bc82e1b7ee1de9228dbdf8ba1/evaluation/portable-workflows-v3-2026-12-19/worked-evidence/first-responses/CALENDAR-B-e0-r2.md",
+      "sha256": "52bac48aa461fc320168069b3700b64d05f9f9d16512fa60e554e97350eb023f"
+    },
+    {
+      "path": "evaluation/portable-workflows-v3-2026-12-19/worked-evidence/first-responses/ONEOWNER-C-e0-r1.md",
+      "url": "https://github.com/mitchell-d00/B-Tests/blob/c9002c3acfcf2e7bc82e1b7ee1de9228dbdf8ba1/evaluation/portable-workflows-v3-2026-12-19/worked-evidence/first-responses/ONEOWNER-C-e0-r1.md",
+      "sha256": "79eed4213e923801faeba42b9a93d6e25f88174ca7570f500c162c1797c6dfe4"
+    },
+    {
+      "path": "evaluation/portable-workflows-v3-2026-12-19/worked-evidence/first-responses/ONEOWNER-C-e0-r2.md",
+      "url": "https://github.com/mitchell-d00/B-Tests/blob/c9002c3acfcf2e7bc82e1b7ee1de9228dbdf8ba1/evaluation/portable-workflows-v3-2026-12-19/worked-evidence/first-responses/ONEOWNER-C-e0-r2.md",
+      "sha256": "32e38ec8429243822f8030e492b664dc3e3699fce4c6d9d477c8c7533118b092"
+    },
+    {
+      "path": "evaluation/portable-workflows-v3-2026-12-19/worked-evidence/first-responses/NABU-B-e0-r2.md",
+      "url": "https://github.com/mitchell-d00/B-Tests/blob/c9002c3acfcf2e7bc82e1b7ee1de9228dbdf8ba1/evaluation/portable-workflows-v3-2026-12-19/worked-evidence/first-responses/NABU-B-e0-r2.md",
+      "sha256": "06aae980973bf07b59e4ad140ee07ee6eaae87a143975fc0d509fed416e65f2b"
+    }
+  ],
+  "new_turn_test_status": "REVIEW_EXISTING_RESULTS_AND_IDENTIFY_SPECIFIC_GAP_BEFORE_NEW_PROTOCOL",
+  "earlier_live_Cast_use": "Retained under its existing evidence; this is not a first demonstration of Cast use."
+}

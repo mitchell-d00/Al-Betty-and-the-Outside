@@ -11,6 +11,16 @@ slot in the sealed A/B pilot.
 
 Ordinary development follows the instructions below.
 
+When Mitchell authorizes a Cast-relevant test in BOA, Combined MPLPB or a linked
+project, keep BOA's [testing loop](docs/testing/README.md) current with a dated,
+source-pinned receipt and a link back from the source handoff/research entry.
+Keep native software-seat checks, actual AI execution/review relays and separately
+frozen comparative trials distinct. Preserve first errors and open questions;
+do not reset documented Cast use to NOT_RUN because an inner runner makes zero
+model calls. Publish only approved summaries/evidence; private conversations,
+restricted originals and pilot holds keep their custody. Updating the log grants
+no authority to launch a new study, mutate another project or fill a pilot slot.
+
 Read [README.md](README.md), [HANDOFF.md](HANDOFF.md), and the relevant evidence before continuing. [The workflow guide](docs/WORKFLOW.md) defines Al, Betty, and Outside. Start with Al for an existing project with an artifact to inspect. Start with Betty for an initial build and leave an Al note. Mitchell directs repository actions. Use the [Al Notes channel](al-notes/README.md) for versioned advice and Betty acknowledgments. Check Mitchell’s direction separately.
 
 Before extending the experiments, read [the current experiment record](experiments/README.md). Preserve existing sealed inputs and raw results when a change motivates a new packet. Run `python -B experiments/run.py` before handing off a change to the checked rules or runner. Give the exact tested revision, checks, open state, and question for Al in the next report.

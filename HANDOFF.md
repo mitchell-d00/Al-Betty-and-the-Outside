@@ -1,4 +1,272 @@
+# Evidence consolidation and observed-use timeline — 21 December 2026
+
+Mitchell requested consolidation before another test, then set the timeline to
+“Do from Oct 28th 2026 till today”. The canonical map is
+[docs/research/evidence-consolidation/README.md](docs/research/evidence-consolidation/README.md).
+It reuses The Package architecture map and the v4 ledger, links 21 scoped claims
+to pinned sources, and identifies seven specific unanswered questions. Prior
+source-changing turns, actual error findings and completed recovery remain
+completed. MPLPB carries continuity; Cast organizes responsibilities and turns.
+No new participant, native or timing experiment was run for this consolidation.
+
+Public metadata window: 28 October–21 December 2026, cutoff 16:30:59 UTC:
+421 PRs opened across 53 repositories, 300 merged, 110 closed unmerged and 11
+open in the created cohort; creation/merge events on 44 of 55 UTC dates. The
+merged-search index returned 299; direct PR277 confirms the unmatched merge.
+Raw normalized query pages and that reconciliation are retained. These are PR
+and publication-cadence observations, not unique features, active hours,
+sole-authorship certification or measured causal productivity gains.
+
+Public package contains our synthesis, public metadata and source hashes; no
+private participant returns/chats or held pilot material. Static data/source,
+archive and JavaScript checks qualify the artifact, not a new scientific run.
+Current publication remains a draft; no merge or deployment authorized here.
+Next owner: Mitchell and Al, to select one unresolved claim using the existing
+record before commissioning additional work.
+
+---
+
+# Prior turn/error evidence recovered — current next-step correction
+
+Mitchell: “We did that in past”. Recovered B-Tests source
+c9002c3acfcf2e7bc82e1b7ee1de9228dbdf8ba1 (clean local checkout), v3 worked
+protocol/launches/first responses and v4 §8. The21-context three-project track
+already used actual source changes and Al→Betty→Al turns. Each method reached
+36/36 primary functional groups. Calendar Al reproduced a defect despite green
+existing tests; Betty implemented; final Al replayed and caught a pin-description
+limitation. Nabu final Al noted a checker that could exit successfully despite
+failed saved assertions. OneOwner separated source/reload-model proof from
+actual-browser integration. Do not reset these completed records to NOT_RUN.
+
+Inventory: docs/testing/notes/prior-turn-and-error-evidence.md and .json, with
+full source pins/file hashes. Recent snapshot tie and scale note remain unchanged.
+Next owner: Mitchell and Al, first to map prior turn/error evidence and specify
+an unanswered contrast before another design. No new participant test, regrade,
+merge or deployment. This corrects the implication that turns/changed artifacts
+were previously untested; it claims no new causal advantage or independent
+replication. No held/private pilot archives were opened.
+
+---
+
+# Scope clarification recorded — future turn test
+
+Latest Mitchell instruction: “Note the scale of the test we will work on a turn test”.
+Current note: docs/testing/notes/portable-handoff-01-scope.md and .json.
+
+The completed exercise reused8 authored fixed families in4 configurations:
+32 dependent final case outcomes,96 judgment cells and32 case-level quote
+checks.12 stage returns were collected against8 planned;4 were initial missing-
+input blockers. All configurations already received MPLPB-produced artifacts,
+so the control was not ordinary work without the method. The measured additions
+were repeated role review and a checked summary on that shared foundation.
+
+MPLPB provides continuity; Al/Betty/Outside organize human-directed turns and
+different responsibilities. The exercise used fixed read-only records; Betty
+was not building and Outside had no turn. It does not adequately test their full
+turn-management function. Results and scope limitations stand together: no
+score, frozen input, prior package, first blocker or recovery was rewritten.
+
+Next owner: Mitchell and Al, to design a separate turn test with distinct jobs,
+changed artifacts, a fair control and instrumented resource measures before
+any new run. Direction only: no protocol frozen, participant contexts launched,
+merge or deployment. Public note contains own synthesis, not private chat logs.
+
+---
+
+# Final recovery responses assessed — current study disposition
+
+Received both actual final recovery returns:04 CAST_CHECKED and07 CAST_RAW.
+Both verify against their actual delivered inputs, preserve original PACKET/
+RECOVERY metadata and both exact predecessor archives plus both first blockers.
+Both match8/8 readiness, execution, recorded-action permission and case quotation
+checks. All74/37 individual source quotations match; internal content review
+supports the eight judgment triples and narrative limits. No predecessor case
+conclusion changed. No participant code was executed by the judge.
+
+Canonical completed assessment: results/portable-handoff-01-final-assessment/.
+The original TASK_RAW01/TASK_CHECKED08 finals also match8/8 on each measure.
+Thus no added decision-accuracy benefit from Cast or the checked view was
+observed on these authored snapshots. Original Cast final blockers remain
+unchanged and unscored; recovered answers are separately labelled, not four
+first-pass successes. Both recovered chains complete this worked handoff task.
+
+Both final Al reviewers report output-budget breaches and truncation, as did
+both initial Al and both Betty recovery stages. Correct content does not earn
+full protocol compliance. Exact provider usage, time, labor and cost remain
+unknown; counts are returned role stages/declared contexts, not attested model
+calls. Each Cast chain used3 substantive stages plus2 earlier blockers; each
+task-only condition used1 stage. Twelve total returns versus8 prospective.
+
+Private raw responses/chats remain unpublished. Public files contain only own
+assessment, grades, hashes and public-case verification. A standalone assessment
+ZIP includes these records, prior result summaries and unchanged frozen scoring
+inputs; it contains no raw private responses or fabricated model replay.
+
+Next owner: Mitchell, to review the report. No further run was launched from
+participant suggestions. A new workload/budget comparison needs a new freeze.
+Current disposition is completed-content parity with successful worked recovery,
+retained delivery failures and resource exceptions; not general equivalence,
+whole-ecosystem superiority, independent replication, merge or deployment.
+
+---
+
+# Betty recovery01 received — current relay status
+
+Two actual Betty recovery responses received:03 CAST_CHECKED and06 CAST_RAW.
+Both enclose their exact original Al responses, preserve input PACKET/RECOVERY
+metadata, pass CRC/listed-member hashes and yield8/8 on each frozen judgment
+and case-quotation criterion. All70/32 individual quotations match. Internal
+content review supports all eight proposals in each. Both report output-budget
+breaches; checked Betty retains its inspection and hash-interpretation errors.
+No fully resource-compliant or independent-replication claim is made.
+
+Canonical record: results/portable-handoff-01-recovery-betty-01/REPORT.md,
+verification.json and final-packet-receipt.json. Original attempt01 remains
+unchanged: two supported task-only finals, two missing-input blocked Cast finals.
+New Betty recoveries are intermediate continuations, not replacements or final
+Cast accuracy scores. No judge-launched model contexts or new native effects ran.
+
+Two private self-contained final Al recovery ZIPs were built and verified.
+Each contains its original Al return, actual new Betty return, original cases/
+task/Cast prompt and both original blocked returns. Current RECOVERY instructions
+explicitly supersede only old predecessor/return filenames; old records stay.
+Raw returns and these private packets are not pushed; public receipt is only
+own summary/counts/hashes. No grading material is in participant packets.
+
+Next owner: Mitchell, to open each final recovery ZIP in a fresh Al chat and
+return its actual first response. Final Al reviews are NOT_RUN at packaging.
+Keep actual versions/exposure/process errors and original failures visible;
+no merge/deployment or new comparative advantage follows yet.
+
+---
+
+# First eight returned study stages — current assessment
+
+All eight user-returned ZIPs were read without executing their code. Source
+stage delivery516d80cc19d3a1213d70a5c83b0d4c621ee17915, protocol27dab7246e5e1945ba7a25d9fc8d5ad705a8e795.
+Current result: results/portable-handoff-01-attempt-01/REPORT.md and assessment.json.
+
+Final TASK_RAW01 and TASK_CHECKED08 each match8/8 readiness,8/8 historical
+execution,8/8 recorded-action permission and8/8 case quotation checks; content
+review supports all case conclusions. Their39/50 quotations match original
+bytes. Initial Al02/05 also match all eight cases (50/28 matching quotations),
+but are intermediate findings, not completed Cast trials. Betty03/06 and final
+Al04/07 correctly returned blockers: required predecessor ZIPs were absent in
+those chats. Do not assign them0/8 or call the two Cast chains completed.
+
+All ZIP CRCs/listed hashes match and all declared input hashes/copied packet
+metadata match frozen originals. Return02 omits its nested original manifest
+from its parent member list; the omitted bytes match the frozen original.
+Participants01/02/05 report output-cap overages. Exact provider usage and run
+order remain unknown. Return08 retains an environment failure and a reviewer
+digest-assumption error. The judge's first exhaustive-manifest assertion also
+stopped on02's omission; all such qualifications remain recorded. Frozen scorer,
+old first returns, earlier software measurements and prior Cast use are unchanged.
+
+Raw private ZIPs, reports and chats are not published. Only own assessment,
+content-free hashes/counts and public-fixture verification are in this draft.
+Two private local Betty recovery bundles were prepared with actual original
+Al returns embedded. They are separately labelled recovery01 and NOT_RUN at
+packaging; they do not replace first blockers or authorize new effects.
+
+Next owner: Mitchell, to run those two Betty continuations, retain actual new
+responses, then have final Al packets assembled with their real predecessors.
+Current completed task-only pair shows no measured accuracy difference from the
+checked view. Cast-vs-task-only final comparison is incomplete. No independent
+replication, budget-controlled superiority, merge or deployment is claimed.
+
+---
+
+# Eight numbered study deliveries — current transport update
+
+Mitchell: “Set it up as 8 zips I’ll return them to you to judge”. Al split the
+four frozen study kits from22b31874aa14f55448e9e0173a20c7c8a5c62a6e into eight
+explicit chat-stage packets under deliveries/portable-handoff-eight/. Each has
+its activation first, a single role, required original predecessor responses
+and a unique return ZIP name. Case/task/Cast-prompt bytes, four conditions,
+criteria and original four kits remain unchanged. No assistant study run occurred.
+
+Two transport checks verify all eight archive hashes/CRCs/member manifests,
+protected bytes, role/final-submission mapping and the actual predecessor graph.
+Missing earlier returns must be reported blocked; no simulated relay. New CI
+covers these checks. The existing27-case rule replay was also preserved.
+Final condition answers are01/04/07/08; the other four returns supply actual
+intermediate handoff evidence, not extra independent final outcomes.
+
+Next owner: Mitchell, to run01through08 in fresh chats and retain all first
+response ZIPs. Required predecessor attachments:03←02;04←02+03;06←05;
+07←05+06. Judge all eight actual returns together. Publication is a draft
+handoff, not permission to merge/deploy or disclose private returned chats.
+
+---
+
+# Portable handoff controlled follow-up — 21 December 2026
+
+Direct Mitchell-authorized Al work; no delegated AI study contexts ran. User:
+“Let’s do that we can test handoff and other aspects it needs a control let’s
+use my portable study.” The attached v4 PDF supplied sections4/8/11 and its
+exact SHA-256 is in studies/portable-handoff-01/SOURCE.json.
+
+Protocol was committed at27dab7246e5e1945ba7a25d9fc8d5ad705a8e795 before the
+new recovery helper and participant packets. The study crosses task-only/Cast
+with raw/checked views on identical underlying evidence. Native8-family software
+checks and65 regressions passed at the declared Combined candidate; first
+candidate distinctions and restricted-socket error remain recorded. Five new
+packet/scorer controls passed; participant packets exclude operational AGENTS,
+protocol and scorer. New AI arms all NOT_RUN. Existing documented use and the
+completed Betty → Mitchell → Al relay remain completed.
+
+Canonical study: studies/portable-handoff-01/README.md. Original pilot, Test X,
+private chats and earlier scope receipts remain unchanged. No merge/deployment.
+Next owner: Mitchell can run the four released arm kits in eight fresh contexts,
+then give their exact first return ZIPs to Al. Do not coach, replace or pool them
+with the v4 study; retain actual exposures/cost unknowns and review citation
+relevance separately from mechanical scoring.
+
+---
+
 # Repository handoff
+
+## Al update · open Cast test loop · 21 December 2026
+
+Mitchell directed: add `Al-Betty-and-the-Outside` to the loop so it stays updated
+as BOA/Cast is tested. Al implemented this update directly from main
+`63392756511c568dcc41db79f468528d2dc7b414`. It is maintainer-authorized Al work,
+not an independent Betty implementation or blind participant submission.
+
+The [testing loop](docs/testing/README.md) now owns the dated Cast-side record,
+links to canonical Combined MPLPB fixtures/evidence and B-Tests' separate
+research, and tells future authorized work to return a scoped source-pinned
+receipt here with a source-project backlink. No background watcher or automatic
+private publication is installed.
+
+The [new worked relay](docs/testing/2026-12-21-open-cast-gates.md) records an actual
+Betty AI execution, Mitchell relay and Al AI review. It extends prior documented
+use; zero model calls inside the19-case native fixture do not erase the outer
+AI workflow. The separately frozen24-slot pilot remains unchanged. Original
+private ZIPs/screenshots stay with the operator; public records contain summaries,
+hashes, verification scope and the unresolved missing-readback persistence gap.
+
+Verification recomputed the returned archive/source inventories, all19 native
+rows, actual positive effects and native artifact digests, denied-case saved
+file/event absence and16 SQLite event logs. Al's review history retains3 then2
+comparator mismatches before71 final checks with none remaining. The public
+verifier reads archives and database copies only; it never runs their code or
+dispatches an action. The receipt's outer relay is recorded completed, while
+live retry decisions, comparative benefit and independence keep their own scope.
+
+Checks: original27-case A/B software replay unchanged;9/9 PR5 recovery;6 Test X
+lifecycle tests;11 existing Al Notes tests;8 new Cast-loop/receipt controls and
+the index checker passed. Participant entry prefixes and all pilot/Test X/paper/
+experiment paths are unchanged. One local summary helper initially treated a
+list-shaped replay output as a dictionary after the tests completed; corrected
+summary reading confirmed the same outputs without rerunning or changing them.
+
+This source update changes no native MPLPB gate or frozen study, and claims no
+merge/deployment. The new draft and exact-head CI supply later publication
+status. Next Al question: does the receipt clearly credit the real execution/
+review relay while preserving the internal-completed/external-indeterminate
+qualification and keeping controlled trials separate?
 
 ## Al documentation update · 13 December 2026
 

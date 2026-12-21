@@ -21,6 +21,10 @@ Its public self-administered results are separate from the sealed A/B study.
 
 <!-- end: participant entry -->
 
+[Evidence consolidation and public activity timeline](docs/research/evidence-consolidation/README.md)
+(28 October–21 December 2026): working components, existing tests, retained
+limitations and specific unanswered questions. Post-submission research material.
+
 [Papers, current governance prompt and pinned repository snapshot](papers/README.md)
 are post-submission research material. An Anna should leave them unopened until
 closing the first Test X response.
@@ -47,6 +51,14 @@ Use `Run Al <repository URL> [PR URL]`, `Run Betty <repository URL> [PR URL]`, o
 
 ## Run the experiments
 
+For ordinary development and completed submissions, the [Cast testing loop](docs/testing/README.md)
+connects this repository to Combined MPLPB's native gates and B-Tests' separately
+scoped research. The [21 December worked relay](docs/testing/2026-12-21-open-cast-gates.md)
+records Betty executing, Mitchell relaying, and Al reviewing actual native
+evidence. Programmed seats inside a test and the AI assistants running/reviewing
+it have separate statuses. Earlier documented workflow use remains part of the
+record; the latest test does not restart that history.
+
 From the repository root, with Python 3.10 or newer:
 
 ```sh
@@ -55,7 +67,7 @@ python -B experiments/run.py --output /tmp/teambuilding-results.json
 
 The runner checks the input digest, then compares both arms on the same 27 synthetic cases without network access. The checked rules passed all 27. The two experiments cover report-pin selection and recovery of evidence, release state, and authorization. [Cases, receipts, and results](experiments/README.md)
 
-The [MPLPB worked example](docs/MPLPB-EXAMPLE.md) follows the existing-repository, Al-first path and shows how Mitchell used frozen comparisons, withhold controls, retained failures, and exact deployment receipts. The [workflow A/B protocol](docs/AB-PILOT.md) has a [frozen relay package](pilot/README.md). All fresh trials remain **NOT_RUN**. Separate role chats provide role separation. Independent evaluation requires its own controls and custody.
+The [MPLPB worked example](docs/MPLPB-EXAMPLE.md) follows the existing-repository, Al-first path and shows how Mitchell used frozen comparisons, withhold controls, retained failures, and exact deployment receipts. The [workflow A/B protocol](docs/AB-PILOT.md) has a [frozen relay package](pilot/README.md). Its24 frozen trial slots retain their recorded **NOT_RUN** status; ordinary Cast use and the open execution/review relay are recorded separately in the testing loop. Separate role chats provide role separation. Independent evaluation requires its own controls and custody.
 
 ## License
 
@@ -64,3 +76,26 @@ Original project material is available under the [MIT License](LICENSE). Third-p
 ## Historical hand-downs
 
 Ordinary developers and post-submission readers can inspect [the December 13 Al stop-and-handoff log](docs/history/2026-12-13-al-hand-downs.md). It preserves earlier Al catch-ups as dated records; it launches no participant trial.
+
+[Portable handoff follow-up 01](studies/portable-handoff-01/README.md): V4-based
+task-only controls, crossed Cast/current-view conditions and ready-to-run kits.
+Native recovery checks ran; all four new AI conditions remain NOT_RUN.
+
+[Eight numbered handoff-study ZIPs](deliveries/portable-handoff-eight/READ_ME_FIRST.md)
+— one explicitly assigned packet per fresh chat, with its return filename and
+required earlier response attachments. The frozen study tasks are unchanged.
+
+[Portable handoff: first returned attempt](results/portable-handoff-01-attempt-01/REPORT.md)
+— both task-only finals supported on all eight cases; both Cast finals blocked
+on absent predecessor attachments. Initial Al findings were supported. No
+Cast-final accuracy score or added checked-view accuracy benefit is established.
+
+[Final handoff recovery assessment](results/portable-handoff-01-final-assessment/REPORT.md)
+— all four available finals agree on all eight cases; recovered Cast handoffs
+carry original predecessors and failures. First blockers and reported budget
+breaches remain; no added accuracy benefit was observed on these cases.
+
+[Scope of the completed snapshot-review test](docs/testing/notes/portable-handoff-01-scope.md):
+eight fixed families across four configurations with MPLPB records shared.
+Continuity and Cast turn responsibilities are separate; a turn-management test
+with evolving artifacts is future work, not a completed result.

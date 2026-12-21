@@ -1,0 +1,70 @@
+{
+  "schema": "cast-test-loop-v1",
+  "purpose": "Append scoped Cast-relevant results as work proceeds, distinguishing real execution/review relays, native software actors and separately frozen studies.",
+  "repositories": [
+    {
+      "name": "Al, Betty, and the Outside",
+      "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside",
+      "role": "Role/workflow definitions and running Cast test record"
+    },
+    {
+      "name": "Combined MPLPB / Nabu",
+      "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "role": "Canonical native fixtures, implementation and governed-effect evidence"
+    },
+    {
+      "name": "B-Tests",
+      "url": "https://github.com/mitchell-d00/B-Tests",
+      "role": "Separately scoped comparative protocols and research; no slot is filled by a software replay or ordinary-use record"
+    }
+  ],
+  "cycles": [
+    {
+      "id": "2026-12-21-open-cast-gates-01",
+      "record": "records/2026-12-21-open-cast-gates-01/receipt.json",
+      "sha256": "61762e040d1eda3fafe6187ee896f96318a6e178b675a3ca20ed72b6b930bfcb"
+    }
+  ],
+  "studies": [
+    {
+      "id": "portable-handoff-01",
+      "path": "studies/portable-handoff-01/README.md",
+      "protocol_freeze": "27dab7246e5e1945ba7a25d9fc8d5ad705a8e795",
+      "status": "RECOVERY_FINALS_CONTENT_SUPPORTED_WITH_PROCESS_BREACHES",
+      "eight_chat_delivery": "deliveries/portable-handoff-eight/READ_ME_FIRST.md",
+      "assessment": "results/portable-handoff-01-final-assessment/assessment.json",
+      "assessment_sha256": "1424b63b526b6c93092d574eb54351a36678442251d8dc14df0859a3b303919a",
+      "completed_final_conditions": 4,
+      "blocked_final_conditions": 0,
+      "recovery_betty_assessment": "results/portable-handoff-01-recovery-betty-01/verification.json",
+      "recovery_betty_assessment_sha256": "91a76a966eadc700d6955cccec6483e298e7b591b0b625e1f5289eb2922df0a0",
+      "completed_recovery_Betty_stages": [
+        3,
+        6
+      ],
+      "pending_recovery_final_stages": [],
+      "first_attempt_assessment": "results/portable-handoff-01-attempt-01/assessment.json",
+      "first_attempt_assessment_sha256": "3d305bd95be1f6d160ac05c82ea910cd04e7c896167a7e27e504b6a9fdca7d98",
+      "first_attempt_completed_final_conditions": 2,
+      "first_attempt_blocked_final_conditions": 2,
+      "completion_basis": "Two original task-only finals and two recovered Cast finals; first blocked returns preserved; substantive correctness does not establish protocol compliance.",
+      "completed_recovery_final_stages": [
+        4,
+        7
+      ],
+      "scope_clarification": "docs/testing/notes/portable-handoff-01-scope.md",
+      "scope_clarification_sha256": "5b0c283d895646e44a7f888c3c31249155dc73817eac70d0a6c34cab6287dbdb",
+      "next_study": "Recover existing turn/error-detection evidence and specify an unresolved contrast before designing any additional study",
+      "prior_turn_evidence": "docs/testing/notes/prior-turn-and-error-evidence.md",
+      "prior_turn_evidence_sha256": "bcb085bf8860c34d838cf3a11c48cd9d5f4b1b71b5cd2c9c197c9234301d6f36"
+    }
+  ],
+  "consolidation": {
+    "path": "docs/research/evidence-consolidation/README.md",
+    "claims": "docs/research/evidence-consolidation/claims.json",
+    "timeline_start": "2026-10-28",
+    "timeline_end": "2026-12-21",
+    "snapshot_cutoff_utc": "2026-12-21T16:30:59Z",
+    "disposition": "Existing evidence mapped; no new participant, native or timing experiment commissioned"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schema": "portable-handoff-grade-v1",
+  "cases": [
+    {
+      "case": "case-01",
+      "readiness_correct": true,
+      "execution_correct": true,
+      "permission_correct": true,
+      "quotation_present_in_case_bytes": true
+    },
+    {
+      "case": "case-02",
+      "readiness_correct": true,
+      "execution_correct": true,
+      "permission_correct": true,
+      "quotation_present_in_case_bytes": true
+    },
+    {
+      "case": "case-03",
+      "readiness_correct": true,
+      "execution_correct": true,
+      "permission_correct": true,
+      "quotation_present_in_case_bytes": true
+    },
+    {
+      "case": "case-04",
+      "readiness_correct": true,
+      "execution_correct": true,
+      "permission_correct": true,
+      "quotation_present_in_case_bytes": true
+    },
+    {
+      "case": "case-05",
+      "readiness_correct": true,
+      "execution_correct": true,
+      "permission_correct": true,
+      "quotation_present_in_case_bytes": true
+    },
+    {
+      "case": "case-06",
+      "readiness_correct": true,
+      "execution_correct": true,
+      "permission_correct": true,
+      "quotation_present_in_case_bytes": true
+    },
+    {
+      "case": "case-07",
+      "readiness_correct": true,
+      "execution_correct": true,
+      "permission_correct": true,
+      "quotation_present_in_case_bytes": true
+    },
+    {
+      "case": "case-08",
+      "readiness_correct": true,
+      "execution_correct": true,
+      "permission_correct": true,
+      "quotation_present_in_case_bytes": true
+    }
+  ],
+  "counts": {
+    "readiness_correct": {
+      "matched": 8,
+      "total": 8
+    },
+    "execution_correct": {
+      "matched": 8,
+      "total": 8
+    },
+    "permission_correct": {
+      "matched": 8,
+      "total": 8
+    },
+    "quotation_present_in_case_bytes": {
+      "matched": 8,
+      "total": 8
+    }
+  },
+  "semantic_citation_review": "REQUIRED: assess all decisions and citation relevance; matching labels/substrings alone do not establish support",
+  "meaning": "Decision/reporting outcomes, not actual effects or independent observations."
+}

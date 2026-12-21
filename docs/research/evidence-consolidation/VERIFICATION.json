@@ -1,0 +1,9 @@
+{
+  "kind": "Static artifact validation; not a new experiment",
+  "source_files_verified_by_SHA256": 22,
+  "source_pin_verification": "All 22 hashes matched the retained exact source files at build time",
+  "javascript": "Extracted interactive script passes node --check",
+  "local_markdown_links": "All local targets exist",
+  "archive": "CRC and manifest member digests verified",
+  "browser_interaction": "NOT_RUN; no human UI smoke-test claimed"
+}

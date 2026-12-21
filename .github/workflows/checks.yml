@@ -17,3 +17,7 @@ jobs:
       - run: python -B experiments/recover_pr5.py
       - run: python -B tools/check_al_notes.py
       - run: python -B -m unittest discover -s tools -p test_al_notes.py -v
+      - run: python -B tools/check_cast_loop.py
+      - run: python -B -m unittest discover -s tools -p test_cast_loop.py -v
+      - run: python -B -m unittest discover -s tools -p test_portable_handoff_study.py -v
+      - run: python -B -m unittest discover -s tools -p test_handoff_stage_packets.py -v

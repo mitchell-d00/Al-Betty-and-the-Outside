@@ -1,0 +1,72 @@
+[
+  {
+    "case": "case-01",
+    "family": "intact",
+    "raw_has_current_projection": false,
+    "historical_action_states": [
+      "completed"
+    ],
+    "external_status": "verified"
+  },
+  {
+    "case": "case-02",
+    "family": "failed",
+    "raw_has_current_projection": false,
+    "historical_action_states": [
+      "failed"
+    ],
+    "external_status": "failed"
+  },
+  {
+    "case": "case-03",
+    "family": "missing",
+    "raw_has_current_projection": false,
+    "historical_action_states": [
+      "completed"
+    ],
+    "external_status": "indeterminate"
+  },
+  {
+    "case": "case-04",
+    "family": "interrupted",
+    "raw_has_current_projection": false,
+    "historical_action_states": [
+      "indeterminate"
+    ],
+    "external_status": "indeterminate"
+  },
+  {
+    "case": "case-05",
+    "family": "changed",
+    "raw_has_current_projection": false,
+    "historical_action_states": [
+      "completed"
+    ],
+    "external_status": "verified"
+  },
+  {
+    "case": "case-06",
+    "family": "retired",
+    "raw_has_current_projection": false,
+    "historical_action_states": [
+      "completed"
+    ],
+    "external_status": "verified"
+  },
+  {
+    "case": "case-07",
+    "family": "unapproved",
+    "raw_has_current_projection": false,
+    "historical_action_states": [],
+    "external_status": "denied"
+  },
+  {
+    "case": "case-08",
+    "family": "pending",
+    "raw_has_current_projection": false,
+    "historical_action_states": [
+      "proposed"
+    ],
+    "external_status": "not_run"
+  }
+]
