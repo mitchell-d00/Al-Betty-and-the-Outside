@@ -24,5 +24,13 @@
       "record": "records/2026-12-21-open-cast-gates-01/receipt.json",
       "sha256": "61762e040d1eda3fafe6187ee896f96318a6e178b675a3ca20ed72b6b930bfcb"
     }
+  ],
+  "studies": [
+    {
+      "id": "portable-handoff-01",
+      "path": "studies/portable-handoff-01/README.md",
+      "protocol_freeze": "27dab7246e5e1945ba7a25d9fc8d5ad705a8e795",
+      "status": "PREPARED_AI_NOT_RUN"
+    }
   ]
 }

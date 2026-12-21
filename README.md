@@ -72,3 +72,7 @@ Original project material is available under the [MIT License](LICENSE). Third-p
 ## Historical hand-downs
 
 Ordinary developers and post-submission readers can inspect [the December 13 Al stop-and-handoff log](docs/history/2026-12-13-al-hand-downs.md). It preserves earlier Al catch-ups as dated records; it launches no participant trial.
+
+[Portable handoff follow-up 01](studies/portable-handoff-01/README.md): V4-based
+task-only controls, crossed Cast/current-view conditions and ready-to-run kits.
+Native recovery checks ran; all four new AI conditions remain NOT_RUN.

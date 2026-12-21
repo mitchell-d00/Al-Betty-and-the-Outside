@@ -1,3 +1,28 @@
+# Portable handoff controlled follow-up — 21 December 2026
+
+Direct Mitchell-authorized Al work; no delegated AI study contexts ran. User:
+“Let’s do that we can test handoff and other aspects it needs a control let’s
+use my portable study.” The attached v4 PDF supplied sections4/8/11 and its
+exact SHA-256 is in studies/portable-handoff-01/SOURCE.json.
+
+Protocol was committed at27dab7246e5e1945ba7a25d9fc8d5ad705a8e795 before the
+new recovery helper and participant packets. The study crosses task-only/Cast
+with raw/checked views on identical underlying evidence. Native8-family software
+checks and65 regressions passed at the declared Combined candidate; first
+candidate distinctions and restricted-socket error remain recorded. Five new
+packet/scorer controls passed; participant packets exclude operational AGENTS,
+protocol and scorer. New AI arms all NOT_RUN. Existing documented use and the
+completed Betty → Mitchell → Al relay remain completed.
+
+Canonical study: studies/portable-handoff-01/README.md. Original pilot, Test X,
+private chats and earlier scope receipts remain unchanged. No merge/deployment.
+Next owner: Mitchell can run the four released arm kits in eight fresh contexts,
+then give their exact first return ZIPs to Al. Do not coach, replace or pool them
+with the v4 study; retain actual exposures/cost unknowns and review citation
+relevance separately from mechanical scoring.
+
+---
+
 # Repository handoff
 
 ## Al update · open Cast test loop · 21 December 2026

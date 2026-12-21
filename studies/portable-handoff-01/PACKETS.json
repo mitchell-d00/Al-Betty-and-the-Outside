@@ -1,0 +1,30 @@
+[
+  {
+    "arm": "TASK_RAW",
+    "path": "participant-kits/TASK_RAW.zip",
+    "sha256": "7ab975b90a89dfb51934820884cd6f806bfd4fb142c5756ffcee17e8c896a5e8",
+    "members": 35,
+    "contexts": 1
+  },
+  {
+    "arm": "CAST_RAW",
+    "path": "participant-kits/CAST_RAW.zip",
+    "sha256": "57ec98e12b33571f9a433c6bb1aebe403404b1a5bd639b144f76900467c5b0d0",
+    "members": 36,
+    "contexts": 3
+  },
+  {
+    "arm": "TASK_CHECKED",
+    "path": "participant-kits/TASK_CHECKED.zip",
+    "sha256": "e38c2d1dc9fc81d87ae7a6744b58c76bad1af8ce84dfa8b4eb2ab09af6a11365",
+    "members": 43,
+    "contexts": 1
+  },
+  {
+    "arm": "CAST_CHECKED",
+    "path": "participant-kits/CAST_CHECKED.zip",
+    "sha256": "2ad251415f0a628caba4733693a66c53a1602da0247898b94d41dd514734ab84",
+    "members": 44,
+    "contexts": 3
+  }
+]

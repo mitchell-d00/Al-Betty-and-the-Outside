@@ -72,7 +72,15 @@ def check(root=ROOT):
         if hashlib.sha256(verification_path.read_bytes()).hexdigest() != record['verification']['sha256']:
             raise ValueError('Verification receipt changed')
         validate_record(record, load(verification_path))
-    return {'cycles': len(ids), 'status':'index_and_scope_checked',
+    for study in index.get('studies', []):
+        if not re.fullmatch('[0-9a-f]{40}', study['protocol_freeze']):
+            raise ValueError('Study protocol requires a full prospective source pin')
+        entry = safe(Path(root), study['path'])
+        if not entry.is_file():
+            raise ValueError('Study entry is missing')
+        if study['status'] == 'PREPARED_AI_NOT_RUN' and 'all four new AI conditions NOT_RUN' not in entry.read_text():
+            raise ValueError('Prepared study status disagrees with its entry')
+    return {'cycles': len(ids), 'studies': len(index.get('studies', [])), 'status':'index_and_scope_checked',
             'meaning':'Recorded public metadata checked; no new participant or private execution inferred.'}
 
 

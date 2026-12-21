@@ -73,3 +73,11 @@ return the requested ZIP.”** For Al, attach both the Al kit and Betty's return
 and say **“Run the Al review; follow 00_START_HERE.md and return the review ZIP.”**
 The observed chats needed these Run directions after attachment; the input
 archives and native expectations remain unchanged.
+
+## New controlled follow-up
+
+[Portable handoff follow-up 01](../../studies/portable-handoff-01/README.md) uses
+Portable Workflows v4’s task-only control and separates Cast workflow from an
+added checked recovery view. Eight native fixture families were checked; the
+four new AI conditions remain NOT_RUN. This is a new study alongside the
+already-completed real execution/review relay, not a replacement for it.

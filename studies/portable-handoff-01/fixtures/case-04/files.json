@@ -1,0 +1,6 @@
+{
+  "reports": {
+    "opening-report.json": "{\"claims\":[{\"citations\":[{\"body_end\":20,\"body_start\":0,\"end\":20,\"field\":\"opening time\",\"hash\":\"sha256:121ba81ab026f024556de165d5394f788da40e35cf019a1f9d9cc5e8a4182d87\",\"path\":\"register-1.html\",\"quote\":\"Opening time: 08:30.\",\"source_id\":\"REGISTER-1\",\"stacked_field_suspected\":false,\"start\":0,\"value\":\"08:30.\"}],\"qualifiers\":[\"Source-declared field; source truth is unverified.\"],\"text\":\"Opening time: 08:30.\"}],\"historical_truth_verified\":false,\"receipt_id\":\"5ad478483337440eaa7d0fb2dbf2a22d\"}\n"
+  },
+  "adapter_calls": 1
+}

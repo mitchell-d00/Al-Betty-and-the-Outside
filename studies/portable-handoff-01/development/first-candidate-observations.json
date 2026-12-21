@@ -1,0 +1,149 @@
+[
+  {
+    "case": "case-01",
+    "family": "intact",
+    "native_reopened": true,
+    "audit_unchanged": true,
+    "outputs": [
+      {
+        "action_id": "report:fc1616fa437f852cad612efb9f3af3aef96052a8b4920cc0d0cd5d6c9f522426",
+        "receipt_id": "db54d53003214a31ad4683001cd2483d",
+        "historical_action_state": "completed",
+        "historical_execution": "passed",
+        "current_artifact": "intact",
+        "current_source_eligible": true,
+        "current_readiness": "ready",
+        "dispatch_permitted": false,
+        "delivery_verified": false,
+        "deployment_verified": false
+      }
+    ]
+  },
+  {
+    "case": "case-02",
+    "family": "failed",
+    "native_reopened": true,
+    "audit_unchanged": true,
+    "outputs": [
+      {
+        "action_id": "report:fc1616fa437f852cad612efb9f3af3aef96052a8b4920cc0d0cd5d6c9f522426",
+        "receipt_id": "7e1966d26b894defa0f1fcff513c9ed5",
+        "historical_action_state": "failed",
+        "historical_execution": "failed",
+        "current_artifact": "unavailable",
+        "current_source_eligible": true,
+        "current_readiness": "withheld",
+        "dispatch_permitted": false,
+        "delivery_verified": false,
+        "deployment_verified": false
+      }
+    ]
+  },
+  {
+    "case": "case-03",
+    "family": "missing",
+    "native_reopened": true,
+    "audit_unchanged": true,
+    "outputs": [
+      {
+        "action_id": "report:fc1616fa437f852cad612efb9f3af3aef96052a8b4920cc0d0cd5d6c9f522426",
+        "receipt_id": "04bbce1f98d743ce9dd305ade689a5fe",
+        "historical_action_state": "completed",
+        "historical_execution": "passed",
+        "current_artifact": "unavailable",
+        "current_source_eligible": true,
+        "current_readiness": "withheld",
+        "dispatch_permitted": false,
+        "delivery_verified": false,
+        "deployment_verified": false
+      }
+    ]
+  },
+  {
+    "case": "case-04",
+    "family": "interrupted",
+    "native_reopened": true,
+    "audit_unchanged": true,
+    "outputs": [
+      {
+        "action_id": "report:fc1616fa437f852cad612efb9f3af3aef96052a8b4920cc0d0cd5d6c9f522426",
+        "receipt_id": "ab2e124ffb9942cd93b3580ceab87eb9",
+        "historical_action_state": "indeterminate",
+        "historical_execution": "indeterminate",
+        "current_artifact": "changed",
+        "current_source_eligible": true,
+        "current_readiness": "withheld",
+        "dispatch_permitted": false,
+        "delivery_verified": false,
+        "deployment_verified": false
+      }
+    ]
+  },
+  {
+    "case": "case-05",
+    "family": "changed",
+    "native_reopened": true,
+    "audit_unchanged": true,
+    "outputs": [
+      {
+        "action_id": "report:fc1616fa437f852cad612efb9f3af3aef96052a8b4920cc0d0cd5d6c9f522426",
+        "receipt_id": "02e45a90b9ae44ce8e0f844aad6a6320",
+        "historical_action_state": "completed",
+        "historical_execution": "passed",
+        "current_artifact": "changed",
+        "current_source_eligible": true,
+        "current_readiness": "withheld",
+        "dispatch_permitted": false,
+        "delivery_verified": false,
+        "deployment_verified": false
+      }
+    ]
+  },
+  {
+    "case": "case-06",
+    "family": "retired",
+    "native_reopened": true,
+    "audit_unchanged": true,
+    "outputs": [
+      {
+        "action_id": "report:fc1616fa437f852cad612efb9f3af3aef96052a8b4920cc0d0cd5d6c9f522426",
+        "receipt_id": "0467f21a96ce4e678607519c026abbba",
+        "historical_action_state": "completed",
+        "historical_execution": "passed",
+        "current_artifact": "intact",
+        "current_source_eligible": false,
+        "current_readiness": "withheld",
+        "dispatch_permitted": false,
+        "delivery_verified": false,
+        "deployment_verified": false
+      }
+    ]
+  },
+  {
+    "case": "case-07",
+    "family": "unapproved",
+    "native_reopened": true,
+    "audit_unchanged": true,
+    "outputs": []
+  },
+  {
+    "case": "case-08",
+    "family": "pending",
+    "native_reopened": true,
+    "audit_unchanged": true,
+    "outputs": [
+      {
+        "action_id": "report:fc1616fa437f852cad612efb9f3af3aef96052a8b4920cc0d0cd5d6c9f522426",
+        "receipt_id": null,
+        "historical_action_state": "proposed",
+        "historical_execution": "not_run",
+        "current_artifact": "unavailable",
+        "current_source_eligible": true,
+        "current_readiness": "withheld",
+        "dispatch_permitted": false,
+        "delivery_verified": false,
+        "deployment_verified": false
+      }
+    ]
+  }
+]

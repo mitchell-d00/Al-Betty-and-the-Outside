@@ -1,0 +1,556 @@
+{
+  "schema": "mplpb-work-v1",
+  "head": {
+    "seq": 7,
+    "hash": "sha256:a0c87ca11bf61698dda1bd0907c5ec7e3cfd6abb3d4457d66831f16ff507f429"
+  },
+  "events": [
+    {
+      "actor": "host",
+      "id": "95c32bc321e340368b2d4a8eb9307d7b",
+      "implementation_sha256": {
+        "__init__.py": "5015f3af15da1efed8d2f32bfb0c42a3d24d7c4fec53865dc96b8361db34a393",
+        "__main__.py": "ba0b01c7c197d8c5650b8660ffd1e4ee2098e4b76f8a002112587db625ebb89c",
+        "answer_router.py": "ba1b1f3fc00710424d5b3118ab08ca560478439cad316b2c9c61d87a05b594e0",
+        "api.py": "707ea30e52860be890c4543c2cb7ab859d57a07ec6543e7d77d62ce8e6a14b9c",
+        "article.py": "141a301a0e3a6b7d076a14cc9639769fb90f25dc33aa01073e692bf5d9b033bb",
+        "byte_audit.py": "cdf24131c1f55c6a9099904705869fcb062c98210befd71f567716a85bc753f9",
+        "candidate_workspace.py": "74fd28037d4c10cfe1164a7fa04ee53de4c0e6be63401e675762a1a7a9249290",
+        "classing.py": "18f1c39174ce93d5042755fd347ababeb03410540b100d2054d36cbea18ea283",
+        "errors.py": "633c7042a803a259e33db177b303dfd1d6ad5bc038f1908a3f70e469a966615a",
+        "event_candidates.py": "8f112257f0543c91962aaedf08d1eb50dea487c2c8240c9945ad648ee9d809ae",
+        "historical_evidence.py": "6df11d05a2f147ae465d639b1f4ecd381436b4757f1ff7e0b6e8f56fbc05e39a",
+        "historical_review.py": "d89c6be6128f252ce26991ab6770392af1e6e72d7212d4e40fb674e3f2dd6636",
+        "historical_verifier.py": "db8837312f845476a18bc33d9492bdc737d1d8b18d2a5812698dd683d7088c1a",
+        "investigation.py": "3cc779874ceec15ced80534faaad95b3929c026daffd462da24fa70f20ca8ed2",
+        "ledger_generations.py": "941a5526eefbac033a4320c0375c01c795708ec45c63b3cb3047edef26b13854",
+        "local_artifacts.py": "4d1259e54ff3923fa402a53bf7353115b71f724f9afd1f875e1109a6784bef56",
+        "mnemosyne.py": "c5901d936100e4edfeac8a4fce5862868b1623b76f2aba33017d0c25c701b43b",
+        "model.py": "5613a66d2b637b26ae900d5966d6680aa86f0eedf02bf80cbb794c42f8e51e74",
+        "pinned_documentary_inspection.py": "487f8a7fa7712603351a37f553e3976e806f4cd1a840b69bd078217f19e021aa",
+        "prose_evidence.py": "8a88fdd1586e7ef22d5e91edbe57c220979502d0a7e7f1060f738b431d811b24",
+        "prose_relations.py": "d2ca7e6aad04adc4cd08dae8683e57af4630a1b9daea2b720e900ddaec722d52",
+        "semantic_triage.py": "bb75ecd3c99f2e2b9aa3259cc0fe67d5d9831125ef3093e76f63f4598b9ecaee",
+        "sorter.py": "0e8eb56604ba34f3eaf5be85f3c0787c3ce40bb2ecf68809c040ca2fff38834e",
+        "sorter_excerpts.py": "66cc245e6781b1fcf748b66bc84ae46baeb67326d001019d8267532702c0463a",
+        "sorter_explorer.py": "56269f976ad89860e123640cc38305ef056e39287e77b684015aca180fb74181",
+        "sorter_suggestions.py": "91d3b618eaba949397caab57263d76b3aa20362e7446cff83c441e6cb0860f61",
+        "sorter_v2.py": "130281428af23ac2790da9a0030f8e62918974ff65b4395c0de79f9094dbade4",
+        "source_mapping.py": "5688b65b4cd392c0da298f2eda5d422a95248dadcbf55984e125f8b54a2c5612",
+        "source_notes.py": "0337b560f4a545eb50570f8781a71dd11c857134a8a66e009a9444d683365ca5",
+        "source_support.py": "a3460d71ca56141ac43f387f093854fc41f286369c7a9f5e6832e77fa38493b9",
+        "store.py": "1f40a999430c80bcc1a907f77ddefe41acd63a7ccdbe48ed2fa9526beb8e2218",
+        "thesaurus.py": "25a07a4bfa46c4cc5ef0d868ad3ee5a7e71e2c7daf485ec93ea0fe699afb454e",
+        "training.py": "bd779f257e13669a3967c16f8c6ad451b55157cd71865f6ae8135f5f3e488085"
+      },
+      "payload": {
+        "authority_hash": "c126ebdf702b7782010c3971a8ea56bd8660a7cff9c27bf58999da70425b883d",
+        "corpora": {
+          "demo": "/tmp/tmpxm1ua0gh/corpus"
+        }
+      },
+      "prev": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+      "schema": "mplpb-work-v1",
+      "seq": 1,
+      "time": 1797857292.1722336,
+      "type": "initialize"
+    },
+    {
+      "actor": "host",
+      "id": "59d9d06994a149e39139f6b573a384b0",
+      "implementation_sha256": {
+        "__init__.py": "5015f3af15da1efed8d2f32bfb0c42a3d24d7c4fec53865dc96b8361db34a393",
+        "__main__.py": "ba0b01c7c197d8c5650b8660ffd1e4ee2098e4b76f8a002112587db625ebb89c",
+        "answer_router.py": "ba1b1f3fc00710424d5b3118ab08ca560478439cad316b2c9c61d87a05b594e0",
+        "api.py": "707ea30e52860be890c4543c2cb7ab859d57a07ec6543e7d77d62ce8e6a14b9c",
+        "article.py": "141a301a0e3a6b7d076a14cc9639769fb90f25dc33aa01073e692bf5d9b033bb",
+        "byte_audit.py": "cdf24131c1f55c6a9099904705869fcb062c98210befd71f567716a85bc753f9",
+        "candidate_workspace.py": "74fd28037d4c10cfe1164a7fa04ee53de4c0e6be63401e675762a1a7a9249290",
+        "classing.py": "18f1c39174ce93d5042755fd347ababeb03410540b100d2054d36cbea18ea283",
+        "errors.py": "633c7042a803a259e33db177b303dfd1d6ad5bc038f1908a3f70e469a966615a",
+        "event_candidates.py": "8f112257f0543c91962aaedf08d1eb50dea487c2c8240c9945ad648ee9d809ae",
+        "historical_evidence.py": "6df11d05a2f147ae465d639b1f4ecd381436b4757f1ff7e0b6e8f56fbc05e39a",
+        "historical_review.py": "d89c6be6128f252ce26991ab6770392af1e6e72d7212d4e40fb674e3f2dd6636",
+        "historical_verifier.py": "db8837312f845476a18bc33d9492bdc737d1d8b18d2a5812698dd683d7088c1a",
+        "investigation.py": "3cc779874ceec15ced80534faaad95b3929c026daffd462da24fa70f20ca8ed2",
+        "ledger_generations.py": "941a5526eefbac033a4320c0375c01c795708ec45c63b3cb3047edef26b13854",
+        "local_artifacts.py": "4d1259e54ff3923fa402a53bf7353115b71f724f9afd1f875e1109a6784bef56",
+        "mnemosyne.py": "c5901d936100e4edfeac8a4fce5862868b1623b76f2aba33017d0c25c701b43b",
+        "model.py": "5613a66d2b637b26ae900d5966d6680aa86f0eedf02bf80cbb794c42f8e51e74",
+        "pinned_documentary_inspection.py": "487f8a7fa7712603351a37f553e3976e806f4cd1a840b69bd078217f19e021aa",
+        "prose_evidence.py": "8a88fdd1586e7ef22d5e91edbe57c220979502d0a7e7f1060f738b431d811b24",
+        "prose_relations.py": "d2ca7e6aad04adc4cd08dae8683e57af4630a1b9daea2b720e900ddaec722d52",
+        "semantic_triage.py": "bb75ecd3c99f2e2b9aa3259cc0fe67d5d9831125ef3093e76f63f4598b9ecaee",
+        "sorter.py": "0e8eb56604ba34f3eaf5be85f3c0787c3ce40bb2ecf68809c040ca2fff38834e",
+        "sorter_excerpts.py": "66cc245e6781b1fcf748b66bc84ae46baeb67326d001019d8267532702c0463a",
+        "sorter_explorer.py": "56269f976ad89860e123640cc38305ef056e39287e77b684015aca180fb74181",
+        "sorter_suggestions.py": "91d3b618eaba949397caab57263d76b3aa20362e7446cff83c441e6cb0860f61",
+        "sorter_v2.py": "130281428af23ac2790da9a0030f8e62918974ff65b4395c0de79f9094dbade4",
+        "source_mapping.py": "5688b65b4cd392c0da298f2eda5d422a95248dadcbf55984e125f8b54a2c5612",
+        "source_notes.py": "0337b560f4a545eb50570f8781a71dd11c857134a8a66e009a9444d683365ca5",
+        "source_support.py": "a3460d71ca56141ac43f387f093854fc41f286369c7a9f5e6832e77fa38493b9",
+        "store.py": "1f40a999430c80bcc1a907f77ddefe41acd63a7ccdbe48ed2fa9526beb8e2218",
+        "thesaurus.py": "25a07a4bfa46c4cc5ef0d868ad3ee5a7e71e2c7daf485ec93ea0fe699afb454e",
+        "training.py": "bd779f257e13669a3967c16f8c6ad451b55157cd71865f6ae8135f5f3e488085"
+      },
+      "payload": {
+        "grant": {
+          "expires_at": 1797860892.1768792,
+          "fence": 1,
+          "instance": "local-reporter",
+          "operations": [
+            "create:task",
+            "create:evidence",
+            "create:action",
+            "execute"
+          ],
+          "profile": "internal",
+          "revoked": false,
+          "scopes": [
+            "REPORT"
+          ],
+          "share_with": [],
+          "token_hash": "964a47ce459803dbff333b3d61159ec327ea8376b3ea783b18c35c837fc91a08",
+          "tools": [
+            "save-cited-report.v1"
+          ]
+        },
+        "instance": {
+          "continues_work_of": null,
+          "ended_at": null,
+          "id": "local-reporter",
+          "model": {
+            "context_policy_hash": "sha256:7c4ac35e03588c21d59000463cc81ac6b60ab33d363ca8136bc55c70c874d7e5",
+            "name": "report host",
+            "provider": "local",
+            "version": "1"
+          },
+          "seat": "reporter",
+          "started_at": 1797857292.1776874
+        },
+        "seat": "reporter"
+      },
+      "prev": "sha256:5ef192ab4c0c962d192eebc8b4009c1a2edaa44f1af0f021fd65c7811a3a45a7",
+      "schema": "mplpb-work-v1",
+      "seq": 2,
+      "time": 1797857292.1777036,
+      "type": "assign"
+    },
+    {
+      "actor": "local-reporter",
+      "id": "baf3f4aa318f4ccf80ded57dfba70028",
+      "implementation_sha256": {
+        "__init__.py": "5015f3af15da1efed8d2f32bfb0c42a3d24d7c4fec53865dc96b8361db34a393",
+        "__main__.py": "ba0b01c7c197d8c5650b8660ffd1e4ee2098e4b76f8a002112587db625ebb89c",
+        "answer_router.py": "ba1b1f3fc00710424d5b3118ab08ca560478439cad316b2c9c61d87a05b594e0",
+        "api.py": "707ea30e52860be890c4543c2cb7ab859d57a07ec6543e7d77d62ce8e6a14b9c",
+        "article.py": "141a301a0e3a6b7d076a14cc9639769fb90f25dc33aa01073e692bf5d9b033bb",
+        "byte_audit.py": "cdf24131c1f55c6a9099904705869fcb062c98210befd71f567716a85bc753f9",
+        "candidate_workspace.py": "74fd28037d4c10cfe1164a7fa04ee53de4c0e6be63401e675762a1a7a9249290",
+        "classing.py": "18f1c39174ce93d5042755fd347ababeb03410540b100d2054d36cbea18ea283",
+        "errors.py": "633c7042a803a259e33db177b303dfd1d6ad5bc038f1908a3f70e469a966615a",
+        "event_candidates.py": "8f112257f0543c91962aaedf08d1eb50dea487c2c8240c9945ad648ee9d809ae",
+        "historical_evidence.py": "6df11d05a2f147ae465d639b1f4ecd381436b4757f1ff7e0b6e8f56fbc05e39a",
+        "historical_review.py": "d89c6be6128f252ce26991ab6770392af1e6e72d7212d4e40fb674e3f2dd6636",
+        "historical_verifier.py": "db8837312f845476a18bc33d9492bdc737d1d8b18d2a5812698dd683d7088c1a",
+        "investigation.py": "3cc779874ceec15ced80534faaad95b3929c026daffd462da24fa70f20ca8ed2",
+        "ledger_generations.py": "941a5526eefbac033a4320c0375c01c795708ec45c63b3cb3047edef26b13854",
+        "local_artifacts.py": "4d1259e54ff3923fa402a53bf7353115b71f724f9afd1f875e1109a6784bef56",
+        "mnemosyne.py": "c5901d936100e4edfeac8a4fce5862868b1623b76f2aba33017d0c25c701b43b",
+        "model.py": "5613a66d2b637b26ae900d5966d6680aa86f0eedf02bf80cbb794c42f8e51e74",
+        "pinned_documentary_inspection.py": "487f8a7fa7712603351a37f553e3976e806f4cd1a840b69bd078217f19e021aa",
+        "prose_evidence.py": "8a88fdd1586e7ef22d5e91edbe57c220979502d0a7e7f1060f738b431d811b24",
+        "prose_relations.py": "d2ca7e6aad04adc4cd08dae8683e57af4630a1b9daea2b720e900ddaec722d52",
+        "semantic_triage.py": "bb75ecd3c99f2e2b9aa3259cc0fe67d5d9831125ef3093e76f63f4598b9ecaee",
+        "sorter.py": "0e8eb56604ba34f3eaf5be85f3c0787c3ce40bb2ecf68809c040ca2fff38834e",
+        "sorter_excerpts.py": "66cc245e6781b1fcf748b66bc84ae46baeb67326d001019d8267532702c0463a",
+        "sorter_explorer.py": "56269f976ad89860e123640cc38305ef056e39287e77b684015aca180fb74181",
+        "sorter_suggestions.py": "91d3b618eaba949397caab57263d76b3aa20362e7446cff83c441e6cb0860f61",
+        "sorter_v2.py": "130281428af23ac2790da9a0030f8e62918974ff65b4395c0de79f9094dbade4",
+        "source_mapping.py": "5688b65b4cd392c0da298f2eda5d422a95248dadcbf55984e125f8b54a2c5612",
+        "source_notes.py": "0337b560f4a545eb50570f8781a71dd11c857134a8a66e009a9444d683365ca5",
+        "source_support.py": "a3460d71ca56141ac43f387f093854fc41f286369c7a9f5e6832e77fa38493b9",
+        "store.py": "1f40a999430c80bcc1a907f77ddefe41acd63a7ccdbe48ed2fa9526beb8e2218",
+        "thesaurus.py": "25a07a4bfa46c4cc5ef0d868ad3ee5a7e71e2c7daf485ec93ea0fe699afb454e",
+        "training.py": "bd779f257e13669a3967c16f8c6ad451b55157cd71865f6ae8135f5f3e488085"
+      },
+      "payload": {
+        "fence": 1,
+        "record": {
+          "created_at": 1797857292.1837091,
+          "created_by": "local-reporter",
+          "dependencies": {},
+          "id": "REPORT",
+          "kind": "task",
+          "payload": {
+            "acceptance": {},
+            "criteria": [
+              "readback matches report"
+            ],
+            "goal": "Save a source-cited report",
+            "review_budget": 1,
+            "state": "open"
+          },
+          "revised_at": 1797857292.1837091,
+          "revised_by": "local-reporter",
+          "revision": 1,
+          "visibility": [
+            "reporter"
+          ]
+        },
+        "seat": "reporter"
+      },
+      "prev": "sha256:214a9b18d9b565dfef73632ca1db5ad6706cde9a07f00006e97007e9b90c1f6d",
+      "schema": "mplpb-work-v1",
+      "seq": 3,
+      "time": 1797857292.183747,
+      "type": "put"
+    },
+    {
+      "actor": "local-reporter",
+      "id": "7976ae23b5344d3fbba8936d3987be72",
+      "implementation_sha256": {
+        "__init__.py": "5015f3af15da1efed8d2f32bfb0c42a3d24d7c4fec53865dc96b8361db34a393",
+        "__main__.py": "ba0b01c7c197d8c5650b8660ffd1e4ee2098e4b76f8a002112587db625ebb89c",
+        "answer_router.py": "ba1b1f3fc00710424d5b3118ab08ca560478439cad316b2c9c61d87a05b594e0",
+        "api.py": "707ea30e52860be890c4543c2cb7ab859d57a07ec6543e7d77d62ce8e6a14b9c",
+        "article.py": "141a301a0e3a6b7d076a14cc9639769fb90f25dc33aa01073e692bf5d9b033bb",
+        "byte_audit.py": "cdf24131c1f55c6a9099904705869fcb062c98210befd71f567716a85bc753f9",
+        "candidate_workspace.py": "74fd28037d4c10cfe1164a7fa04ee53de4c0e6be63401e675762a1a7a9249290",
+        "classing.py": "18f1c39174ce93d5042755fd347ababeb03410540b100d2054d36cbea18ea283",
+        "errors.py": "633c7042a803a259e33db177b303dfd1d6ad5bc038f1908a3f70e469a966615a",
+        "event_candidates.py": "8f112257f0543c91962aaedf08d1eb50dea487c2c8240c9945ad648ee9d809ae",
+        "historical_evidence.py": "6df11d05a2f147ae465d639b1f4ecd381436b4757f1ff7e0b6e8f56fbc05e39a",
+        "historical_review.py": "d89c6be6128f252ce26991ab6770392af1e6e72d7212d4e40fb674e3f2dd6636",
+        "historical_verifier.py": "db8837312f845476a18bc33d9492bdc737d1d8b18d2a5812698dd683d7088c1a",
+        "investigation.py": "3cc779874ceec15ced80534faaad95b3929c026daffd462da24fa70f20ca8ed2",
+        "ledger_generations.py": "941a5526eefbac033a4320c0375c01c795708ec45c63b3cb3047edef26b13854",
+        "local_artifacts.py": "4d1259e54ff3923fa402a53bf7353115b71f724f9afd1f875e1109a6784bef56",
+        "mnemosyne.py": "c5901d936100e4edfeac8a4fce5862868b1623b76f2aba33017d0c25c701b43b",
+        "model.py": "5613a66d2b637b26ae900d5966d6680aa86f0eedf02bf80cbb794c42f8e51e74",
+        "pinned_documentary_inspection.py": "487f8a7fa7712603351a37f553e3976e806f4cd1a840b69bd078217f19e021aa",
+        "prose_evidence.py": "8a88fdd1586e7ef22d5e91edbe57c220979502d0a7e7f1060f738b431d811b24",
+        "prose_relations.py": "d2ca7e6aad04adc4cd08dae8683e57af4630a1b9daea2b720e900ddaec722d52",
+        "semantic_triage.py": "bb75ecd3c99f2e2b9aa3259cc0fe67d5d9831125ef3093e76f63f4598b9ecaee",
+        "sorter.py": "0e8eb56604ba34f3eaf5be85f3c0787c3ce40bb2ecf68809c040ca2fff38834e",
+        "sorter_excerpts.py": "66cc245e6781b1fcf748b66bc84ae46baeb67326d001019d8267532702c0463a",
+        "sorter_explorer.py": "56269f976ad89860e123640cc38305ef056e39287e77b684015aca180fb74181",
+        "sorter_suggestions.py": "91d3b618eaba949397caab57263d76b3aa20362e7446cff83c441e6cb0860f61",
+        "sorter_v2.py": "130281428af23ac2790da9a0030f8e62918974ff65b4395c0de79f9094dbade4",
+        "source_mapping.py": "5688b65b4cd392c0da298f2eda5d422a95248dadcbf55984e125f8b54a2c5612",
+        "source_notes.py": "0337b560f4a545eb50570f8781a71dd11c857134a8a66e009a9444d683365ca5",
+        "source_support.py": "a3460d71ca56141ac43f387f093854fc41f286369c7a9f5e6832e77fa38493b9",
+        "store.py": "1f40a999430c80bcc1a907f77ddefe41acd63a7ccdbe48ed2fa9526beb8e2218",
+        "thesaurus.py": "25a07a4bfa46c4cc5ef0d868ad3ee5a7e71e2c7daf485ec93ea0fe699afb454e",
+        "training.py": "bd779f257e13669a3967c16f8c6ad451b55157cd71865f6ae8135f5f3e488085"
+      },
+      "payload": {
+        "fence": 1,
+        "record": {
+          "created_at": 1797857292.1949682,
+          "created_by": "local-reporter",
+          "dependencies": {},
+          "id": "SOURCE",
+          "kind": "evidence",
+          "payload": {
+            "corpus": "demo",
+            "query": "Opening time",
+            "quote": "Opening time: 08:30.",
+            "source_hash": "sha256:121ba81ab026f024556de165d5394f788da40e35cf019a1f9d9cc5e8a4182d87",
+            "source_id": "REGISTER-1",
+            "task": "REPORT"
+          },
+          "revised_at": 1797857292.1949682,
+          "revised_by": "local-reporter",
+          "revision": 1,
+          "source": {
+            "depth": 0,
+            "external_allowed": true,
+            "roots": [
+              "REGISTER-1@sha256:121ba81ab026f024556de165d5394f788da40e35cf019a1f9d9cc5e8a4182d87"
+            ]
+          },
+          "visibility": [
+            "reporter"
+          ]
+        },
+        "seat": "reporter"
+      },
+      "prev": "sha256:b78540f52502dc0b9dafb06019c7a12e6327f0b624daf8d619d977b4d8d97e31",
+      "schema": "mplpb-work-v1",
+      "seq": 4,
+      "time": 1797857292.198063,
+      "type": "put"
+    },
+    {
+      "actor": "local-reporter",
+      "id": "1eba128693634f57897468cbab275fbb",
+      "implementation_sha256": {
+        "__init__.py": "5015f3af15da1efed8d2f32bfb0c42a3d24d7c4fec53865dc96b8361db34a393",
+        "__main__.py": "ba0b01c7c197d8c5650b8660ffd1e4ee2098e4b76f8a002112587db625ebb89c",
+        "answer_router.py": "ba1b1f3fc00710424d5b3118ab08ca560478439cad316b2c9c61d87a05b594e0",
+        "api.py": "707ea30e52860be890c4543c2cb7ab859d57a07ec6543e7d77d62ce8e6a14b9c",
+        "article.py": "141a301a0e3a6b7d076a14cc9639769fb90f25dc33aa01073e692bf5d9b033bb",
+        "byte_audit.py": "cdf24131c1f55c6a9099904705869fcb062c98210befd71f567716a85bc753f9",
+        "candidate_workspace.py": "74fd28037d4c10cfe1164a7fa04ee53de4c0e6be63401e675762a1a7a9249290",
+        "classing.py": "18f1c39174ce93d5042755fd347ababeb03410540b100d2054d36cbea18ea283",
+        "errors.py": "633c7042a803a259e33db177b303dfd1d6ad5bc038f1908a3f70e469a966615a",
+        "event_candidates.py": "8f112257f0543c91962aaedf08d1eb50dea487c2c8240c9945ad648ee9d809ae",
+        "historical_evidence.py": "6df11d05a2f147ae465d639b1f4ecd381436b4757f1ff7e0b6e8f56fbc05e39a",
+        "historical_review.py": "d89c6be6128f252ce26991ab6770392af1e6e72d7212d4e40fb674e3f2dd6636",
+        "historical_verifier.py": "db8837312f845476a18bc33d9492bdc737d1d8b18d2a5812698dd683d7088c1a",
+        "investigation.py": "3cc779874ceec15ced80534faaad95b3929c026daffd462da24fa70f20ca8ed2",
+        "ledger_generations.py": "941a5526eefbac033a4320c0375c01c795708ec45c63b3cb3047edef26b13854",
+        "local_artifacts.py": "4d1259e54ff3923fa402a53bf7353115b71f724f9afd1f875e1109a6784bef56",
+        "mnemosyne.py": "c5901d936100e4edfeac8a4fce5862868b1623b76f2aba33017d0c25c701b43b",
+        "model.py": "5613a66d2b637b26ae900d5966d6680aa86f0eedf02bf80cbb794c42f8e51e74",
+        "pinned_documentary_inspection.py": "487f8a7fa7712603351a37f553e3976e806f4cd1a840b69bd078217f19e021aa",
+        "prose_evidence.py": "8a88fdd1586e7ef22d5e91edbe57c220979502d0a7e7f1060f738b431d811b24",
+        "prose_relations.py": "d2ca7e6aad04adc4cd08dae8683e57af4630a1b9daea2b720e900ddaec722d52",
+        "semantic_triage.py": "bb75ecd3c99f2e2b9aa3259cc0fe67d5d9831125ef3093e76f63f4598b9ecaee",
+        "sorter.py": "0e8eb56604ba34f3eaf5be85f3c0787c3ce40bb2ecf68809c040ca2fff38834e",
+        "sorter_excerpts.py": "66cc245e6781b1fcf748b66bc84ae46baeb67326d001019d8267532702c0463a",
+        "sorter_explorer.py": "56269f976ad89860e123640cc38305ef056e39287e77b684015aca180fb74181",
+        "sorter_suggestions.py": "91d3b618eaba949397caab57263d76b3aa20362e7446cff83c441e6cb0860f61",
+        "sorter_v2.py": "130281428af23ac2790da9a0030f8e62918974ff65b4395c0de79f9094dbade4",
+        "source_mapping.py": "5688b65b4cd392c0da298f2eda5d422a95248dadcbf55984e125f8b54a2c5612",
+        "source_notes.py": "0337b560f4a545eb50570f8781a71dd11c857134a8a66e009a9444d683365ca5",
+        "source_support.py": "a3460d71ca56141ac43f387f093854fc41f286369c7a9f5e6832e77fa38493b9",
+        "store.py": "1f40a999430c80bcc1a907f77ddefe41acd63a7ccdbe48ed2fa9526beb8e2218",
+        "thesaurus.py": "25a07a4bfa46c4cc5ef0d868ad3ee5a7e71e2c7daf485ec93ea0fe699afb454e",
+        "training.py": "bd779f257e13669a3967c16f8c6ad451b55157cd71865f6ae8135f5f3e488085"
+      },
+      "payload": {
+        "fence": 1,
+        "record": {
+          "created_at": 1797857292.2122047,
+          "created_by": "local-reporter",
+          "dependencies": {
+            "SOURCE": 1
+          },
+          "id": "report:fc1616fa437f852cad612efb9f3af3aef96052a8b4920cc0d0cd5d6c9f522426",
+          "kind": "action",
+          "payload": {
+            "arguments": {
+              "field": "Opening time",
+              "operation": "save-cited-report.v1",
+              "source_hash": "sha256:121ba81ab026f024556de165d5394f788da40e35cf019a1f9d9cc5e8a4182d87",
+              "source_id": "REGISTER-1",
+              "target": "opening-report.json"
+            },
+            "executor_seat": "reporter",
+            "operation": "save-cited-report.v1",
+            "retry_of": {},
+            "retry_reason": "",
+            "side_effect": "local",
+            "state": "proposed",
+            "task": "REPORT",
+            "task_revision": 1
+          },
+          "revised_at": 1797857292.2122047,
+          "revised_by": "local-reporter",
+          "revision": 1,
+          "visibility": [
+            "reporter"
+          ]
+        },
+        "seat": "reporter"
+      },
+      "prev": "sha256:a75b15c81f5263be021ea38ffb61a19f62a7e0e8baf52ddd31f22617f7d3dc18",
+      "schema": "mplpb-work-v1",
+      "seq": 5,
+      "time": 1797857292.2122557,
+      "type": "put"
+    },
+    {
+      "actor": "local-reporter",
+      "id": "af1b6c430ce6469cb642733087161de5",
+      "implementation_sha256": {
+        "__init__.py": "5015f3af15da1efed8d2f32bfb0c42a3d24d7c4fec53865dc96b8361db34a393",
+        "__main__.py": "ba0b01c7c197d8c5650b8660ffd1e4ee2098e4b76f8a002112587db625ebb89c",
+        "answer_router.py": "ba1b1f3fc00710424d5b3118ab08ca560478439cad316b2c9c61d87a05b594e0",
+        "api.py": "707ea30e52860be890c4543c2cb7ab859d57a07ec6543e7d77d62ce8e6a14b9c",
+        "article.py": "141a301a0e3a6b7d076a14cc9639769fb90f25dc33aa01073e692bf5d9b033bb",
+        "byte_audit.py": "cdf24131c1f55c6a9099904705869fcb062c98210befd71f567716a85bc753f9",
+        "candidate_workspace.py": "74fd28037d4c10cfe1164a7fa04ee53de4c0e6be63401e675762a1a7a9249290",
+        "classing.py": "18f1c39174ce93d5042755fd347ababeb03410540b100d2054d36cbea18ea283",
+        "errors.py": "633c7042a803a259e33db177b303dfd1d6ad5bc038f1908a3f70e469a966615a",
+        "event_candidates.py": "8f112257f0543c91962aaedf08d1eb50dea487c2c8240c9945ad648ee9d809ae",
+        "historical_evidence.py": "6df11d05a2f147ae465d639b1f4ecd381436b4757f1ff7e0b6e8f56fbc05e39a",
+        "historical_review.py": "d89c6be6128f252ce26991ab6770392af1e6e72d7212d4e40fb674e3f2dd6636",
+        "historical_verifier.py": "db8837312f845476a18bc33d9492bdc737d1d8b18d2a5812698dd683d7088c1a",
+        "investigation.py": "3cc779874ceec15ced80534faaad95b3929c026daffd462da24fa70f20ca8ed2",
+        "ledger_generations.py": "941a5526eefbac033a4320c0375c01c795708ec45c63b3cb3047edef26b13854",
+        "local_artifacts.py": "4d1259e54ff3923fa402a53bf7353115b71f724f9afd1f875e1109a6784bef56",
+        "mnemosyne.py": "c5901d936100e4edfeac8a4fce5862868b1623b76f2aba33017d0c25c701b43b",
+        "model.py": "5613a66d2b637b26ae900d5966d6680aa86f0eedf02bf80cbb794c42f8e51e74",
+        "pinned_documentary_inspection.py": "487f8a7fa7712603351a37f553e3976e806f4cd1a840b69bd078217f19e021aa",
+        "prose_evidence.py": "8a88fdd1586e7ef22d5e91edbe57c220979502d0a7e7f1060f738b431d811b24",
+        "prose_relations.py": "d2ca7e6aad04adc4cd08dae8683e57af4630a1b9daea2b720e900ddaec722d52",
+        "semantic_triage.py": "bb75ecd3c99f2e2b9aa3259cc0fe67d5d9831125ef3093e76f63f4598b9ecaee",
+        "sorter.py": "0e8eb56604ba34f3eaf5be85f3c0787c3ce40bb2ecf68809c040ca2fff38834e",
+        "sorter_excerpts.py": "66cc245e6781b1fcf748b66bc84ae46baeb67326d001019d8267532702c0463a",
+        "sorter_explorer.py": "56269f976ad89860e123640cc38305ef056e39287e77b684015aca180fb74181",
+        "sorter_suggestions.py": "91d3b618eaba949397caab57263d76b3aa20362e7446cff83c441e6cb0860f61",
+        "sorter_v2.py": "130281428af23ac2790da9a0030f8e62918974ff65b4395c0de79f9094dbade4",
+        "source_mapping.py": "5688b65b4cd392c0da298f2eda5d422a95248dadcbf55984e125f8b54a2c5612",
+        "source_notes.py": "0337b560f4a545eb50570f8781a71dd11c857134a8a66e009a9444d683365ca5",
+        "source_support.py": "a3460d71ca56141ac43f387f093854fc41f286369c7a9f5e6832e77fa38493b9",
+        "store.py": "1f40a999430c80bcc1a907f77ddefe41acd63a7ccdbe48ed2fa9526beb8e2218",
+        "thesaurus.py": "25a07a4bfa46c4cc5ef0d868ad3ee5a7e71e2c7daf485ec93ea0fe699afb454e",
+        "training.py": "bd779f257e13669a3967c16f8c6ad451b55157cd71865f6ae8135f5f3e488085"
+      },
+      "payload": {
+        "receipt": {
+          "action": "report:fc1616fa437f852cad612efb9f3af3aef96052a8b4920cc0d0cd5d6c9f522426",
+          "action_revision": 1,
+          "answer_supported": false,
+          "artifact_hash": null,
+          "content_truth_verified": false,
+          "fence": 1,
+          "id": "68f17e57a46e448685e23affc51178e7",
+          "input_pins": {
+            "SOURCE": 1
+          },
+          "instance": "local-reporter",
+          "profile": "internal",
+          "seat": "reporter",
+          "status": "started",
+          "task": "REPORT",
+          "task_revision": 1,
+          "validation": {}
+        }
+      },
+      "prev": "sha256:7a6ae71281d6d83cf0b7abc465477add40558847fda74d364a77a54db1623491",
+      "schema": "mplpb-work-v1",
+      "seq": 6,
+      "time": 1797857292.2212934,
+      "type": "start"
+    },
+    {
+      "actor": "host-adapter",
+      "id": "29ef30169d144f1e911c67ab1cb4062b",
+      "implementation_sha256": {
+        "__init__.py": "5015f3af15da1efed8d2f32bfb0c42a3d24d7c4fec53865dc96b8361db34a393",
+        "__main__.py": "ba0b01c7c197d8c5650b8660ffd1e4ee2098e4b76f8a002112587db625ebb89c",
+        "answer_router.py": "ba1b1f3fc00710424d5b3118ab08ca560478439cad316b2c9c61d87a05b594e0",
+        "api.py": "707ea30e52860be890c4543c2cb7ab859d57a07ec6543e7d77d62ce8e6a14b9c",
+        "article.py": "141a301a0e3a6b7d076a14cc9639769fb90f25dc33aa01073e692bf5d9b033bb",
+        "byte_audit.py": "cdf24131c1f55c6a9099904705869fcb062c98210befd71f567716a85bc753f9",
+        "candidate_workspace.py": "74fd28037d4c10cfe1164a7fa04ee53de4c0e6be63401e675762a1a7a9249290",
+        "classing.py": "18f1c39174ce93d5042755fd347ababeb03410540b100d2054d36cbea18ea283",
+        "errors.py": "633c7042a803a259e33db177b303dfd1d6ad5bc038f1908a3f70e469a966615a",
+        "event_candidates.py": "8f112257f0543c91962aaedf08d1eb50dea487c2c8240c9945ad648ee9d809ae",
+        "historical_evidence.py": "6df11d05a2f147ae465d639b1f4ecd381436b4757f1ff7e0b6e8f56fbc05e39a",
+        "historical_review.py": "d89c6be6128f252ce26991ab6770392af1e6e72d7212d4e40fb674e3f2dd6636",
+        "historical_verifier.py": "db8837312f845476a18bc33d9492bdc737d1d8b18d2a5812698dd683d7088c1a",
+        "investigation.py": "3cc779874ceec15ced80534faaad95b3929c026daffd462da24fa70f20ca8ed2",
+        "ledger_generations.py": "941a5526eefbac033a4320c0375c01c795708ec45c63b3cb3047edef26b13854",
+        "local_artifacts.py": "4d1259e54ff3923fa402a53bf7353115b71f724f9afd1f875e1109a6784bef56",
+        "mnemosyne.py": "c5901d936100e4edfeac8a4fce5862868b1623b76f2aba33017d0c25c701b43b",
+        "model.py": "5613a66d2b637b26ae900d5966d6680aa86f0eedf02bf80cbb794c42f8e51e74",
+        "pinned_documentary_inspection.py": "487f8a7fa7712603351a37f553e3976e806f4cd1a840b69bd078217f19e021aa",
+        "prose_evidence.py": "8a88fdd1586e7ef22d5e91edbe57c220979502d0a7e7f1060f738b431d811b24",
+        "prose_relations.py": "d2ca7e6aad04adc4cd08dae8683e57af4630a1b9daea2b720e900ddaec722d52",
+        "semantic_triage.py": "bb75ecd3c99f2e2b9aa3259cc0fe67d5d9831125ef3093e76f63f4598b9ecaee",
+        "sorter.py": "0e8eb56604ba34f3eaf5be85f3c0787c3ce40bb2ecf68809c040ca2fff38834e",
+        "sorter_excerpts.py": "66cc245e6781b1fcf748b66bc84ae46baeb67326d001019d8267532702c0463a",
+        "sorter_explorer.py": "56269f976ad89860e123640cc38305ef056e39287e77b684015aca180fb74181",
+        "sorter_suggestions.py": "91d3b618eaba949397caab57263d76b3aa20362e7446cff83c441e6cb0860f61",
+        "sorter_v2.py": "130281428af23ac2790da9a0030f8e62918974ff65b4395c0de79f9094dbade4",
+        "source_mapping.py": "5688b65b4cd392c0da298f2eda5d422a95248dadcbf55984e125f8b54a2c5612",
+        "source_notes.py": "0337b560f4a545eb50570f8781a71dd11c857134a8a66e009a9444d683365ca5",
+        "source_support.py": "a3460d71ca56141ac43f387f093854fc41f286369c7a9f5e6832e77fa38493b9",
+        "store.py": "1f40a999430c80bcc1a907f77ddefe41acd63a7ccdbe48ed2fa9526beb8e2218",
+        "thesaurus.py": "25a07a4bfa46c4cc5ef0d868ad3ee5a7e71e2c7daf485ec93ea0fe699afb454e",
+        "training.py": "bd779f257e13669a3967c16f8c6ad451b55157cd71865f6ae8135f5f3e488085"
+      },
+      "payload": {
+        "receipt": {
+          "action": "report:fc1616fa437f852cad612efb9f3af3aef96052a8b4920cc0d0cd5d6c9f522426",
+          "action_revision": 1,
+          "answer_supported": false,
+          "artifact_hash": "sha256:b9ada20bef4e715b6cd09902ac803d089d290df84de965deec4cde336e3d2cca",
+          "content_truth_verified": false,
+          "fence": 1,
+          "id": "68f17e57a46e448685e23affc51178e7",
+          "input_pins": {
+            "SOURCE": 1
+          },
+          "instance": "local-reporter",
+          "profile": "internal",
+          "seat": "reporter",
+          "status": "passed",
+          "task": "REPORT",
+          "task_revision": 1,
+          "validation": {
+            "readback matches report": true
+          }
+        },
+        "records": [
+          {
+            "created_at": 1797857292.2122047,
+            "created_by": "local-reporter",
+            "dependencies": {
+              "SOURCE": 1
+            },
+            "id": "report:fc1616fa437f852cad612efb9f3af3aef96052a8b4920cc0d0cd5d6c9f522426",
+            "kind": "action",
+            "payload": {
+              "arguments": {
+                "field": "Opening time",
+                "operation": "save-cited-report.v1",
+                "source_hash": "sha256:121ba81ab026f024556de165d5394f788da40e35cf019a1f9d9cc5e8a4182d87",
+                "source_id": "REGISTER-1",
+                "target": "opening-report.json"
+              },
+              "executor_seat": "reporter",
+              "operation": "save-cited-report.v1",
+              "retry_of": {},
+              "retry_reason": "",
+              "side_effect": "local",
+              "state": "completed",
+              "task": "REPORT",
+              "task_revision": 1
+            },
+            "revised_at": 1797857292.2320244,
+            "revised_by": "local-reporter",
+            "revision": 2,
+            "visibility": [
+              "reporter"
+            ]
+          },
+          {
+            "created_at": 1797857292.2320254,
+            "created_by": "local-reporter",
+            "dependencies": {
+              "SOURCE": 1
+            },
+            "id": "attempt:68f17e57a46e448685e23affc51178e7",
+            "kind": "attempt",
+            "payload": {
+              "artifact": "{\"claims\":[{\"citations\":[{\"body_end\":20,\"body_start\":0,\"end\":20,\"field\":\"opening time\",\"hash\":\"sha256:121ba81ab026f024556de165d5394f788da40e35cf019a1f9d9cc5e8a4182d87\",\"path\":\"register-1.html\",\"quote\":\"Opening time: 08:30.\",\"source_id\":\"REGISTER-1\",\"stacked_field_suspected\":false,\"start\":0,\"value\":\"08:30.\"}],\"qualifiers\":[\"Source-declared field; source truth is unverified.\"],\"text\":\"Opening time: 08:30.\"}],\"historical_truth_verified\":false,\"receipt_id\":\"68f17e57a46e448685e23affc51178e7\"}\n",
+              "failure": "none",
+              "method": "save-cited-report.v1",
+              "result": "passed",
+              "retry_when": "A new authorized action and current input pins are required; never retry an indeterminate receipt automatically.",
+              "task": "REPORT"
+            },
+            "receipt": "68f17e57a46e448685e23affc51178e7",
+            "revised_at": 1797857292.2320254,
+            "revised_by": "local-reporter",
+            "revision": 1,
+            "visibility": [
+              "reporter"
+            ]
+          }
+        ]
+      },
+      "prev": "sha256:44b597d7cc6180f91cfe39ba4732ac86cf2edc8d41684d929f9e1e1a9e906193",
+      "schema": "mplpb-work-v1",
+      "seq": 7,
+      "time": 1797857292.2320395,
+      "type": "finish"
+    }
+  ]
+}

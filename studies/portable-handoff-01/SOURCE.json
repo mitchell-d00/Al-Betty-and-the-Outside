@@ -15,5 +15,12 @@
   "cast_baseline": "967c02f697b9d0483348b6d3dd23149b0bb14762",
   "btests_v4": "c9002c3acfcf2e7bc82e1b7ee1de9228dbdf8ba1",
   "cases": "Eight new authored recovery fixtures; not sampled real-world workloads",
-  "ai_status": "NOT_RUN"
+  "ai_status": "NOT_RUN",
+  "protocol_freeze": "27dab7246e5e1945ba7a25d9fc8d5ad705a8e795",
+  "native_candidate": "e4cce57585ef1b4c1734a34b2571296b811cd7a8",
+  "cast_prompt": {
+    "btests_commit": "c9002c3acfcf2e7bc82e1b7ee1de9228dbdf8ba1",
+    "path": "comparative-tests/method-distinct-redo/prompts/MPLPB_CAST_PUBLIC.txt",
+    "sha256": "a960d589a85f6f03ac8be33213c0f2217d581d28ea3ac63494a23ae808083b74"
+  }
 }
