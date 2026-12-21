@@ -1,3 +1,25 @@
+# Prior turn/error evidence recovered — current next-step correction
+
+Mitchell: “We did that in past”. Recovered B-Tests source
+c9002c3acfcf2e7bc82e1b7ee1de9228dbdf8ba1 (clean local checkout), v3 worked
+protocol/launches/first responses and v4 §8. The21-context three-project track
+already used actual source changes and Al→Betty→Al turns. Each method reached
+36/36 primary functional groups. Calendar Al reproduced a defect despite green
+existing tests; Betty implemented; final Al replayed and caught a pin-description
+limitation. Nabu final Al noted a checker that could exit successfully despite
+failed saved assertions. OneOwner separated source/reload-model proof from
+actual-browser integration. Do not reset these completed records to NOT_RUN.
+
+Inventory: docs/testing/notes/prior-turn-and-error-evidence.md and .json, with
+full source pins/file hashes. Recent snapshot tie and scale note remain unchanged.
+Next owner: Mitchell and Al, first to map prior turn/error evidence and specify
+an unanswered contrast before another design. No new participant test, regrade,
+merge or deployment. This corrects the implication that turns/changed artifacts
+were previously untested; it claims no new causal advantage or independent
+replication. No held/private pilot archives were opened.
+
+---
+
 # Scope clarification recorded — future turn test
 
 Latest Mitchell instruction: “Note the scale of the test we will work on a turn test”.

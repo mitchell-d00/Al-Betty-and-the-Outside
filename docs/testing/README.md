@@ -10,6 +10,15 @@ start that history over or claim that the Cast was first used today.
 | [Combined MPLPB / Nabu](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages) | Canonical native gates, source fixtures, work store and retained execution evidence. |
 | [B-Tests](https://github.com/mitchell-d00/B-Tests) | Separately scoped comparisons, benchmarks and research protocols. |
 
+## Existing turn evidence comes first
+
+[Prior turn and error evidence](notes/prior-turn-and-error-evidence.md) recovers
+the already-completed21-context v3 worked track and concrete Calendar, OneOwner
+and Nabu implementation/review findings. A future turn test is an extension;
+turns, changed artifacts and error work are not globally NOT_RUN. Identify the
+remaining specific question before repeating established tests. Recent snapshot
+results and all historical outcomes keep their original scopes.
+
 ## Scope note and next question
 
 [Recorded test scale and interpretation](notes/portable-handoff-01-scope.md):

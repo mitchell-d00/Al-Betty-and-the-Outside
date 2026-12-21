@@ -54,7 +54,9 @@
       ],
       "scope_clarification": "docs/testing/notes/portable-handoff-01-scope.md",
       "scope_clarification_sha256": "5b0c283d895646e44a7f888c3c31249155dc73817eac70d0a6c34cab6287dbdb",
-      "next_study": "Turn management with distinct jobs/evolving artifacts; not designed or run"
+      "next_study": "Recover existing turn/error-detection evidence and specify an unresolved contrast before designing any additional study",
+      "prior_turn_evidence": "docs/testing/notes/prior-turn-and-error-evidence.md",
+      "prior_turn_evidence_sha256": "bcb085bf8860c34d838cf3a11c48cd9d5f4b1b71b5cd2c9c197c9234301d6f36"
     }
   ]
 }
