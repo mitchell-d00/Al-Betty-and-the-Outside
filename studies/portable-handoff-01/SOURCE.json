@@ -1,0 +1,19 @@
+{
+  "schema": "portable-handoff-source-v1",
+  "paper": {
+    "title": "Portable Workflows and Accountable Claims",
+    "version": "4.0",
+    "date": "2026-12-19",
+    "attached_pdf_sha256": "410a4dea73c9f4ffc98ad4ec7a2d25d35159820bad2d16877a3131710254c07a",
+    "basis": [
+      "section 4 page 4",
+      "section 8 page 8",
+      "section 11 page 10"
+    ]
+  },
+  "combined_baseline": "afe07f211d6b8b7183b58ca5f13063a10fadef77",
+  "cast_baseline": "967c02f697b9d0483348b6d3dd23149b0bb14762",
+  "btests_v4": "c9002c3acfcf2e7bc82e1b7ee1de9228dbdf8ba1",
+  "cases": "Eight new authored recovery fixtures; not sampled real-world workloads",
+  "ai_status": "NOT_RUN"
+}
