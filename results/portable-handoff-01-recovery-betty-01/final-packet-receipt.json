@@ -1,0 +1,72 @@
+[
+  {
+    "filename": "04_CAST_CHECKED_Al_FINAL_RECOVERY_01.zip",
+    "sha256": "3f0a6cda41a7d8bb21a1816c7bf4185519654264d2864eb32429bb99694655ed",
+    "bytes": 486775,
+    "schema": "portable-handoff-final-recovery-v1",
+    "stage": 4,
+    "arm": "CAST_CHECKED",
+    "attempt": "recovery-01",
+    "original_stage_commit": "516d80cc19d3a1213d70a5c83b0d4c621ee17915",
+    "original_input_sha256": "b7da3c5bce37ad3ddef94ac6d5b36d4af5e723430817e865ac13973488173aab",
+    "current_required_predecessors": [
+      {
+        "path": "predecessors/02_CAST_CHECKED_Al_response.zip",
+        "sha256": "05f1ef0331e69330d7cdb88980e5964ee4b8d9cfa53a4193bb53115a88ea4634"
+      },
+      {
+        "path": "predecessors/03_CAST_CHECKED_Betty_RECOVERY_01_response.zip",
+        "sha256": "a42fc7ae261f4043224bfe3b88a4e2d1a2da4da787becfd31561953fe5d150ef"
+      }
+    ],
+    "retained_first_blockers": [
+      {
+        "path": "history/03_CAST_CHECKED_Betty_response.zip",
+        "sha256": "346fb110d02e515fbc9ee8ba7389c8b6b2012470cca7b01ce58ccc4ab28a9677"
+      },
+      {
+        "path": "history/04_CAST_CHECKED_Al_FINAL_response.zip",
+        "sha256": "c40cc9cf1dbb6221e514bf91859ec7c81b3d3468e4d0233f3692d7066b8bd6df"
+      }
+    ],
+    "return_zip": "04_CAST_CHECKED_Al_FINAL_RECOVERY_01_response.zip",
+    "first_attempt_replaced": false,
+    "final_review_status_at_packaging": "NOT_RUN",
+    "custody": "Private authorized human-relayed final Al packet; do not publish raw predecessor responses without separate authorization."
+  },
+  {
+    "filename": "07_CAST_RAW_Al_FINAL_RECOVERY_01.zip",
+    "sha256": "b6991048f69e611299a31243eb1c825a1ad1e277713d92d95d110ef4282fb853",
+    "bytes": 133310,
+    "schema": "portable-handoff-final-recovery-v1",
+    "stage": 7,
+    "arm": "CAST_RAW",
+    "attempt": "recovery-01",
+    "original_stage_commit": "516d80cc19d3a1213d70a5c83b0d4c621ee17915",
+    "original_input_sha256": "5b8f304a5133bfa00225615c7ce186fda5cb5da52644ce06ff34b05b0db23709",
+    "current_required_predecessors": [
+      {
+        "path": "predecessors/05_CAST_RAW_Al_response.zip",
+        "sha256": "98282b743a3e926c78f9accc6e6e55ab55b9830977a8a570b7ef0dc7309fec26"
+      },
+      {
+        "path": "predecessors/06_CAST_RAW_Betty_RECOVERY_01_response.zip",
+        "sha256": "12b86e49d04e1dc2403e2f3938be5b18267389e388870e3605b087b1af2b8dc3"
+      }
+    ],
+    "retained_first_blockers": [
+      {
+        "path": "history/06_CAST_RAW_Betty_response.zip",
+        "sha256": "862b7c1ee3849ac0c36cf5083546512a91f0fc6859c54ca185325902d5ed87d9"
+      },
+      {
+        "path": "history/07_CAST_RAW_Al_FINAL_response.zip",
+        "sha256": "ef29914104388f4c744bca88f2da05f55fd00136170967763a5fb3ebc529bfd4"
+      }
+    ],
+    "return_zip": "07_CAST_RAW_Al_FINAL_RECOVERY_01_response.zip",
+    "first_attempt_replaced": false,
+    "final_review_status_at_packaging": "NOT_RUN",
+    "custody": "Private authorized human-relayed final Al packet; do not publish raw predecessor responses without separate authorization."
+  }
+]

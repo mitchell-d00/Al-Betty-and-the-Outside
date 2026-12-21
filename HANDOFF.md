@@ -1,3 +1,33 @@
+# Betty recovery01 received — current relay status
+
+Two actual Betty recovery responses received:03 CAST_CHECKED and06 CAST_RAW.
+Both enclose their exact original Al responses, preserve input PACKET/RECOVERY
+metadata, pass CRC/listed-member hashes and yield8/8 on each frozen judgment
+and case-quotation criterion. All70/32 individual quotations match. Internal
+content review supports all eight proposals in each. Both report output-budget
+breaches; checked Betty retains its inspection and hash-interpretation errors.
+No fully resource-compliant or independent-replication claim is made.
+
+Canonical record: results/portable-handoff-01-recovery-betty-01/REPORT.md,
+verification.json and final-packet-receipt.json. Original attempt01 remains
+unchanged: two supported task-only finals, two missing-input blocked Cast finals.
+New Betty recoveries are intermediate continuations, not replacements or final
+Cast accuracy scores. No judge-launched model contexts or new native effects ran.
+
+Two private self-contained final Al recovery ZIPs were built and verified.
+Each contains its original Al return, actual new Betty return, original cases/
+task/Cast prompt and both original blocked returns. Current RECOVERY instructions
+explicitly supersede only old predecessor/return filenames; old records stay.
+Raw returns and these private packets are not pushed; public receipt is only
+own summary/counts/hashes. No grading material is in participant packets.
+
+Next owner: Mitchell, to open each final recovery ZIP in a fresh Al chat and
+return its actual first response. Final Al reviews are NOT_RUN at packaging.
+Keep actual versions/exposure/process errors and original failures visible;
+no merge/deployment or new comparative advantage follows yet.
+
+---
+
 # First eight returned study stages — current assessment
 
 All eight user-returned ZIPs were read without executing their code. Source

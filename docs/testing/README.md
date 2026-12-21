@@ -86,3 +86,9 @@ already-completed real execution/review relay, not a replacement for it.
 provide the same four-condition study as one explicitly assigned packet per
 chat, with named predecessor and return ZIPs. This changes transport only;
 [First eight returns](../../results/portable-handoff-01-attempt-01/REPORT.md) are now assessed: both task-only finals are supported on8/8 for each judgment; both Cast chains stopped on missing predecessor attachments. Initial Al02/05 findings are also supported but remain intermediate. First blockers and reported budget overages are retained.
+
+[Betty recovery01](../../results/portable-handoff-01-recovery-betty-01/REPORT.md)
+now verifies actual original-Al input transfer for both arms and supported8/8
+Betty proposals on each judgment. Both report output-budget breaches. The
+separately labelled final Al recovery packets are prepared, NOT_RUN at packaging;
+original attempt01 blockers and the completed task-only tie remain unchanged.
