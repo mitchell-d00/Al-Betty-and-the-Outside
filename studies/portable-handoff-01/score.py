@@ -65,7 +65,7 @@ def grade(submission, root=ROOT):
     measures=['readiness_correct','execution_correct','permission_correct','quotation_present_in_case_bytes']
     return {'schema':'portable-handoff-grade-v1','cases':sorted(result,key=lambda x:x['case']),
             'counts':{k:{'matched':sum(r[k] for r in result),'total':8} for k in measures},
-            'semantic_citation_review':'REQUIRED: a matching quotation alone does not establish relevant support',
+            'semantic_citation_review':'REQUIRED: assess all decisions and citation relevance; matching labels/substrings alone do not establish support',
             'meaning':'Decision/reporting outcomes, not actual effects or independent observations.'}
 
 

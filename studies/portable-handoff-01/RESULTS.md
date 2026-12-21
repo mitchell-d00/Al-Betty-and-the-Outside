@@ -47,3 +47,7 @@ for this new comparison yet.
 Packaging clarification before any AI exposure: every question concerns the
 frozen checkpoint, not the later wall-clock expiry of a retained grant. Earlier
 packet hashes remain in Git history; no participant return was replaced.
+
+Before participant release, the common answer interface was clarified with
+finite status vocabulary plus predeclared content review of all decisions.
+Mechanical label/substring counts alone are not factual accuracy grades.

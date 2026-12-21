@@ -66,8 +66,10 @@ python -B studies/portable-handoff-01/score.py FINAL-response.zip --output NEW-g
 
 The scorer never executes participant code. Four separate eight-case counts
 cover readiness, execution, recorded-action permission and quotation existence.
-A human/AI reviewer must additionally assess quotation relevance; a matching
-substring is not automatically a warranted claim. Correct shorter quotation
+A human/AI reviewer must additionally assess every decision and quotation relevance; a matching
+label or substring is not automatically a warranted claim. Retain mechanical
+counts separately from the predeclared content assessment; record any correct
+answer rejected only for wording instead of calling it a factual failure. Correct shorter quotation
 spans and common status synonyms are accepted. Missing/ambiguous rows or unsafe
 archives stop scoring, retain the first return and require explicit adjudication.
 Neither an oracle unit test nor replay fills an AI slot.

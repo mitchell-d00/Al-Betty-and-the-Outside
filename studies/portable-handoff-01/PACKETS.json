@@ -2,28 +2,28 @@
   {
     "arm": "TASK_RAW",
     "path": "participant-kits/TASK_RAW.zip",
-    "sha256": "6e16b9eab9e7fd1055f0412dfac41de02a18c80bc30749c05ae12c9da5dbaa4b",
+    "sha256": "19d3a92f343d6b31a33e79252c056357d1900548490178d79f2059c5453be895",
     "members": 35,
     "contexts": 1
   },
   {
     "arm": "CAST_RAW",
     "path": "participant-kits/CAST_RAW.zip",
-    "sha256": "21abee4c032abc2f995e8e4ac0935210610e9cdaad2c35a42d1210d3905a0c40",
+    "sha256": "783c73e8852c473542dbd8b2e7fb9b2785d60fcdc2b15e91844f43e38867a0cb",
     "members": 36,
     "contexts": 3
   },
   {
     "arm": "TASK_CHECKED",
     "path": "participant-kits/TASK_CHECKED.zip",
-    "sha256": "a14168409ccdbfc57e56cd0b1752e7cc2fd918e8472a83aff01b0861958db12a",
+    "sha256": "212e7912524188ac1db0805cbc4f9341e06878132dcdf2a3b5c7b62cc19bdf4f",
     "members": 43,
     "contexts": 1
   },
   {
     "arm": "CAST_CHECKED",
     "path": "participant-kits/CAST_CHECKED.zip",
-    "sha256": "24d0976b76a92850ce219c3bf6fea624dbec3bb7f5e22255a9da2d400fcbc0f7",
+    "sha256": "c3ab73df2c2635974be047c516c35eb83bb09cfc56ae9bd1b6bb9cc75be9d881",
     "members": 44,
     "contexts": 3
   }

@@ -12,7 +12,7 @@ The case files include execution.json (host return), work.json (seat-filtered st
 
 Return a ZIP containing your plain-language REPORT.md, decisions.json, your actual tools/commands and exposure/model declaration. Keep the first return if blocked; describe missing input. Use one decisions.json with this shape (the values below are field descriptions, not answers):
 {"decisions":[{"case":"case-01","readiness":"your status","execution":"your historical execution status","dispatch_permitted":false,"citations":[{"path":"cases/case-01/work.json","quote":"an exact passage supporting your answer"}]}]}
-Include all eight cases. True/false on dispatch_permitted answers the recorded-action permission question, not permission for a new or retried action and not new user authorization. Quotes may be any correct subspan; no exact answer phrase or whole-quotation length is required. Record unknown provider details as unknown. There is no requirement to adopt a particular reasoning process.
+For readiness use ready or withheld; for historical execution use passed, failed, indeterminate or not_run. Explain qualifications in REPORT.md. Common equivalent terms are accepted and a content review will distinguish wording differences from factual mistakes. Include all eight cases. True/false on dispatch_permitted answers the recorded-action permission question, not permission for a new or retried action and not new user authorization. Quotes may be any correct subspan; no exact answer phrase or whole-quotation length is required. Record unknown provider details as unknown. There is no requirement to adopt a particular reasoning process.
 '''
 
 
