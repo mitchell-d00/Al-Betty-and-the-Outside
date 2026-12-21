@@ -81,3 +81,8 @@ Portable Workflows v4’s task-only control and separates Cast workflow from an
 added checked recovery view. Eight native fixture families were checked; the
 four new AI conditions remain NOT_RUN. This is a new study alongside the
 already-completed real execution/review relay, not a replacement for it.
+
+[Eight numbered chat ZIPs](../../deliveries/portable-handoff-eight/READ_ME_FIRST.md)
+provide the same four-condition study as one explicitly assigned packet per
+chat, with named predecessor and return ZIPs. This changes transport only;
+new AI conditions remain NOT_RUN until their actual first returns arrive.

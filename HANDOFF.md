@@ -1,3 +1,26 @@
+# Eight numbered study deliveries — current transport update
+
+Mitchell: “Set it up as 8 zips I’ll return them to you to judge”. Al split the
+four frozen study kits from22b31874aa14f55448e9e0173a20c7c8a5c62a6e into eight
+explicit chat-stage packets under deliveries/portable-handoff-eight/. Each has
+its activation first, a single role, required original predecessor responses
+and a unique return ZIP name. Case/task/Cast-prompt bytes, four conditions,
+criteria and original four kits remain unchanged. No assistant study run occurred.
+
+Two transport checks verify all eight archive hashes/CRCs/member manifests,
+protected bytes, role/final-submission mapping and the actual predecessor graph.
+Missing earlier returns must be reported blocked; no simulated relay. New CI
+covers these checks. The existing27-case rule replay was also preserved.
+Final condition answers are01/04/07/08; the other four returns supply actual
+intermediate handoff evidence, not extra independent final outcomes.
+
+Next owner: Mitchell, to run01through08 in fresh chats and retain all first
+response ZIPs. Required predecessor attachments:03←02;04←02+03;06←05;
+07←05+06. Judge all eight actual returns together. Publication is a draft
+handoff, not permission to merge/deploy or disclose private returned chats.
+
+---
+
 # Portable handoff controlled follow-up — 21 December 2026
 
 Direct Mitchell-authorized Al work; no delegated AI study contexts ran. User:

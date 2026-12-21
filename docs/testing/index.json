@@ -30,7 +30,8 @@
       "id": "portable-handoff-01",
       "path": "studies/portable-handoff-01/README.md",
       "protocol_freeze": "27dab7246e5e1945ba7a25d9fc8d5ad705a8e795",
-      "status": "PREPARED_AI_NOT_RUN"
+      "status": "PREPARED_AI_NOT_RUN",
+      "eight_chat_delivery": "deliveries/portable-handoff-eight/READ_ME_FIRST.md"
     }
   ]
 }

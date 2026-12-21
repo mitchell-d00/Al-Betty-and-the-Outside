@@ -76,3 +76,7 @@ Ordinary developers and post-submission readers can inspect [the December 13 Al 
 [Portable handoff follow-up 01](studies/portable-handoff-01/README.md): V4-based
 task-only controls, crossed Cast/current-view conditions and ready-to-run kits.
 Native recovery checks ran; all four new AI conditions remain NOT_RUN.
+
+[Eight numbered handoff-study ZIPs](deliveries/portable-handoff-eight/READ_ME_FIRST.md)
+— one explicitly assigned packet per fresh chat, with its return filename and
+required earlier response attachments. The frozen study tasks are unchanged.
