@@ -66,5 +66,13 @@
     "timeline_end": "2026-12-21",
     "snapshot_cutoff_utc": "2026-12-21T16:30:59Z",
     "disposition": "Existing evidence mapped; no new participant, native or timing experiment commissioned"
-  }
+  },
+  "native_rounds": [
+    {
+      "id": "composed-boundaries-02",
+      "record": "notes/composed-boundaries-02.json",
+      "sha256": "2ed4799998ab69a9b0dd6fa26d4f99438aa9ef0f7d2cb94767139fc9604ea8c9",
+      "status": "native_complete_no_new_ai_trial"
+    }
+  ]
 }
