@@ -18,6 +18,14 @@ covers 28 October–21 December 2026, with retained public query metadata and an
 offline interactive page. This is a retrospective synthesis, not another study.
 Choose an unresolved claim from the map before designing any new run.
 
+## Subsequent native composition and continuity round
+
+[Round02](notes/composed-boundaries-02.md) records new combined native conditions
+on Python3.8/3.10/3.12, qualified archive reproduction and the actual workspace
+cleanup/continuation episode. Prior context and files were both available; no
+context reset, fresh AI comparison or independent Cast judgment is inferred.
+This supplements the existing evidence map and leaves its broader questions open.
+
 ## Existing turn evidence comes first
 
 [Prior turn and error evidence](notes/prior-turn-and-error-evidence.md) recovers

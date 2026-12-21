@@ -1,0 +1,52 @@
+{
+  "schema": "native-composition-round-receipt-v1",
+  "id": "composed-boundaries-02",
+  "date": "2026-12-21",
+  "source": {
+    "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+    "source_evidence_commit": "ba45b65ff6269c7849a09971e788558895ba19ad",
+    "native_source": "7f07f59d85d4d5b4602a5861358f5702be81350e",
+    "protocol_freeze": "6006f8147135ae5fa64dee1f5a5dfe7d69168c83",
+    "harness_freeze": "d93efaf7012fbe7167a1aa69002d090e2f409130",
+    "pr": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/307"
+  },
+  "status": {
+    "native_matrix": "FIRST_RUNS_64_OF_64_EACH_PYTHON38_310_312",
+    "new_ai_trial": "NOT_RUN_NOT_THIS_NATIVE_ROUND",
+    "independent_review": false,
+    "controlled_pilot": "not_this_study"
+  },
+  "result": {
+    "same_host": true,
+    "configurations_per_runtime": 64,
+    "runtimes": [
+      "3.8.20",
+      "3.10.22",
+      "3.12.14"
+    ],
+    "ready_positive_controls_per_runtime": 4,
+    "required_withhold_controls_per_runtime": 56,
+    "denied_recovery_authority_controls_per_runtime": 4,
+    "recovery_processes_total": 642,
+    "recovery_adapter_attempts": 0,
+    "recovery_audit_changes": 0,
+    "fixture_report_writes_total": 180,
+    "dependent_observations": true
+  },
+  "artifact": {
+    "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/raw/ba45b65ff6269c7849a09971e788558895ba19ad/evaluation/composed-boundaries-02/composed-boundaries-02-source-and-evidence.zip",
+    "sha256": "46634b4e38801b3650cffb0e1a3ab936f5648577ce205e69b4eca083515f4400",
+    "archive_qualification": "First actual extraction: offline verifier pass, separate native64/64 on Python3.12; 138 payload hashes match"
+  },
+  "continuity": {
+    "earlier_cleanup_directly_recorded_in_chat": true,
+    "prior_packed_duplicate_cleanup_objects": 2232,
+    "current_packed_duplicate_cleanup_objects": 779,
+    "refs_unchanged": true,
+    "model_context_reset": false,
+    "prior_context_and_files_available_together": true,
+    "causal_contribution_isolated": false
+  },
+  "scope": "Direct Al authorship/execution/scoring. New combined native conditions, not closure of matched AI, human, device or broad integration questions. Original studies/grades unchanged.",
+  "note_sha256": "bd73dd165de76ee7b37b53d6c45fac2f797317b6ac36ec70c8d747d981af8be4"
+}

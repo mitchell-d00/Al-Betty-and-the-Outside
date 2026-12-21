@@ -1,3 +1,24 @@
+# Native round02 completed — subsequent merge/cleanup direction
+
+Mitchell authorized feasible work while AFK and asked that prior cleanup be
+recognized from this chat itself. Current native receipt:
+[docs/testing/notes/composed-boundaries-02.md](docs/testing/notes/composed-boundaries-02.md)
+and its hashed JSON. Combined PR307 retains the frozen protocol, first64/64 on
+each of three installed runtimes, qualified archive, current source/record
+scope and workspace-pressure observations. No native rule or old grade changed.
+This is direct Al work, not an independent Betty/Outside or fresh AI trial.
+
+Mitchell subsequently said: “Once we push and merge we can deep clean workspace”
+and “The compression of open pr may map to redundant workspace”. Merge completed
+entries after exact-head checks pass; then map local worktrees to prior public
+PR dispositions/immutable archive heads and check unique local data before
+cleanup. Preserve private/held material, original results and installed test
+runtimes. Do not remove a directory solely because its PR is closed. Record
+before/after storage and retained pins. No deployment or new participant round
+is implied. Original frozen handoffs, pilot slots and evidence remain unchanged.
+
+---
+
 # Evidence consolidation and observed-use timeline — 21 December 2026
 
 Mitchell requested consolidation before another test, then set the timeline to
