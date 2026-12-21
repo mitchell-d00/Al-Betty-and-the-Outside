@@ -1,0 +1,28 @@
+{
+  "schema": "cast-test-loop-v1",
+  "purpose": "Append scoped Cast-relevant results as work proceeds, distinguishing real execution/review relays, native software actors and separately frozen studies.",
+  "repositories": [
+    {
+      "name": "Al, Betty, and the Outside",
+      "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside",
+      "role": "Role/workflow definitions and running Cast test record"
+    },
+    {
+      "name": "Combined MPLPB / Nabu",
+      "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "role": "Canonical native fixtures, implementation and governed-effect evidence"
+    },
+    {
+      "name": "B-Tests",
+      "url": "https://github.com/mitchell-d00/B-Tests",
+      "role": "Separately scoped comparative protocols and research; no slot is filled by a software replay or ordinary-use record"
+    }
+  ],
+  "cycles": [
+    {
+      "id": "2026-12-21-open-cast-gates-01",
+      "record": "records/2026-12-21-open-cast-gates-01/receipt.json",
+      "sha256": "61762e040d1eda3fafe6187ee896f96318a6e178b675a3ca20ed72b6b930bfcb"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+# Cast testing loop
+
+This is the ordinary-development record of Cast-related tests across the
+repositories. It extends the existing documented workflow history; it does not
+start that history over or claim that the Cast was first used today.
+
+| Home | What it owns |
+| --- | --- |
+| [Al, Betty, and the Outside](../../README.md) | Role definitions, human-directed relay, review findings and this running record. |
+| [Combined MPLPB / Nabu](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages) | Canonical native gates, source fixtures, work store and retained execution evidence. |
+| [B-Tests](https://github.com/mitchell-d00/B-Tests) | Separately scoped comparisons, benchmarks and research protocols. |
+
+## Latest completed relay
+
+[21 December 2026 — Betty executes, Mitchell relays, Al reviews](2026-12-21-open-cast-gates.md)
+records an actual AI execution/review example, with supplied native19/19 evidence
+and the reviewer’s preserved corrections. The [machine-readable index](index.json)
+links the immutable [receipt](records/2026-12-21-open-cast-gates-01/receipt.json)
+and [verification](records/2026-12-21-open-cast-gates-01/verification.json).
+
+The programmed seats inside the native test suite and the real AI conversations
+that execute/review it are different layers. `model_inference_calls: 0` inside
+the runner does not erase the outer Betty-to-Al relay. Conversely, a completed
+relay does not establish independent judgment, a comparative accuracy gain,
+technical isolation or that every tool call from those assistants was mediated
+by the inner software-seat credentials.
+
+This open record does not fill any slot in the separately frozen24-slot A/B
+pilot. Original Test X, pilot inputs, sealed records and historical scores keep
+their own scopes and bytes. Existing history includes the
+[28 November catalog](../WORKFLOW-CATALOG-2026-11-28.md),
+[13 December Al hand-down log](../history/2026-12-13-al-hand-downs.md) and earlier
+[handoff records](../../HANDOFF.md).
+
+## Keep the repositories in the loop
+
+For each maintainer-authorized Cast-relevant test:
+
+1. Keep implementation, frozen inputs and native raw results in their source
+   repository. Preserve failed/blocked attempts before any correction.
+2. Add a new dated Cast receipt here naming the exact source commit, protocol,
+   actual roles/relay, execution and review, result scope, retained errors,
+   custody and open question. Link it from `index.json`. Use a new ID for a
+   correction instead of silently rewriting an earlier recorded outcome.
+3. Link the source project’s current handoff/research entry back to this record.
+   Counts and source pins should agree; do not copy or fork the native engine.
+4. Keep private discussion, raw participant returns and restricted material in
+   their approved custody. This index publishes summaries, hashes and scope;
+   it does not automatically authorize publishing a conversation or ZIP.
+5. Distinguish everyday use, one worked execution/review relay, native software
+   checks and controlled comparative trials. Record the exact still-open
+   question rather than a blanket “AI Cast untested” label.
+
+For the currently registered open Cast-and-gates return format, an authorized
+operator holding both private returns can verify them without executing their
+code or dispatching any action:
+
+```sh
+python -B tools/verify_open_cast_return.py --betty Betty-open-cast-response.zip --al Al-open-cast-review-response.zip --output NEW-verification.json
+python -B tools/check_cast_loop.py
+python -B -m unittest discover -s tools -p test_cast_loop.py -v
+```
+
+The return verifier is specific to the pinned current protocol and kits. Future
+protocols require their own versioned verifier/receipt scope. Public CI checks
+the recorded index and scope; it cannot replay operator-held private ZIPs or
+authenticate a provider/process from hashes. There is no background watcher,
+automatic public upload, new role authority or automatic experiment launch.
+
+For the current manual kits, supply an explicit visible activation prompt with
+the attachment: **“Run the attached Betty exercise; follow 00_START_HERE.md and
+return the requested ZIP.”** For Al, attach both the Al kit and Betty's return
+and say **“Run the Al review; follow 00_START_HERE.md and return the review ZIP.”**
+The observed chats needed these Run directions after attachment; the input
+archives and native expectations remain unchanged.

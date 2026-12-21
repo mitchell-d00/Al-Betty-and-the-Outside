@@ -47,6 +47,14 @@ Use `Run Al <repository URL> [PR URL]`, `Run Betty <repository URL> [PR URL]`, o
 
 ## Run the experiments
 
+For ordinary development and completed submissions, the [Cast testing loop](docs/testing/README.md)
+connects this repository to Combined MPLPB's native gates and B-Tests' separately
+scoped research. The [21 December worked relay](docs/testing/2026-12-21-open-cast-gates.md)
+records Betty executing, Mitchell relaying, and Al reviewing actual native
+evidence. Programmed seats inside a test and the AI assistants running/reviewing
+it have separate statuses. Earlier documented workflow use remains part of the
+record; the latest test does not restart that history.
+
 From the repository root, with Python 3.10 or newer:
 
 ```sh
@@ -55,7 +63,7 @@ python -B experiments/run.py --output /tmp/teambuilding-results.json
 
 The runner checks the input digest, then compares both arms on the same 27 synthetic cases without network access. The checked rules passed all 27. The two experiments cover report-pin selection and recovery of evidence, release state, and authorization. [Cases, receipts, and results](experiments/README.md)
 
-The [MPLPB worked example](docs/MPLPB-EXAMPLE.md) follows the existing-repository, Al-first path and shows how Mitchell used frozen comparisons, withhold controls, retained failures, and exact deployment receipts. The [workflow A/B protocol](docs/AB-PILOT.md) has a [frozen relay package](pilot/README.md). All fresh trials remain **NOT_RUN**. Separate role chats provide role separation. Independent evaluation requires its own controls and custody.
+The [MPLPB worked example](docs/MPLPB-EXAMPLE.md) follows the existing-repository, Al-first path and shows how Mitchell used frozen comparisons, withhold controls, retained failures, and exact deployment receipts. The [workflow A/B protocol](docs/AB-PILOT.md) has a [frozen relay package](pilot/README.md). Its24 frozen trial slots retain their recorded **NOT_RUN** status; ordinary Cast use and the open execution/review relay are recorded separately in the testing loop. Separate role chats provide role separation. Independent evaluation requires its own controls and custody.
 
 ## License
 

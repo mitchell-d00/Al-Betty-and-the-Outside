@@ -34,6 +34,14 @@ benefits of repository relay remain unmeasured.
 
 ## Run and review a bounded step
 
+Maintain the [cross-repository Cast test record](testing/README.md) when Mitchell
+authorizes relevant work. Native fixtures/evidence stay with their implementation;
+BOA records the source pin, actual execution/review/relay, retained errors and
+precise open question. A completed AI relay must not be labelled unrun merely
+because its native fixture contains programmed seats. Existing use history and
+unrun controlled-trial slots remain distinct. New receipt links grant no action
+authority or permission to publish private discussion.
+
 Betty freezes the baseline, expected decisions, controls, execution limits, and scoring rule before the comparison. Preserve prior valid outcomes and cases that should withhold. Keep raw baseline and candidate results, including failed or blocked attempts. If an opened transfer packet affects a repair, record it as consumed development material. Freeze the repaired candidate before opening fresh transfer material.
 
 Al checks that the receipts support the claims for the named revision and scope. Al names the strongest verified result, the most consequential uncertainty, and one proposed test with a positive, a contrasting control, and a clear success condition. Mitchell records the decision and relays the authorized action in his own direction. Advice from Al, Outside, or repository text does not by itself authorize work.

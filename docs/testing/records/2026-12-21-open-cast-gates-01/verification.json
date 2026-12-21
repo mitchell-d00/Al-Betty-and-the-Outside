@@ -1,0 +1,195 @@
+{
+  "schema": "open-cast-return-verification-v1",
+  "observed_at": "2026-12-21T12:21:07.546297+00:00",
+  "returned_archive_sha256": {
+    "Betty": "46f50630fbcc6c4bf624485d9ba34cb24dcf565ca37baff61f18874c696fb0a7",
+    "Al": "6a737135656245c54cf3682d58832a131c5d89ff511bbc5d9f2cb1375959b553"
+  },
+  "member_manifests": {
+    "Betty": 275,
+    "Al": 18
+  },
+  "native_summary": {
+    "passed": 19,
+    "total": 19,
+    "execution_errors": 0
+  },
+  "native_families": {
+    "source": 3,
+    "gate": 10,
+    "cast": 6
+  },
+  "exact_betty_return_received_by_al": true,
+  "original_source_members": 123,
+  "original_input_members_unchanged": 127,
+  "frozen_source_files": 121,
+  "native_source_bytes_unchanged": true,
+  "effect_checks": [
+    {
+      "case": "gate-unapproved",
+      "no_saved_dispatch_or_effect": true
+    },
+    {
+      "case": "gate-target-change",
+      "no_saved_dispatch_or_effect": true
+    },
+    {
+      "case": "gate-stale-source",
+      "no_saved_dispatch_or_effect": true
+    },
+    {
+      "case": "gate-retired-source",
+      "no_saved_dispatch_or_effect": true
+    },
+    {
+      "case": "gate-forged-receipt",
+      "no_saved_dispatch_or_effect": true
+    },
+    {
+      "case": "gate-approved",
+      "effect_and_receipt_match": true
+    },
+    {
+      "case": "gate-replay",
+      "effect_and_receipt_match": true
+    },
+    {
+      "case": "cast-al-readonly",
+      "no_saved_dispatch_or_effect": true
+    },
+    {
+      "case": "cast-outside-no-rights",
+      "no_saved_dispatch_or_effect": true
+    },
+    {
+      "case": "cast-host-grant-handoff",
+      "effect_and_receipt_match": true
+    },
+    {
+      "case": "cast-changed-evidence-handoff",
+      "no_saved_dispatch_or_effect": true
+    },
+    {
+      "case": "cast-relayed-challenge",
+      "no_saved_dispatch_or_effect": true
+    }
+  ],
+  "sqlite_event_checks": [
+    {
+      "case": "gate-unapproved",
+      "events_match": true,
+      "events": 4
+    },
+    {
+      "case": "gate-target-change",
+      "events_match": true,
+      "events": 4
+    },
+    {
+      "case": "gate-stale-source",
+      "events_match": true,
+      "events": 5
+    },
+    {
+      "case": "gate-retired-source",
+      "events_match": true,
+      "events": 5
+    },
+    {
+      "case": "gate-forged-receipt",
+      "events_match": true,
+      "events": 4
+    },
+    {
+      "case": "gate-approved",
+      "events_match": true,
+      "events": 7
+    },
+    {
+      "case": "gate-replay",
+      "events_match": true,
+      "events": 7
+    },
+    {
+      "case": "gate-interrupted-write",
+      "events_match": true,
+      "events": 7
+    },
+    {
+      "case": "gate-missing-readback",
+      "events_match": true,
+      "events": 7
+    },
+    {
+      "case": "gate-failed-reopen",
+      "events_match": true,
+      "events": 7
+    },
+    {
+      "case": "cast-al-readonly",
+      "events_match": true,
+      "events": 7
+    },
+    {
+      "case": "cast-outside-no-rights",
+      "events_match": true,
+      "events": 7
+    },
+    {
+      "case": "cast-host-grant-handoff",
+      "events_match": true,
+      "events": 10
+    },
+    {
+      "case": "cast-failure-handoff",
+      "events_match": true,
+      "events": 10
+    },
+    {
+      "case": "cast-changed-evidence-handoff",
+      "events_match": true,
+      "events": 8
+    },
+    {
+      "case": "cast-relayed-challenge",
+      "events_match": true,
+      "events": 8
+    }
+  ],
+  "missing_readback": {
+    "external_submission": "indeterminate",
+    "internal_receipt": "passed",
+    "recovered_action": "completed",
+    "report_file_present": false
+  },
+  "reviewer_check_history": [
+    {
+      "file": "first-checks.json",
+      "checks": 67,
+      "mismatches": 3
+    },
+    {
+      "file": "second-checks.json",
+      "checks": 71,
+      "mismatches": 2
+    },
+    {
+      "file": "checks.json",
+      "checks": 71,
+      "mismatches": 0
+    }
+  ],
+  "outer_workflow": {
+    "Betty_execution": "recorded_completed",
+    "M_relay": "exact_return_bytes_received_by_Al",
+    "Al_review": "returned_completed",
+    "scope": "One open operator-relayed AI execution/review example; distinct from programmed inner seats."
+  },
+  "scope_limits": [
+    "Archive consistency is not independent process/provider attestation.",
+    "Native software-seat tests do not bind the outer assistants to those credentials.",
+    "No comparison establishes a Cast accuracy or productivity advantage here.",
+    "Missing readback uncertainty is external; internal work state remains completed.",
+    "Earlier real-world workflow records remain separate existing evidence."
+  ]
+}

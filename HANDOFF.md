@@ -1,5 +1,46 @@
 # Repository handoff
 
+## Al update · open Cast test loop · 21 December 2026
+
+Mitchell directed: add `Al-Betty-and-the-Outside` to the loop so it stays updated
+as BOA/Cast is tested. Al implemented this update directly from main
+`63392756511c568dcc41db79f468528d2dc7b414`. It is maintainer-authorized Al work,
+not an independent Betty implementation or blind participant submission.
+
+The [testing loop](docs/testing/README.md) now owns the dated Cast-side record,
+links to canonical Combined MPLPB fixtures/evidence and B-Tests' separate
+research, and tells future authorized work to return a scoped source-pinned
+receipt here with a source-project backlink. No background watcher or automatic
+private publication is installed.
+
+The [new worked relay](docs/testing/2026-12-21-open-cast-gates.md) records an actual
+Betty AI execution, Mitchell relay and Al AI review. It extends prior documented
+use; zero model calls inside the19-case native fixture do not erase the outer
+AI workflow. The separately frozen24-slot pilot remains unchanged. Original
+private ZIPs/screenshots stay with the operator; public records contain summaries,
+hashes, verification scope and the unresolved missing-readback persistence gap.
+
+Verification recomputed the returned archive/source inventories, all19 native
+rows, actual positive effects and native artifact digests, denied-case saved
+file/event absence and16 SQLite event logs. Al's review history retains3 then2
+comparator mismatches before71 final checks with none remaining. The public
+verifier reads archives and database copies only; it never runs their code or
+dispatches an action. The receipt's outer relay is recorded completed, while
+live retry decisions, comparative benefit and independence keep their own scope.
+
+Checks: original27-case A/B software replay unchanged;9/9 PR5 recovery;6 Test X
+lifecycle tests;11 existing Al Notes tests;8 new Cast-loop/receipt controls and
+the index checker passed. Participant entry prefixes and all pilot/Test X/paper/
+experiment paths are unchanged. One local summary helper initially treated a
+list-shaped replay output as a dictionary after the tests completed; corrected
+summary reading confirmed the same outputs without rerunning or changing them.
+
+This source update changes no native MPLPB gate or frozen study, and claims no
+merge/deployment. The new draft and exact-head CI supply later publication
+status. Next Al question: does the receipt clearly credit the real execution/
+review relay while preserving the internal-completed/external-indeterminate
+qualification and keeping controlled trials separate?
+
 ## Al documentation update · 13 December 2026
 
 Mitchell asked to record the older Al catch-ups and their stop/handoff timeline in BOA. Al added [a linked historical note](docs/history/2026-12-13-al-hand-downs.md), preserving the earlier handoff sections below. Baseline: `88491db5028bdfa211e8377bb2e89fd6f3b24ff0`. This is direct maintainer-authorized documentation work, not independent review, checked-rule implementation, a participant run or a new sealed study. Exact-head CI and merge status belong to its PR. All original holds and NOT_RUN slots remain unchanged.

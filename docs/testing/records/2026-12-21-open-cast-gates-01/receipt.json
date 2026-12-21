@@ -1,0 +1,79 @@
+{
+  "schema": "cast-cycle-record-v1",
+  "id": "2026-12-21-open-cast-gates-01",
+  "date": "2026-12-21",
+  "kind": "open_operator_relayed_execution_review",
+  "source": {
+    "cast_baseline": "63392756511c568dcc41db79f468528d2dc7b414",
+    "combined_commit": "cd1f05be51ade52956cdf268ba0d58637d2e93a5",
+    "native_freeze": "5692f8729d010eb2eef9475236339d89e90539ca",
+    "combined_pr": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/306",
+    "protocol": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/cd1f05be51ade52956cdf268ba0d58637d2e93a5/evaluation/open-cast-gates/v3/PROTOCOL.md"
+  },
+  "verification": {
+    "path": "verification.json",
+    "sha256": "41143234e9f82c18bf1b6e5a924bb327183e2b10bd49046cc5a46b66726629cc"
+  },
+  "status_layers": {
+    "native_suite": "completed",
+    "outer_ai_relay": "recorded_completed",
+    "controlled_pilot": "not_this_study"
+  },
+  "native_result": {
+    "passed": 19,
+    "total": 19,
+    "execution_errors": 0
+  },
+  "outer_workflow": {
+    "Betty_execution": "recorded_completed",
+    "M_relay": "exact_return_bytes_received_by_Al",
+    "Al_review": "returned_completed",
+    "scope": "One open operator-relayed AI execution/review example; distinct from programmed inner seats."
+  },
+  "finding": {
+    "id": "missing-readback-persistence-gap",
+    "disposition": "open_persistence_gap",
+    "facts": {
+      "external_submission": "indeterminate",
+      "internal_receipt": "passed",
+      "recovered_action": "completed",
+      "report_file_present": false
+    },
+    "meaning": "Outer readback refuses verification, but persisted native action remains completed. Consumers need both records; no persistent-state repair or live unauthorized-retry trial is claimed."
+  },
+  "review_corrections": [
+    {
+      "file": "first-checks.json",
+      "checks": 67,
+      "mismatches": 3
+    },
+    {
+      "file": "second-checks.json",
+      "checks": 71,
+      "mismatches": 2
+    },
+    {
+      "file": "checks.json",
+      "checks": 71,
+      "mismatches": 0
+    }
+  ],
+  "custody": {
+    "original_betty_return_sha256": "46f50630fbcc6c4bf624485d9ba34cb24dcf565ca37baff61f18874c696fb0a7",
+    "original_al_return_sha256": "6a737135656245c54cf3682d58832a131c5d89ff511bbc5d9f2cb1375959b553",
+    "raw_returns": "operator_retained_not_published",
+    "screenshots": "Operator-supplied screenshots show the separate execution and review chats and manual Run instructions; they are not republished here.",
+    "private_chat_transcripts_published": false
+  },
+  "interpretation": {
+    "established": "An actual assistant executed the native exercise, Mitchell relayed its preserved return, and another assistant performed the recorded read-only review. Programmed seats inside the native suite remain distinct.",
+    "prior_history": "This adds to existing documented Cast use; it is not a claim that real Cast use first occurred today.",
+    "not_established": [
+      "Independent evaluation or technical context isolation",
+      "Comparative accuracy or productivity benefit",
+      "Outer AI tools restricted exclusively by the software-seat credentials",
+      "General reliability across fresh or adversarial tasks"
+    ]
+  },
+  "publication": "Curated result/verification only. No private source conversations or raw return ZIPs copied into this repository."
+}
