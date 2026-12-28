@@ -1,0 +1,10 @@
+{
+  "path": "handoff/current-research-20261228.zip",
+  "sha256": "ff89abe9b232849bcff1f62fd7cb14bec5035490f1bc24e78a3eed13e71d28e0",
+  "bytes": 42583,
+  "member_hashes": 12,
+  "repository": "Al-Betty-and-the-Outside",
+  "base_commit": "9338b7d0b44807047ab99f214a1380412cd061fb",
+  "prepared_utc": "2026-12-28T14:50:37.132791+00:00",
+  "scope": "Documentation and recorded source identities only, not a native source/release archive or a new trial."
+}

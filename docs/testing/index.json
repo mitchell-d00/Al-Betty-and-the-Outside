@@ -73,6 +73,12 @@
       "record": "notes/composed-boundaries-02.json",
       "sha256": "2ed4799998ab69a9b0dd6fa26d4f99438aa9ef0f7d2cb94767139fc9604ea8c9",
       "status": "native_complete_no_new_ai_trial"
+    },
+    {
+      "id": "native-stress-revisit-20261228",
+      "record": "notes/native-stress-revisit-20261228.json",
+      "sha256": "d7b959462a33640059532f0b8d6888ae9f3fe467c6c8e612aa09407c9d263380",
+      "status": "retained_native_complete_no_new_ai_trial"
     }
   ],
   "operational_observations": [
@@ -83,5 +89,11 @@
       "sha256": "33e54bc81bd0bd17b63825ca1a029ad3c70690c4668522c1aee915e8a1eeaf86",
       "scope": "Live same-chat continuity/role lineage and verified post-merge cleanup; no new participant trial"
     }
-  ]
+  ],
+  "current_research": {
+    "path": "docs/research/current-research-20261228/README.md",
+    "sources": "docs/research/current-research-20261228/SOURCES.json",
+    "as_of": "2026-12-28",
+    "scope": "Existing evidence crosswalk; no new participant or native benchmark execution."
+  }
 }

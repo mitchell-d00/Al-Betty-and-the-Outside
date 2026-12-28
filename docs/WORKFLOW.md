@@ -27,6 +27,8 @@ benefits of repository relay remain unmeasured.
 
 ## Recover state before continuing
 
+MPLPB’s record/state layer supplies continuity; Cast names allocate implementation, review and Outside responsibilities. A continuing or reassigned role is not automatically a new context or an independent reviewer. Recover role lineage and the available context/files alongside the task. [Current evidence and remaining comparisons](research/current-research-20261228/README.md).
+
 1. Read the repository and its instructions. Use the PR Mitchell specifies. If there is no explicit PR, use the newest PR by creation time, including closed and merged PRs, and report which one you selected. Use the default branch handoff when the repository has no PR.
 2. Compare the Al note or Betty report pin with the actual selected head. If the pin is missing, stale, or ambiguous, inspect the handoff at the actual head and flag the mismatch. When neither gives revision-matched evidence, mark the disputed state unverified. Preserve earlier receipts under their original pins.
 3. Recover the current objective, applied change, exact revisions, acceptance criteria, evidence and objections, earlier failures, custody and exposure, open blockers, and next action. Distinguish a proposed action from a maintainer-authorized action. Record availability and execution separately when a key, source, or environment is missing.

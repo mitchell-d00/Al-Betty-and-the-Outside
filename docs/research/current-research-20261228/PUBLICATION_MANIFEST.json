@@ -1,0 +1,19 @@
+{
+  "repository": "Al-Betty-and-the-Outside",
+  "base_commit": "9338b7d0b44807047ab99f214a1380412cd061fb",
+  "files": {
+    "HANDOFF.md": "89c865d70b9da5cffbd68e7c1def14b6f657f88a077a2e989b207a52ba04c6cb",
+    "README.md": "c2372c1cf294dd1cd004b4d4e949dd1111b8a2c646563f70b0f8a48607cef38c",
+    "docs/WORKFLOW.md": "0f6073c28eb3739a3225a4cede4313ef3b3c36b1e58ab7033e816253668171cb",
+    "docs/research/current-research-20261228/METRICS.json": "e275f8f9c0d407857edc82ccb4b970b38434446f8ef84b64c547a9fe54131f6d",
+    "docs/research/current-research-20261228/README.md": "251d0e0476e2eb34d5addfbecba7a6b293bfa2ba173c49f58e336c3545299a0e",
+    "docs/research/current-research-20261228/SOURCES.json": "4fba5b03f736781b44e7abd33a0d26c7bac0c8115f3c8c5cf6dd60a7b75303ef",
+    "docs/testing/README.md": "5e7be9bdd8426a7cb5834ca7bee2a149ce44b5d2d7ad73c026ae356f1327aa37",
+    "docs/testing/index.json": "a2c675b87b55b6eb7b58a7a0bf7a9dabd6b0d9ee96f3577a6a402f7013e28cb3",
+    "docs/testing/notes/native-stress-revisit-20261228.json": "d7b959462a33640059532f0b8d6888ae9f3fe467c6c8e612aa09407c9d263380",
+    "docs/testing/notes/native-stress-revisit-20261228.md": "656cc4d7ed35c01072312dab7ed23d826549bf431065b9aa786bb57a58e03a38",
+    "handoff/current-research-20261228.zip": "ff89abe9b232849bcff1f62fd7cb14bec5035490f1bc24e78a3eed13e71d28e0",
+    "docs/research/current-research-20261228/PACKET_RECEIPT.json": "8a6fceda80fb7f2918e63ed9acacc018a3d8d1b031df9317156daa29142413b3"
+  },
+  "scope": "Exact public documentation payload. Prior frozen records and participant entry preserved; required software replays do not create new AI participants."
+}

@@ -1,0 +1,62 @@
+{
+  "schema": "native-research-update-receipt-v1",
+  "id": "native-stress-revisit-20261228",
+  "date": "2026-12-28",
+  "source": {
+    "measured_native_commit": "805b7067cc84ccc9ff5a363234857756e9fcfeb9",
+    "combined_commit": "f6a9946460ac1b2e4e0a2c90971614032c8b439c",
+    "btests_commit": "e2a134ba9a3fa650d0ed50495f3a621c6ca566a7",
+    "prior_cast_commit": "9338b7d0b44807047ab99f214a1380412cd061fb",
+    "source_crosswalk": "docs/research/current-research-20261228/SOURCES.json"
+  },
+  "status": {
+    "retained_native_execution": "completed_5096_original_cases",
+    "this_refresh": "documentation_and_example_smoke_only",
+    "new_ai_trial": "NOT_RUN_NOT_ASSIGNED",
+    "controlled_pilot": "not_this_study",
+    "independent_review": false,
+    "earlier_documented_cast_use": "retained_completed_at_original_scope"
+  },
+  "result": {
+    "observed_date": "2026-12-28",
+    "measured_native_commit": "805b7067cc84ccc9ff5a363234857756e9fcfeb9",
+    "published_combined_commit": "f6a9946460ac1b2e4e0a2c90971614032c8b439c",
+    "published_btests_commit": "e2a134ba9a3fa650d0ed50495f3a621c6ca566a7",
+    "native_executions": 5096,
+    "model_calls_in_native_replay": 0,
+    "known_weakness": {
+      "cases": 4096,
+      "original_answerable": 1262,
+      "baseline_exact_matches": 657,
+      "current_exact_matches": 767,
+      "supported_unscored": 120,
+      "remaining_positive_misses": 375,
+      "expected_refusals_retained": 2834,
+      "semantic_review_keys": 495,
+      "graph_budget_limits_retained": 37
+    },
+    "expanded": {
+      "cases": 1000,
+      "original_answerable": 420,
+      "source_supported": 275,
+      "withheld_positives": 145,
+      "expected_refusals_retained": 580,
+      "fresh_original_key_completeness_score": "UNAVAILABLE",
+      "old_completions_revalidated": 189,
+      "compound_completions_revalidated": 21,
+      "legacy_reported_certificate_passes": 0,
+      "legacy_reported_certificate_cases": 21
+    },
+    "existing_retention_policy": {
+      "name": "bunyip-source-checked-retention-v2",
+      "already_available_at_measured_native": true,
+      "source_checked_prior_additional_outputs": 65,
+      "reported_metadata_cases": 21,
+      "source_url": "https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/f6a9946460ac1b2e4e0a2c90971614032c8b439c/tools/bunyip_legacy_assessment.py",
+      "scope": "Separate versioned source checks and normalized-contract retention; original keys/grades unchanged; independent semantic adjudication NOT_RUN."
+    },
+    "scope": "Repeated exposed developer-authored native component cases. No fresh AI participant, new independent sample, new native rule or whole-package/assisted score."
+  },
+  "note_sha256": "656cc4d7ed35c01072312dab7ed23d826549bf431065b9aa786bb57a58e03a38",
+  "privacy": "Public summaries and source identities only; no private chats, participant ZIPs, held keys, encrypted-run plaintext or outside reviewer return is republished."
+}

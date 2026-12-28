@@ -21,7 +21,10 @@ Its public self-administered results are separate from the sealed A/B study.
 
 <!-- end: participant entry -->
 
-**Current operating record · 21 December 2026:** [native composition round](docs/testing/notes/composed-boundaries-02.md), [same-chat continuity, role lineage and completed cleanup](docs/testing/workspace-continuity-20261221/README.md), and [Nabu evidence guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/observations/2026-12-21-continuity/). These are post-submission research records. Continuing role chats and reassigned Al → Outside/Pal histories are recorded separately from frozen study context declarations.
+**Current research · 28 December 2026 (ordinary development and post-submission only):** [current evidence guide](docs/research/current-research-20261228/README.md), [new native-replay receipt](docs/testing/notes/native-stress-revisit-20261228.md), and [Synthetic Users testing guide](https://github.com/mitchell-d00/Synthetic-Users). MPLPB carries record/state continuity; Cast roles organize turns. Existing AI use, native checks and unrun formal slots keep separate statuses.
+
+
+**Prior operating record · 21 December 2026:** [native composition round](docs/testing/notes/composed-boundaries-02.md), [same-chat continuity, role lineage and completed cleanup](docs/testing/workspace-continuity-20261221/README.md), and [Nabu evidence guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/observations/2026-12-21-continuity/). These are post-submission research records. Continuing role chats and reassigned Al → Outside/Pal histories are recorded separately from frozen study context declarations.
 
 [Evidence consolidation and public activity timeline](docs/research/evidence-consolidation/README.md)
 (28 October–21 December 2026): working components, existing tests, retained
@@ -81,7 +84,7 @@ Ordinary developers and post-submission readers can inspect [the December 13 Al 
 
 [Portable handoff follow-up 01](studies/portable-handoff-01/README.md): V4-based
 task-only controls, crossed Cast/current-view conditions and ready-to-run kits.
-Native recovery checks ran; all four new AI conditions remain NOT_RUN.
+Native recovery checks ran. At the preparation freeze the four AI conditions were NOT_RUN; their later first returns and separately labelled recoveries are assessed below.
 
 [Eight numbered handoff-study ZIPs](deliveries/portable-handoff-eight/READ_ME_FIRST.md)
 — one explicitly assigned packet per fresh chat, with its return filename and

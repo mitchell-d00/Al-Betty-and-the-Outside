@@ -10,6 +10,10 @@ start that history over or claim that the Cast was first used today.
 | [Combined MPLPB / Nabu](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages) | Canonical native gates, source fixtures, work store and retained execution evidence. |
 | [B-Tests](https://github.com/mitchell-d00/B-Tests) | Separately scoped comparisons, benchmarks and research protocols. |
 
+## Current research update · 28 December 2026
+
+[Current crosswalk](../research/current-research-20261228/README.md) links the native 5,096-case revisit, already available retention-v2 checks, completed earlier Cast turns, snapshot recovery results and seven remaining questions. The [dated native receipt](notes/native-stress-revisit-20261228.md) registers existing published native evidence; this documentation update reruns no native benchmark and fills no AI/pilot slot. [Synthetic Users](https://github.com/mitchell-d00/Synthetic-Users) provides the corresponding tester/automation entry.
+
 ## Consolidated evidence and operating timeline
 
 [Current claim map](../research/evidence-consolidation/README.md) links existing
@@ -128,7 +132,9 @@ and say **“Run the Al review; follow 00_START_HERE.md and return the review ZI
 The observed chats needed these Run directions after attachment; the input
 archives and native expectations remain unchanged.
 
-## New controlled follow-up
+## Preparation and first-return history
+
+These are dated stages, not current global NOT_RUN labels. The final assessment above records the completed/recovered finals and retained process breaches.
 
 [Portable handoff follow-up 01](../../studies/portable-handoff-01/README.md) uses
 Portable Workflows v4’s task-only control and separates Cast workflow from an
