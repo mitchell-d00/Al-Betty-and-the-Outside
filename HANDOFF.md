@@ -1,3 +1,13 @@
+# Current research documentation refresh — 28 December 2026
+
+Mitchell asked to update Synthetic-Users and Al-Betty-and-the-Outside to current research. This is direct continuing-Al maintenance under that direction, not a fresh independent review or a Test X assignment. Recovery selected the latest created PR14 (merged), checked default main `9338b7d0b44807047ab99f214a1380412cd061fb` and kept its earlier handoff below unchanged.
+
+Added [the current research crosswalk](docs/research/current-research-20261228/README.md), fourteen pinned public source identities, compact metrics and [a dated native receipt](docs/testing/notes/native-stress-revisit-20261228.md). Current navigation separates the already completed/recovered handoff finals from preparation-time NOT_RUN labels. MPLPB continuity, Cast turn responsibilities, real prior AI use, scripted seats, native replays and independent/frozen trial slots remain distinct.
+
+Native/source results stay in Combined/B-Tests; no engine, study protocol, key, expected answer, return or historical score is changed. Test X entry bytes and participant/held/frozen areas are protected. No native benchmark or new AI condition is launched. Local example smoke and repository-required software checks are recorded in the resulting PR report; no pass is claimed here before that check runs. Publish the verified documentation update and merge only its checked head under Mitchell’s ongoing direction. Future experiments remain separate.
+
+---
+
 # Documentation and Nabu catch-up
 
 Mitchell requested: “Very good make sure documentation Readme etc is caught up make sure nabu is caught up”. Current root entry now links native round02, the completed cleanup/role-lineage case and the Nabu evidence route. No frozen input, score, previous receipt or participant boundary changed. Direct Al maintenance, no new experimental run. Nabu source and Combined/B-Tests entry sync are coordinated separately with exact publication receipts.

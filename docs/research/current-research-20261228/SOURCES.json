@@ -1,0 +1,133 @@
+{
+  "schema": "current-research-source-crosswalk-v1",
+  "observed_utc": "2026-12-28T14:44:52.179105+00:00",
+  "scope": "Public pinned source identities; no new participant trial, native benchmark run, private return or held key.",
+  "sources": [
+    {
+      "id": "stress-summary",
+      "repository": "mitchell-d00/B-Tests",
+      "commit": "e2a134ba9a3fa650d0ed50495f3a621c6ca566a7",
+      "path": "evaluation/dpercent-revisit-01/SUMMARY.json",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/e2a134ba9a3fa650d0ed50495f3a621c6ca566a7/evaluation/dpercent-revisit-01/SUMMARY.json",
+      "sha256": "56e6e559b5486b304f2aadc7c4eea15a4764f5db6c2fe95097c7dbdbbb5a730d",
+      "bytes": 8974
+    },
+    {
+      "id": "stress-report",
+      "repository": "mitchell-d00/B-Tests",
+      "commit": "e2a134ba9a3fa650d0ed50495f3a621c6ca566a7",
+      "path": "evaluation/dpercent-revisit-01/REPORT.md",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/e2a134ba9a3fa650d0ed50495f3a621c6ca566a7/evaluation/dpercent-revisit-01/REPORT.md",
+      "sha256": "f93a827ce3387aa7bfc415c5f1becd59f71eac632d5c92b1bdf99cf135ac71bc",
+      "bytes": 9243
+    },
+    {
+      "id": "stress-packet",
+      "repository": "mitchell-d00/B-Tests",
+      "commit": "e2a134ba9a3fa650d0ed50495f3a621c6ca566a7",
+      "path": "evaluation/dpercent-revisit-01/PACKET_RECEIPT.json",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/e2a134ba9a3fa650d0ed50495f3a621c6ca566a7/evaluation/dpercent-revisit-01/PACKET_RECEIPT.json",
+      "sha256": "c499269d44d32cfee20bdd8ffc19767f0d99c1fac19572538cfba9f8ebfd007b",
+      "bytes": 405
+    },
+    {
+      "id": "growth",
+      "repository": "mitchell-d00/B-Tests",
+      "commit": "e2a134ba9a3fa650d0ed50495f3a621c6ca566a7",
+      "path": "docs/research/native-growth-20261228/README.md",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/e2a134ba9a3fa650d0ed50495f3a621c6ca566a7/docs/research/native-growth-20261228/README.md",
+      "sha256": "ab662c9e4ede0b8a13b2a4f2a4f8b733ea31272788ea9551d4028f88d2474a48",
+      "bytes": 10304
+    },
+    {
+      "id": "hosting",
+      "repository": "mitchell-d00/B-Tests",
+      "commit": "e2a134ba9a3fa650d0ed50495f3a621c6ca566a7",
+      "path": "docs/research/native-growth-20261228/HOSTING_SCOPE.json",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/e2a134ba9a3fa650d0ed50495f3a621c6ca566a7/docs/research/native-growth-20261228/HOSTING_SCOPE.json",
+      "sha256": "bc38497e9a68946742690a472c6ae9de84eb8025da6c446db655f707abf3720b",
+      "bytes": 25224
+    },
+    {
+      "id": "v4",
+      "repository": "mitchell-d00/B-Tests",
+      "commit": "e2a134ba9a3fa650d0ed50495f3a621c6ca566a7",
+      "path": "docs/portable-workflows-v4/PORTABLE_WORKFLOWS_V4.md",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/B-Tests/e2a134ba9a3fa650d0ed50495f3a621c6ca566a7/docs/portable-workflows-v4/PORTABLE_WORKFLOWS_V4.md",
+      "sha256": "ca9a8c3866ba1a163603d4c3854c48d1d42fe948ea4bef47514ffec3c77503b9",
+      "bytes": 36055
+    },
+    {
+      "id": "retention-v2",
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "commit": "f6a9946460ac1b2e4e0a2c90971614032c8b439c",
+      "path": "tools/bunyip_legacy_assessment.py",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/f6a9946460ac1b2e4e0a2c90971614032c8b439c/tools/bunyip_legacy_assessment.py",
+      "sha256": "0d6c59421c0d7dff597f77d04d29fd718bb1dd190cf0e22830ef91cd51959a6b",
+      "bytes": 10339
+    },
+    {
+      "id": "native-contracts",
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "commit": "f6a9946460ac1b2e4e0a2c90971614032c8b439c",
+      "path": "docs/NATIVE_ACCEPTANCE_34.md",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/f6a9946460ac1b2e4e0a2c90971614032c8b439c/docs/NATIVE_ACCEPTANCE_34.md",
+      "sha256": "0cf284e732ea36360ed03a7e3731ad9421fc5284ebc680d4506dec44f8b07cfa",
+      "bytes": 6840
+    },
+    {
+      "id": "continuity",
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "commit": "f6a9946460ac1b2e4e0a2c90971614032c8b439c",
+      "path": "docs/SPECIALIST_CONTINUITY.md",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/f6a9946460ac1b2e4e0a2c90971614032c8b439c/docs/SPECIALIST_CONTINUITY.md",
+      "sha256": "05f2118a3cb087bf13fa7a79ab99eaf08e08c6c5af4b08bc9d23ce24d6f5a218",
+      "bytes": 14183
+    },
+    {
+      "id": "team",
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "commit": "f6a9946460ac1b2e4e0a2c90971614032c8b439c",
+      "path": "docs/TEAMBUILDING.md",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/f6a9946460ac1b2e4e0a2c90971614032c8b439c/docs/TEAMBUILDING.md",
+      "sha256": "81b212f18127810623bf22629226a0407d83497592622ca1fc97c46ba113dd7f",
+      "bytes": 40280
+    },
+    {
+      "id": "handoff-final",
+      "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+      "commit": "9338b7d0b44807047ab99f214a1380412cd061fb",
+      "path": "results/portable-handoff-01-final-assessment/REPORT.md",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/Al-Betty-and-the-Outside/9338b7d0b44807047ab99f214a1380412cd061fb/results/portable-handoff-01-final-assessment/REPORT.md",
+      "sha256": "1e065c3f7a4fe3c18cef50768e1988cb6e1d9bb0db27de4ddeb5077d7162e85d",
+      "bytes": 5623
+    },
+    {
+      "id": "prior-turns",
+      "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+      "commit": "9338b7d0b44807047ab99f214a1380412cd061fb",
+      "path": "docs/testing/notes/prior-turn-and-error-evidence.md",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/Al-Betty-and-the-Outside/9338b7d0b44807047ab99f214a1380412cd061fb/docs/testing/notes/prior-turn-and-error-evidence.md",
+      "sha256": "bcb085bf8860c34d838cf3a11c48cd9d5f4b1b71b5cd2c9c197c9234301d6f36",
+      "bytes": 5527
+    },
+    {
+      "id": "workspace",
+      "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+      "commit": "9338b7d0b44807047ab99f214a1380412cd061fb",
+      "path": "docs/testing/workspace-continuity-20261221/README.md",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/Al-Betty-and-the-Outside/9338b7d0b44807047ab99f214a1380412cd061fb/docs/testing/workspace-continuity-20261221/README.md",
+      "sha256": "6029e4360e24250dab38b137d69e1e6e2606a1de185f0a846b633b3c8d638a31",
+      "bytes": 5406
+    },
+    {
+      "id": "questions",
+      "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+      "commit": "9338b7d0b44807047ab99f214a1380412cd061fb",
+      "path": "docs/research/evidence-consolidation/claims.json",
+      "url": "https://raw.githubusercontent.com/mitchell-d00/Al-Betty-and-the-Outside/9338b7d0b44807047ab99f214a1380412cd061fb/docs/research/evidence-consolidation/claims.json",
+      "sha256": "e14f1789b37e7e94c7454b4b8c6cf0c07e4b622a95e0188820e0ade25f869b4d",
+      "bytes": 35684
+    }
+  ]
+}
