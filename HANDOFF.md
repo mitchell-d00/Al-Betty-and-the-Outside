@@ -1,3 +1,9 @@
+# Paper publication and workspace follow-through completed — 2 January 2027
+
+The [dated operational record](docs/testing/notes/paper-publication-continuity-20270102.md) and its hashed receipt record the BOA17/B-Tests37 paper publication, matching artifacts, workspace audit, verified six-worktree cleanup and first stops. The maintainer explicitly framed the long task as an informal whole-artifact/context observation. Exact context occupancy and causal benefit remain unmeasured; this is continuing Al, not independent review. Current paper and native core bytes/grades are unchanged. The earlier authorization/preparation handoff follows unchanged.
+
+---
+
 # BOA adoption paper publication — 2 January 2027
 
 Mitchell requested a new appropriately titled paper from the prior paper, all major BOA evidence families and pinned examples, easy for people/machines to adopt with any archive. He explicitly authorized push and merge in BOA and B-Tests and requested a ZIP. The new edition is [BOA: Archive-Agnostic Orchestration for Human-Directed AI Work](papers/boa-archive-orchestration-2027-01-02/README.md). It cites merged core 3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c; native code, prior papers/grades and protected participant material remain unchanged.

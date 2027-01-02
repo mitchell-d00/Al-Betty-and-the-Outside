@@ -88,6 +88,13 @@
       "receipt": "docs/testing/workspace-continuity-20261221/receipt.json",
       "sha256": "33e54bc81bd0bd17b63825ca1a029ad3c70690c4668522c1aee915e8a1eeaf86",
       "scope": "Live same-chat continuity/role lineage and verified post-merge cleanup; no new participant trial"
+    },
+    {
+      "id": "paper-publication-continuity-20270102",
+      "path": "docs/testing/notes/paper-publication-continuity-20270102.md",
+      "receipt": "docs/testing/notes/paper-publication-continuity-20270102.json",
+      "sha256": "999af595ade5605eda1464029b676584a8259ec34f48ef15785ff8343a36a3eb",
+      "scope": "Continuing-Al operational publication/context observation and safe workspace cleanup; not a new comparative/independent study"
     }
   ],
   "current_research": {

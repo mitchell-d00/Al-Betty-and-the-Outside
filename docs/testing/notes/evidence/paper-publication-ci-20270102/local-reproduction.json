@@ -1,0 +1,33 @@
+{
+  "revision": "cc21ce300b5ec228c07fc77a149804fba6c89792",
+  "native_tree": "parts/networked",
+  "original_source_unmodified": true,
+  "attempts": [
+    {
+      "attempt": 1,
+      "exit_code": 0,
+      "seconds": 17.031210693000503
+    },
+    {
+      "attempt": 2,
+      "exit_code": 0,
+      "seconds": 17.07985537999957
+    },
+    {
+      "attempt": 3,
+      "exit_code": 0,
+      "seconds": 17.292663434999668
+    },
+    {
+      "attempt": 4,
+      "exit_code": 0,
+      "seconds": 17.240247504000763
+    },
+    {
+      "attempt": 5,
+      "exit_code": 0,
+      "seconds": 17.083868188999986
+    }
+  ],
+  "pinned_input_files_verified_unchanged_after_replays": 61
+}
