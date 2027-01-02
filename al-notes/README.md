@@ -7,6 +7,15 @@ and history. Keep keys, raw participant responses and restricted material in
 their existing custody. Place public answers or scores in the appropriate
 post-submission records and keep them off fresh entry routes.
 
+## Archive scope
+
+This channel is the Git-backed implementation of the general BOA archive relay.
+Its existing checker still requires exact Git commit identities; do not disguise
+a database revision as a commit to satisfy that schema. Other backends use an
+[explicit assignment](../templates/ARCHIVE-ASSIGNMENT.json) and the
+[archive contract](../docs/ARCHIVE-ORCHESTRATION.md), with separate trusted
+authorization, qualified read/write adapter and actual effect readback.
+
 ## Read and relay
 
 1. Start from the reviewed branch or exact PR head. Open the relevant

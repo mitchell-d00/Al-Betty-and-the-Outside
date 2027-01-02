@@ -21,6 +21,16 @@ Its public self-administered results are separate from the sealed A/B study.
 
 <!-- end: participant entry -->
 
+**Current BOA · 2 January 2027:** [archive-agnostic orchestration and executable gates](docs/ARCHIVE-ORCHESTRATION.md), [cloud Betty method and witness boundary](docs/CLOUD-BETTY.md), and [dated archive/source record](docs/history/cloud-betty-20270102/README.md). The portable core includes real pinned MPLPB-Swarm gates, independent read/write grants, Memory/SQLite adapters, version-conditional writes and actual readback. It runs offline with Python 3.10+; a new unattended model worker is not installed. [Current governance prompt](papers/TeamBuilding-Governance-Prompt.md) · [PDF](papers/TeamBuilding-Governance-Prompt.pdf) · [portable core ZIP](deliveries/BOA-Archive-Core-0.1.zip).
+
+```sh
+python -B -m boa.demo --output /path/to/NEW-demo-directory
+python -B -m unittest discover -s tests -p 'test_*.py' -v
+```
+
+The general loop is **recover → authorize → read/withhold → propose → gate → write/withhold → observe → review → record**. Files, databases, document stores and other archives can carry it through a qualified adapter. The repository-specific instructions below describe the existing Git implementation and its history; additional service adapters remain unimplemented in the portable core.
+
+
 **Current research · 28 December 2026 (ordinary development and post-submission only):** [current evidence guide](docs/research/current-research-20261228/README.md), [new native-replay receipt](docs/testing/notes/native-stress-revisit-20261228.md), and [Synthetic Users testing guide](https://github.com/mitchell-d00/Synthetic-Users). MPLPB carries record/state continuity; Cast roles organize turns. Existing AI use, native checks and unrun formal slots keep separate statuses.
 
 

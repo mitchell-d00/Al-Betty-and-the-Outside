@@ -1,0 +1,272 @@
+{
+  "schema": "boa-archive-core-qualification-v1",
+  "observed_utc": "2027-01-02T14:21:45.795341+00:00",
+  "baseline": "c9c502b1c0f341f1d3319af2d3e7064a070e940e",
+  "status": "QUALIFIED_LOCALLY_NOT_MERGED",
+  "actor": "continuing Al; direct implementation and source review; no new Betty/Outside context",
+  "implementation": {
+    "mplpb_repository": "mitchell-d00/mplpb-swarm-scale",
+    "mplpb_commit": "7924f9ab0ae13fa5134ddd0b363c1f1d2416e047",
+    "mplpb_files": {
+      "page.py": "0628025ba8d02a0b82a19c69b2a89ca027fc2943600ae4163e60b58b63418750",
+      "profiles.py": "24af559775c72037a3c246d5b271b0831db40c5c68be208cafcee7089541605d",
+      "origin.py": "9009248026d65fc5fa3d59c33e35962c30646cbee74e7eae2ee20ea65e6a9c6e",
+      "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3"
+    },
+    "boa_files": {
+      "__init__.py": "b91674c7b5069b9da0518ad0bedee7933b3adcce18f7d76ecaf9a4205262b087",
+      "__main__.py": "f4b922c88f0308892a486e57e8460181acc0587c33c74b94d78cf6e11214fde4",
+      "archives.py": "e77c39ce5abaf0cc4285f73bc3cb4ad6437fcc281cf9d87f38f1cf8ba9e8bf6b",
+      "demo.py": "b3ffba33c4c06fb9bd3dab2ad148988496c629b0cc9cbfb5d4d829d83ee83ebe",
+      "gates.py": "46b3a6be23a54245149b601903ab818244a66384d698fb79bf5160f61f7c949d",
+      "journal.py": "4de3986e0c24fbf81c2aaada361518fbeece13a7f1a64a0d8ccb116792d986fc",
+      "upstream.py": "c7750d191dda3579e0b4f073653392ff89a90826e4378f8d31d18a01453e5914"
+    }
+  },
+  "checks": [
+    {
+      "command": [
+        "python3",
+        "-B",
+        "experiments/run.py",
+        "--output",
+        "/workspace/boa-cloud-betty-work/rules-replay.json"
+      ],
+      "exit_code": 0,
+      "log": "evidence/qualification-01.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "log": "evidence/qualification-02.log",
+      "unit_test_count": 31,
+      "log_sha256": "e8d9ee85dcad66ccaf4e820dba25c453222ad26bff8bba52b8fee124f9506c5b"
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "boa.demo",
+        "--output",
+        "/workspace/boa-cloud-betty-work/qualified-demo"
+      ],
+      "exit_code": 0,
+      "log": "evidence/qualification-03.log",
+      "log_sha256": "a967b48075157615e9fd916b2e276d22f5f246096e0f5910af8046efc7dfa7cc"
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "test_x",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "log": "evidence/qualification-04.log",
+      "unit_test_count": 6,
+      "log_sha256": "eef9c3cc775ee04c261d830a1cb2c43b6a3c62cdca492fbd9c85d06397a03743"
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "experiments/recover_pr5.py"
+      ],
+      "exit_code": 0,
+      "log": "evidence/qualification-05.log",
+      "log_sha256": "572d82636bb50990e16c04d0548ca260b2fc668cb90fdf9a92eb36ed0bcbf613"
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "tools/check_al_notes.py"
+      ],
+      "exit_code": 0,
+      "log": "evidence/qualification-06.log",
+      "log_sha256": "616d8541790e6ef831b6e1bc8a1c5c8110c248fa657c72176decca1b2d0b380b"
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools",
+        "-p",
+        "test_al_notes.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "log": "evidence/qualification-07.log",
+      "unit_test_count": 11,
+      "log_sha256": "8d3296f021447c4150601b168eae90689ad8d79f3ed611c79edfc57d8e7fba9a"
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "tools/check_cast_loop.py"
+      ],
+      "exit_code": 0,
+      "log": "evidence/qualification-08.log",
+      "log_sha256": "133d5428f683d99e2705d8aa74e6d5914a3f0ecb6df41d0ace2f78187cd21a68"
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools",
+        "-p",
+        "test_cast_loop.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "log": "evidence/qualification-09.log",
+      "unit_test_count": 8,
+      "log_sha256": "3dabea3aaabb76238cf644bd47320884c4c38640d4ac86d524a4ccda18121362"
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools",
+        "-p",
+        "test_portable_handoff_study.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "log": "evidence/qualification-10.log",
+      "unit_test_count": 6,
+      "log_sha256": "7271d4a93e897eb7191eb231349793282fda55fc70634009132af8c4962e7574"
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools",
+        "-p",
+        "test_handoff_stage_packets.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "log": "evidence/qualification-11.log",
+      "unit_test_count": 2,
+      "log_sha256": "c1a096e6338fb0cebf26631094646011f7b7dabc85b3be17bae7ea97b4dfec71"
+    }
+  ],
+  "core_unit_tests": 31,
+  "demo": {
+    "cases": 8,
+    "status": "PASS",
+    "model_calls": 0,
+    "report": "evidence/demo-REPORT.json"
+  },
+  "portable_replay": {
+    "unit_tests": 31,
+    "demo_cases": 8,
+    "same_cases_repeated": true,
+    "status": "PASS",
+    "scope": "Fresh extraction on this host; current documentation-only package additions do not change runtime bytes"
+  },
+  "portable_kit": {
+    "archive": "BOA-Archive-Core-0.1.zip",
+    "sha256": "94fe9203c2278135d76fb0caa672a675720d317fb539259136f5748587d8948d",
+    "bytes": 89306,
+    "members": 22
+  },
+  "preservation": {
+    "existing_protected_files_identical": 173,
+    "participant_entry_prefixes_unchanged": true,
+    "earlier_governance_md_pdf_preserved": true
+  },
+  "retained_packaging_error": {
+    "issue": "Literal plus accidentally prefixed copied license heading",
+    "before_blob": "892f02303105306df1f1ed68aab8d89feab488b1",
+    "fixed_upstream_blob": "44b641f756bfe8a388eb38fee954b99843c2e154",
+    "scope": "Packaging; three source modules already matched upstream"
+  },
+  "not_run": [
+    "new live cloud Betty cycle",
+    "unattended model-provider worker",
+    "independently administered adjudication",
+    "new-core physical iPad/Pyodide qualification",
+    "arbitrary adapter/host isolation",
+    "non-Memory/SQLite service adapters"
+  ],
+  "publication": {
+    "pushed": false,
+    "merged": false,
+    "note": "Original local receipt. Later publication/CI must be recorded separately, not backdated here."
+  },
+  "runtimes": [
+    {
+      "python": "3.12.14",
+      "core_unit_tests": 31,
+      "demo_cases": 8,
+      "status": "PASS"
+    },
+    {
+      "python": "3.10.22",
+      "core_unit_tests": 31,
+      "demo_cases": 8,
+      "status": "PASS",
+      "same_cases_repeated": true
+    }
+  ],
+  "cross_runtime_demo_report": "byte-identical for the same implementation and declared inputs",
+  "source_files": {
+    "boa/__main__.py": "f4b922c88f0308892a486e57e8460181acc0587c33c74b94d78cf6e11214fde4",
+    "boa/journal.py": "4de3986e0c24fbf81c2aaada361518fbeece13a7f1a64a0d8ccb116792d986fc",
+    "boa/upstream.py": "c7750d191dda3579e0b4f073653392ff89a90826e4378f8d31d18a01453e5914",
+    "boa/gates.py": "46b3a6be23a54245149b601903ab818244a66384d698fb79bf5160f61f7c949d",
+    "boa/__init__.py": "b91674c7b5069b9da0518ad0bedee7933b3adcce18f7d76ecaf9a4205262b087",
+    "boa/archives.py": "e77c39ce5abaf0cc4285f73bc3cb4ad6437fcc281cf9d87f38f1cf8ba9e8bf6b",
+    "boa/demo.py": "b3ffba33c4c06fb9bd3dab2ad148988496c629b0cc9cbfb5d4d829d83ee83ebe",
+    "mplpb_swarm/profiles.py": "24af559775c72037a3c246d5b271b0831db40c5c68be208cafcee7089541605d",
+    "mplpb_swarm/page.py": "0628025ba8d02a0b82a19c69b2a89ca027fc2943600ae4163e60b58b63418750",
+    "mplpb_swarm/__init__.py": "b79eb794e44f1bd77a75c483fc835bc838cc80493cdbb30174321505657bb703",
+    "mplpb_swarm/origin.py": "9009248026d65fc5fa3d59c33e35962c30646cbee74e7eae2ee20ea65e6a9c6e",
+    "tests/test_orchestration.py": "aa714a148171bd1ea3da64dd93172636da47c68164838d68fcf48eadb8b1f121",
+    "tools/inventory_cloud_betty_archives.py": "f0f68de4932a104985703c0894f9c65af974de531d7d82880c2c13963b6ac1b1",
+    "tools/build_archive_core.py": "6f98b1a6100d8d08dff3fd9371d28194acef61d81223f5b72e30e732b268da8e",
+    "papers/build.py": "b77f232c39dc7724cc373411d6e0fbfbe96e3e240cc7163144b4c8d689873644",
+    "papers/TeamBuilding-Governance-Prompt.md": "6c034ec4390bf55a11fe0f8955a481fc474c760c199ae65cc014561da18dda7d",
+    "papers/TeamBuilding-Governance-Prompt.pdf": "da264ae484b3ba0ad665b1d1d6025419ebde88b52c59386c75f9ecc6de1ff57e",
+    "docs/ARCHIVE-ORCHESTRATION.md": "56c85148b5c272b6196bf51fdb88d9085a93d75eaf46df97161cedccf2678dc6",
+    "docs/CLOUD-BETTY.md": "e83cd137b25fc4b3171e98ab9be715146a7abfe749a8852d0dcc965be54da132"
+  }
+}

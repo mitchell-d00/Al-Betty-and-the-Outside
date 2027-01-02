@@ -2,6 +2,7 @@
 
 - **ID and question** — What uncertainty should this test resolve?
 - **Maintainer direction** — Who authorized which revision and scope? Which proposed actions still await a decision?
+- **Archive and access** — Name the backend/adapter, permitted and forbidden reads/writes, current version, readback source and who controls the gate/reference. A role label is not authentication.
 - **Baseline and candidate** — Give the exact baseline and the candidate criteria. Add the candidate pin before testing.
 - **Frozen inputs** — List stable IDs, positive cases, contrasting controls, preservation cases, hashes, and allowed distributions.
 - **Expected decisions** — Record each case’s intended result and the condition that would falsify the claim.

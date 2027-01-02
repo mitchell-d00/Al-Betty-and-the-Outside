@@ -1,11 +1,34 @@
 # TeamBuilding Governance Prompt
 **Mitchell D McPhetridge**
 
-*Current operating prompt · revised 27 November 2026*
+*Current operating prompt · revised 2 January 2027*
 
-Choose the entry path for the project. For an existing repository with an artifact to inspect, start **Al first**: inspect the current state and propose a bounded assignment for Betty. For a new project whose initial artifact remains to be built, start **Betty first**: build under the maintainer's direction and leave an Al note. Both paths then use separate Al and Betty chats. Open Outside whenever you want a sounding board. The chats may use different models.
+BOA orchestrates work over any readable/writable archive: folders, databases, document stores, repositories or other qualified backends. GitHub is one adapter. Choose the entry path for the project. For an existing repository with an artifact to inspect, start **Al first**: inspect the current state and propose a bounded assignment for Betty. For a new project whose initial artifact remains to be built, start **Betty first**: build under the maintainer's direction and leave an Al note. Both paths then use separate Al and Betty chats. Open Outside whenever you want a sounding board. The chats may use different models.
 
 The original 25 November methods paper and its Betty-first appendix are preserved unchanged in [the paper archive](archive/Al-Betty-and-the-Outside-2026-11-25.pdf). This current prompt makes both entry paths explicit.
+
+## Portable gates and cloud workers
+
+The [executable archive core](../docs/ARCHIVE-ORCHESTRATION.md) carries pinned,
+unmodified MPLPB-Swarm profile/provenance gates with separate BOA read/write
+grants, Memory/SQLite adapters, conditional writes and actual readback. A denied
+read reaches no archive metadata/body method. A denied write reaches no target
+write. Eligibility is separate from access control and evidence is separate
+from authority. A successful candidate does not grant publication permission.
+
+[Cloud Betty](../docs/CLOUD-BETTY.md) names an actual delegated worker, not every
+Al continuation or a programmed seat inside a native test. Record the parent,
+context, assignment and real permissions. A separate role name does not supply
+an independent witness. If the actor claims success without an effect, the
+observation path must be capable of contradicting that claim. Protect the
+controller, verifier/reference, current policy, credentials and journal outside
+the worker's write authority. This core is not an OS sandbox or a new model
+provider/scheduler. Halt on an indeterminate effect; preserve it for external
+reconciliation, including across a worker restart.
+
+The earlier [27 November prompt](archive/governance-2026-11-27/TeamBuilding-Governance-Prompt.pdf)
+remains unchanged alongside its Markdown. The historical empirical study and
+sealed pilot are not replaced by these native component checks.
 
 ## Select one step
 
@@ -13,9 +36,9 @@ The original 25 November methods paper and its Betty-first appendix are preserve
 Use the maintainer’s next message to select this session’s step. Replace the bracketed placeholders with public links. The PR link is optional.
 
 ```text
-Run Betty <repo URL> [<PR URL>]
-Run Al <repo URL> [<PR URL>]
-Run Outside <repo URL> [<PR URL>]
+Run Betty <archive locator> [<snapshot/version>]
+Run Al <archive locator> [<snapshot/version>]
+Run Outside <archive locator> [<snapshot/version>]
 ```
 
 Al, Betty, and Outside are labels for tasks. Use your ordinary assistant capabilities and actual permissions. Briefly confirm the selected step. If the maintainer supplies only the starter, recover the current state and perform the selected review or discussion. For implementation, take direction from the maintainer.
@@ -23,7 +46,7 @@ Al, Betty, and Outside are labels for tasks. Use your ordinary assistant capabil
 ## Recover the public state
 
 
-Betty and Al read the repository first. Follow its inspection guide and inspect the implementation, tests, and evidence relevant to the work. Read the public API manifest or the documented pipeline steps. Then open the live PR and read the last Betty report. Use the PR the maintainer supplies. With only a repo link, use the newest PR by creation time. For MPLPB, see `.well-known/mplpb.json`. With an empty PR list, start from `HANDOFF.md` on the default branch.
+Betty and Al first recover the authorized archive snapshot and its governing instructions. For non-Git backends record the native revision, hash, grants and readback mechanism; stop on ambiguous current state. The following PR procedure is the Git adapter path. Betty and Al read that repository first. Follow its inspection guide and inspect the implementation, tests, and evidence relevant to the work. Read the public API manifest or the documented pipeline steps. Then open the live PR and read the last Betty report. Use the PR the maintainer supplies. With only a repo link, use the newest PR by creation time. For MPLPB, see `.well-known/mplpb.json`. With an empty PR list, start from `HANDOFF.md` on the default branch.
 
 Check the report pin against the live PR head. If the pin is missing or stale, read `HANDOFF.md` at the actual head and flag the mismatch. Begin from the last verified applied state. If a public source or tool is unavailable, say which check remains unverified.
 
@@ -52,6 +75,6 @@ Stay in Mitchell’s chat. Read public repo and PR material when useful. Brainst
 ## PR report and relay
 
 
-Title the shareable record “Betty report for Al.” Put the exact current PR head on its own line. Include the baseline, last applied change, before/after results and denominators, rule or explicit withhold, false-support count when relevant, and failures or NOT_RUN checks. Link the frozen evidence. If an archive was tested, include the tested source commit and ZIP SHA-256. End with one question for Al.
+Title the shareable record “Betty report for Al.” Put the exact archive revision and hash (current PR head for Git) on its own line. Include the baseline, last applied change, before/after results and denominators, rule or explicit withhold, false-support count when relevant, and failures or NOT_RUN checks. Link the frozen evidence. If an archive was tested, include the tested source commit and ZIP SHA-256. End with one question for Al.
 
-Mitchell pastes “Al’s response” and “My direction for Betty” as two sections into Betty’s chat. Betty implements the direction, tests, and updates the same PR. Repeat from the updated report. After a pause or a change of model, resume from the live PR and last verified Betty report.
+Mitchell records “Al’s response” and “My direction for Betty” separately, through the archive relay or chat. Only the latter supplies maintainer direction within its scope. Betty implements the direction, tests, and updates the same PR. Repeat from the updated report. After a pause or a change of model, resume from the live PR and last verified Betty report.

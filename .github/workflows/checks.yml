@@ -13,6 +13,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -B experiments/run.py --output /tmp/replay.json
+      - run: python -B -m unittest discover -s tests -p 'test_*.py' -v
+      - run: python -B -m boa.demo --output /tmp/boa-archive-demo
       - run: python -B -m unittest discover -s test_x -p 'test_*.py' -v
       - run: python -B experiments/recover_pr5.py
       - run: python -B tools/check_al_notes.py

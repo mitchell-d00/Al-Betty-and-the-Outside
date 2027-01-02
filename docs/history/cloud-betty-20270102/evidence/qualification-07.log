@@ -1,0 +1,16 @@
+test_acknowledgment_cannot_apply_unapproved_advice (test_al_notes.AlNotes.test_acknowledgment_cannot_apply_unapproved_advice) ... ok
+test_advice_cannot_mark_itself_applied (test_al_notes.AlNotes.test_advice_cannot_mark_itself_applied) ... ok
+test_al_may_implement_only_with_explicit_override_and_no_independence (test_al_notes.AlNotes.test_al_may_implement_only_with_explicit_override_and_no_independence) ... ok
+test_al_override_without_matching_grant_is_rejected (test_al_notes.AlNotes.test_al_override_without_matching_grant_is_rejected) ... ok
+test_authorization_file_is_required_when_cited (test_al_notes.AlNotes.test_authorization_file_is_required_when_cited) ... ok
+test_exact_authorized_acknowledgment_and_historical_version (test_al_notes.AlNotes.test_exact_authorized_acknowledgment_and_historical_version) ... ok
+test_preflight_rejects_superseded_versions_and_changed_targets (test_al_notes.AlNotes.test_preflight_rejects_superseded_versions_and_changed_targets) ... ok
+test_protected_material_is_detected_only_on_the_fresh_route (test_al_notes.AlNotes.test_protected_material_is_detected_only_on_the_fresh_route) ... ok
+test_stale_acknowledged_revision_and_work_base_are_rejected (test_al_notes.AlNotes.test_stale_acknowledged_revision_and_work_base_are_rejected) ... ok
+test_unauthorized_advice_can_be_deferred (test_al_notes.AlNotes.test_unauthorized_advice_can_be_deferred) ... ok
+test_unrelated_authorization_target_is_rejected (test_al_notes.AlNotes.test_unrelated_authorization_target_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.404s
+
+OK
