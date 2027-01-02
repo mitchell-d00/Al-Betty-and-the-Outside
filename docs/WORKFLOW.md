@@ -1,5 +1,24 @@
 # TeamBuilding workflow
 
+## Archive-agnostic operating layer
+
+BOA directs work over any readable/writable archive. GitHub is one backend; an
+archive may instead be a filesystem, database, document store or other service.
+Use its native version, conditional-write and readback mechanisms. The
+[portable core](ARCHIVE-ORCHESTRATION.md) implements Memory/SQLite adapters and
+ships pinned MPLPB-Swarm serving/teaching/depth gates plus separate read/write
+permissions. [Cloud Betty](CLOUD-BETTY.md) documents delegated work and the
+witness-collapse boundary. Suggestions and source-supported answers do not
+supply an execution grant.
+
+For an existing archive, Al recovers its current records and proposes a bounded
+assignment. For an initial artifact, Betty can build first under Mitchell's
+direction. Record the actual context lineage and permissions. Refuse a denied
+read before touching even archive metadata; refuse a denied write before the
+adapter. Halt on an indeterminate effect. Preserve attempts, old versions and
+actual readback. The Git implementation below supplies concrete revision/PR
+procedures; other adapters must provide their own qualifying equivalents.
+
 ## Choose the entry path
 
 **Existing repository, Al first.** Mitchell asks Al to inspect the artifact, including the normal entry points, implementation, repository instructions, tests, active branch, published evidence, and unresolved decisions. Al drafts a repository-specific assignment for Betty that names the baseline, deliverable, scope, commands, acceptance tests, and protected behavior. Mitchell authorizes the assignment. The repository can relay it through Al Notes.
@@ -29,7 +48,7 @@ benefits of repository relay remain unmeasured.
 
 MPLPB’s record/state layer supplies continuity; Cast names allocate implementation, review and Outside responsibilities. A continuing or reassigned role is not automatically a new context or an independent reviewer. Recover role lineage and the available context/files alongside the task. [Current evidence and remaining comparisons](research/current-research-20261228/README.md).
 
-1. Read the repository and its instructions. Use the PR Mitchell specifies. If there is no explicit PR, use the newest PR by creation time, including closed and merged PRs, and report which one you selected. Use the default branch handoff when the repository has no PR.
+1. Recover the archive and its instructions at a named version. For Git archives, read the repository and use the PR Mitchell specifies. If there is no explicit PR, use the newest PR by creation time, including closed and merged PRs, and report which one you selected. Use the default branch handoff when the repository has no PR. For other archives use the maintainer-named current snapshot/record and its documented supersession rules; stop when no unambiguous current baseline can be recovered.
 2. Compare the Al note or Betty report pin with the actual selected head. If the pin is missing, stale, or ambiguous, inspect the handoff at the actual head and flag the mismatch. When neither gives revision-matched evidence, mark the disputed state unverified. Preserve earlier receipts under their original pins.
 3. Recover the current objective, applied change, exact revisions, acceptance criteria, evidence and objections, earlier failures, custody and exposure, open blockers, and next action. Distinguish a proposed action from a maintainer-authorized action. Record availability and execution separately when a key, source, or environment is missing.
 4. If the work is released, recover separate receipts for the tested candidate, merge, and deployed artifact when applicable. A passing candidate test covers the tested candidate. It does not establish deployment.

@@ -10,6 +10,15 @@ start that history over or claim that the Cast was first used today.
 | [Combined MPLPB / Nabu](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages) | Canonical native gates, source fixtures, work store and retained execution evidence. |
 | [B-Tests](https://github.com/mitchell-d00/B-Tests) | Separately scoped comparisons, benchmarks and research protocols. |
 
+## Portable archive core · 2 January 2027
+
+[Cloud Betty/archive record](../history/cloud-betty-20270102/README.md) adds
+source-linked prior delegated use and the executable [archive contract](../ARCHIVE-ORCHESTRATION.md).
+Real Memory/SQLite adapters run pinned MPLPB gates with separate permissions,
+CAS, readback and retained uncertainty. The native tests and demo are not live
+Betty cycles, independent adjudication or replacements for prior Cast results.
+A provider worker/scheduler and additional archive adapters remain unimplemented.
+
 ## Current research update · 28 December 2026
 
 [Current crosswalk](../research/current-research-20261228/README.md) links the native 5,096-case revisit, already available retention-v2 checks, completed earlier Cast turns, snapshot recovery results and seven remaining questions. The [dated native receipt](notes/native-stress-revisit-20261228.md) registers existing published native evidence; this documentation update reruns no native benchmark and fills no AI/pilot slot. [Synthetic Users](https://github.com/mitchell-d00/Synthetic-Users) provides the corresponding tester/automation entry.

@@ -1,0 +1,18 @@
+{
+  "repository": "mitchell-d00/mplpb-swarm-scale",
+  "commit": "7924f9ab0ae13fa5134ddd0b363c1f1d2416e047",
+  "license": "MIT; original notice retained in LICENSE",
+  "scope": "Unmodified page.py, profiles.py and origin.py only; this is not the full MPLPB-Swarm package. BOA adds its own bootstrap __init__.py.",
+  "files": {
+    "page.py": "0628025ba8d02a0b82a19c69b2a89ca027fc2943600ae4163e60b58b63418750",
+    "profiles.py": "24af559775c72037a3c246d5b271b0831db40c5c68be208cafcee7089541605d",
+    "origin.py": "9009248026d65fc5fa3d59c33e35962c30646cbee74e7eae2ee20ea65e6a9c6e",
+    "LICENSE": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3"
+  },
+  "upstream_git_blobs": {
+    "page.py": "551053c8c89d64d093b8067251b9a4b92b6be954",
+    "profiles.py": "e23478611a7dfb8c7daf992f25882ef7336dd074",
+    "origin.py": "5d1ad480fe22e104c069fb6dc4056cb42503f3b0",
+    "LICENSE": "44b641f756bfe8a388eb38fee954b99843c2e154"
+  }
+}

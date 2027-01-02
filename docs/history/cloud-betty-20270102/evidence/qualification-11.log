@@ -1,0 +1,7 @@
+test_eight_packets_keep_original_task_evidence_and_treatments (test_handoff_stage_packets.HandoffStagePacketsTests.test_eight_packets_keep_original_task_evidence_and_treatments) ... ok
+test_only_actual_prior_cast_responses_can_fill_the_relay (test_handoff_stage_packets.HandoffStagePacketsTests.test_only_actual_prior_cast_responses_can_fill_the_relay) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.049s
+
+OK

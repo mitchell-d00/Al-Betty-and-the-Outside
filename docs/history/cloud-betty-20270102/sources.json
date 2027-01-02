@@ -1,0 +1,145 @@
+{
+  "schema": "boa-cloud-betty-source-crosswalk-v1",
+  "as_of": "2027-01-02",
+  "baseline": "c9c502b1c0f341f1d3319af2d3e7064a070e940e",
+  "sources": [
+    {
+      "id": "workflow",
+      "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+      "commit": "c9c502b1c0f341f1d3319af2d3e7064a070e940e",
+      "path": "docs/WORKFLOW.md",
+      "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/c9c502b1c0f341f1d3319af2d3e7064a070e940e/docs/WORKFLOW.md",
+      "sha256": "0f6073c28eb3739a3225a4cede4313ef3b3c36b1e58ab7033e816253668171cb",
+      "bytes": 7311,
+      "scope": "Existing workflow/history; not a new run"
+    },
+    {
+      "id": "al-notes",
+      "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+      "commit": "c9c502b1c0f341f1d3319af2d3e7064a070e940e",
+      "path": "al-notes/README.md",
+      "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/c9c502b1c0f341f1d3319af2d3e7064a070e940e/al-notes/README.md",
+      "sha256": "4e9604519eae7400fafbc646b1d4c36da718208686ec578a643f02d07d2b28b3",
+      "bytes": 4109,
+      "scope": "Existing workflow/history; not a new run"
+    },
+    {
+      "id": "prior-turns",
+      "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+      "commit": "c9c502b1c0f341f1d3319af2d3e7064a070e940e",
+      "path": "docs/testing/notes/prior-turn-and-error-evidence.md",
+      "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/c9c502b1c0f341f1d3319af2d3e7064a070e940e/docs/testing/notes/prior-turn-and-error-evidence.md",
+      "sha256": "bcb085bf8860c34d838cf3a11c48cd9d5f4b1b71b5cd2c9c197c9234301d6f36",
+      "bytes": 5527,
+      "scope": "Existing workflow/history; not a new run"
+    },
+    {
+      "id": "open-relay",
+      "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+      "commit": "c9c502b1c0f341f1d3319af2d3e7064a070e940e",
+      "path": "docs/testing/2026-12-21-open-cast-gates.md",
+      "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/c9c502b1c0f341f1d3319af2d3e7064a070e940e/docs/testing/2026-12-21-open-cast-gates.md",
+      "sha256": "237ee55b549ccd89700ebb9fce979fa786d40c199acd9e7f229da16b5e968792",
+      "bytes": 4987,
+      "scope": "Existing workflow/history; not a new run"
+    },
+    {
+      "id": "recorder-recorder_entry",
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "commit": "cc3eba2a81fa6643de42b76972c12aa8b4718523",
+      "path": "handoff/reviews/software-interlock-20261223/RECORDER_ENTRY.json",
+      "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/cc3eba2a81fa6643de42b76972c12aa8b4718523/handoff/reviews/software-interlock-20261223/RECORDER_ENTRY.json",
+      "sha256": "e6bec86898d2c60715804fea6bd15c2eff90e6fc1cc3f7c66bff3be43996b8c2",
+      "bytes": 1785,
+      "scope": "Published scoped recorder return; continuing Al parent; no independent recorder review"
+    },
+    {
+      "id": "recorder-recording",
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "commit": "cc3eba2a81fa6643de42b76972c12aa8b4718523",
+      "path": "handoff/reviews/software-interlock-20261223/RECORDING.md",
+      "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/cc3eba2a81fa6643de42b76972c12aa8b4718523/handoff/reviews/software-interlock-20261223/RECORDING.md",
+      "sha256": "80c715247555c9cbd951129b78161d23134e15761acc60ac03916699e80ef50e",
+      "bytes": 4670,
+      "scope": "Published scoped recorder return; continuing Al parent; no independent recorder review"
+    },
+    {
+      "id": "recorder-approved_scope",
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "commit": "cc3eba2a81fa6643de42b76972c12aa8b4718523",
+      "path": "handoff/reviews/software-interlock-20261223/APPROVED_SCOPE.json",
+      "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/cc3eba2a81fa6643de42b76972c12aa8b4718523/handoff/reviews/software-interlock-20261223/APPROVED_SCOPE.json",
+      "sha256": "5c798be725508ccd65614b81a9f9c7c8cc9187179d1ccbc606ef08574eeaf917",
+      "bytes": 801,
+      "scope": "Published scoped recorder return; continuing Al parent; no independent recorder review"
+    },
+    {
+      "id": "recorder-input_verification",
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "commit": "cc3eba2a81fa6643de42b76972c12aa8b4718523",
+      "path": "handoff/reviews/software-interlock-20261223/INPUT_VERIFICATION.json",
+      "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/cc3eba2a81fa6643de42b76972c12aa8b4718523/handoff/reviews/software-interlock-20261223/INPUT_VERIFICATION.json",
+      "sha256": "132e9a7a39ff69285db4974c3c1828990cb2e88fc1715bad949c6b8c28633c36",
+      "bytes": 5772,
+      "scope": "Published scoped recorder return; continuing Al parent; no independent recorder review"
+    },
+    {
+      "id": "interlock-host-scope",
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "commit": "cc3eba2a81fa6643de42b76972c12aa8b4718523",
+      "path": "docs/SOFTWARE_INTERLOCK.md",
+      "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/cc3eba2a81fa6643de42b76972c12aa8b4718523/docs/SOFTWARE_INTERLOCK.md",
+      "sha256": "e8f0631d707dc41fcde84fab43cd351f9a03a3c7a3a888a2163619835c67aed6",
+      "bytes": 6192,
+      "scope": "Native gates versus host/verifier protection"
+    },
+    {
+      "id": "witness",
+      "repository": "mitchell-d00/B-Tests",
+      "commit": "26ee769f55fbb2e9ec8f0c53db2ee44898ca9997",
+      "path": "docs/paper/THE_WITNESS_INSIDE_THE_MACHINE_REVISED.md",
+      "url": "https://github.com/mitchell-d00/B-Tests/blob/26ee769f55fbb2e9ec8f0c53db2ee44898ca9997/docs/paper/THE_WITNESS_INSIDE_THE_MACHINE_REVISED.md",
+      "sha256": "3a98ba87bff8b2c4b4b2a9dc431ca316ecbdda8b431338f87a83cd716a792291",
+      "bytes": 23025,
+      "scope": "Witness collapse diagnostic, external readback and same-host limitations"
+    },
+    {
+      "id": "portable-page",
+      "repository": "mitchell-d00/mplpb-swarm-scale",
+      "commit": "7924f9ab0ae13fa5134ddd0b363c1f1d2416e047",
+      "path": "mplpb_swarm/page.py",
+      "url": "https://github.com/mitchell-d00/mplpb-swarm-scale/blob/7924f9ab0ae13fa5134ddd0b363c1f1d2416e047/mplpb_swarm/page.py",
+      "sha256": "0628025ba8d02a0b82a19c69b2a89ca027fc2943600ae4163e60b58b63418750",
+      "bytes": 4453,
+      "scope": "Unmodified portable source; blob identity checked against upstream"
+    },
+    {
+      "id": "portable-profiles",
+      "repository": "mitchell-d00/mplpb-swarm-scale",
+      "commit": "7924f9ab0ae13fa5134ddd0b363c1f1d2416e047",
+      "path": "mplpb_swarm/profiles.py",
+      "url": "https://github.com/mitchell-d00/mplpb-swarm-scale/blob/7924f9ab0ae13fa5134ddd0b363c1f1d2416e047/mplpb_swarm/profiles.py",
+      "sha256": "24af559775c72037a3c246d5b271b0831db40c5c68be208cafcee7089541605d",
+      "bytes": 9522,
+      "scope": "Unmodified portable source; blob identity checked against upstream"
+    },
+    {
+      "id": "portable-origin",
+      "repository": "mitchell-d00/mplpb-swarm-scale",
+      "commit": "7924f9ab0ae13fa5134ddd0b363c1f1d2416e047",
+      "path": "mplpb_swarm/origin.py",
+      "url": "https://github.com/mitchell-d00/mplpb-swarm-scale/blob/7924f9ab0ae13fa5134ddd0b363c1f1d2416e047/mplpb_swarm/origin.py",
+      "sha256": "9009248026d65fc5fa3d59c33e35962c30646cbee74e7eae2ee20ea65e6a9c6e",
+      "bytes": 4814,
+      "scope": "Unmodified portable source; blob identity checked against upstream"
+    }
+  ],
+  "new_work": "Direct continuing-Al core implementation/source consolidation; no new AI trial",
+  "automation_status": {
+    "portable_core": "IMPLEMENTED",
+    "explicit_batch": "IMPLEMENTED",
+    "provider_worker": "NOT_IMPLEMENTED",
+    "scheduler": "NOT_CONFIGURED",
+    "new_live_cycle": "NOT_RUN"
+  }
+}

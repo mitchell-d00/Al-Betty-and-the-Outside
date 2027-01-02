@@ -1,0 +1,198 @@
+{
+  "schema": "boa-archive-source-discovery-v1",
+  "revision": "c9c502b1c0f341f1d3319af2d3e7064a070e940e",
+  "scope": "All tracked paths at this BOA revision; readable public text/PDF/ZIP members within stated bounds. Linked evidence is separately pinned in sources.json. Not an internet-wide or private-chat census.",
+  "terms": {
+    "cloud_betty": "cloud[ -]+bett(?:y|ies)",
+    "scoped_betty_actor": "/root/betty",
+    "subagent": "sub[ -]?agent|spawn_agent",
+    "witness_collapse": "witness\\s+collapse"
+  },
+  "limits": {
+    "max_member_bytes": 33554432,
+    "max_expanded_bytes": 134217728,
+    "max_nested_depth": 6
+  },
+  "custody": "No decryption, participant execution, key access or historical regrading. Protected areas receive metadata only.",
+  "tracked_files": 245,
+  "text_units_searched": 290,
+  "expanded_bytes_read": 2998573,
+  "containers": [
+    {
+      "path": "deliveries/MPLPB_Nabu_Evidence_and_Timeline_2026-10-28_to_2026-12-21.zip",
+      "bytes": 215624,
+      "sha256": "f2b0a1de603b61d24bc82076e14f8cf4c1e57e153fefc927d1f1865b12c28108",
+      "status": "searched_readable_members",
+      "members": 21
+    },
+    {
+      "path": "deliveries/Portable_Handoff_Completed_Assessment.zip",
+      "bytes": 140362,
+      "sha256": "66d5ae41faa387b5cd095ab1fbc551a4c2bad8e55a59a18762059ade0b30aa36",
+      "status": "searched_readable_members",
+      "members": 68
+    },
+    {
+      "path": "deliveries/Portable_Handoff_First_Attempt_Judgment.zip",
+      "bytes": 10530,
+      "sha256": "2c4a540c59e200e7ef8bbe2bd0656e62c3ee35c11435250e825ce6823398e91a",
+      "status": "searched_readable_members",
+      "members": 10
+    },
+    {
+      "path": "deliveries/Portable_Handoff_Scope_Addendum.zip",
+      "bytes": 3055,
+      "sha256": "add57c3249b998f1d0e3ccbdd028f5490d491b3c367485c0cd783d56a3e8ff7d",
+      "status": "searched_readable_members",
+      "members": 3
+    },
+    {
+      "path": "deliveries/Portable_Handoff_Study_01_OPERATOR.zip",
+      "bytes": 1087198,
+      "sha256": "72fc36834d2141ceac2c797d149a87a3b3812cead271bd89144238f960591fec",
+      "status": "metadata_only_custody"
+    },
+    {
+      "path": "deliveries/portable-handoff-eight/01_TASK_RAW.zip",
+      "bytes": 70754,
+      "sha256": "00a432ec0f063bbbe2b4b5f1f8a9c47b6b0a9ee81d39d10424e674733591d3da",
+      "status": "metadata_only_custody"
+    },
+    {
+      "path": "deliveries/portable-handoff-eight/02_CAST_CHECKED_Al.zip",
+      "bytes": 109886,
+      "sha256": "4eb2a1ffeb905b555300cdc7d7e64102bd5c86ea748947f1bd28b488df3874fb",
+      "status": "metadata_only_custody"
+    },
+    {
+      "path": "deliveries/portable-handoff-eight/03_CAST_CHECKED_Betty.zip",
+      "bytes": 110049,
+      "sha256": "f9a7ef474a9db2891e4dc7f4f2de68158efea293d946d2cc8b715f0284b70bef",
+      "status": "metadata_only_custody"
+    },
+    {
+      "path": "deliveries/portable-handoff-eight/04_CAST_CHECKED_Al_FINAL.zip",
+      "bytes": 110035,
+      "sha256": "b7da3c5bce37ad3ddef94ac6d5b36d4af5e723430817e865ac13973488173aab",
+      "status": "metadata_only_custody"
+    },
+    {
+      "path": "deliveries/portable-handoff-eight/05_CAST_RAW_Al.zip",
+      "bytes": 78542,
+      "sha256": "85f270a0024f08e703dc2e9fad24e04d80f0a9ed807e47b00ffbc016e1355b85",
+      "status": "metadata_only_custody"
+    },
+    {
+      "path": "deliveries/portable-handoff-eight/06_CAST_RAW_Betty.zip",
+      "bytes": 78714,
+      "sha256": "5e7be2f5fc462be700643db793ab23448319f0341552991b4c40685eaac74a74",
+      "status": "metadata_only_custody"
+    },
+    {
+      "path": "deliveries/portable-handoff-eight/07_CAST_RAW_Al_FINAL.zip",
+      "bytes": 78690,
+      "sha256": "5b8f304a5133bfa00225615c7ce186fda5cb5da52644ce06ff34b05b0db23709",
+      "status": "metadata_only_custody"
+    },
+    {
+      "path": "deliveries/portable-handoff-eight/08_TASK_CHECKED.zip",
+      "bytes": 102091,
+      "sha256": "6c7bbab32265a323037703a720c7047c07ca23d7b8120036d760ba85e3f47737",
+      "status": "metadata_only_custody"
+    },
+    {
+      "path": "handoff/current-research-20261228.zip",
+      "bytes": 42583,
+      "sha256": "ff89abe9b232849bcff1f62fd7cb14bec5035490f1bc24e78a3eed13e71d28e0",
+      "status": "searched_readable_members",
+      "members": 13
+    },
+    {
+      "path": "papers/TeamBuilding-Governance-Prompt.pdf",
+      "bytes": 52140,
+      "sha256": "c2f48b8e781ee5d684e25f5b502bfdaa2be2579dd8df59a52f0b0a0263589f06",
+      "status": "searched_extracted_text"
+    },
+    {
+      "path": "papers/archive/Al-Betty-and-the-Outside-2026-11-25.pdf",
+      "bytes": 137206,
+      "sha256": "f0a5b771351d60a0cf207b68fdc341f58c4b1a14f1faeb6626b9de3cb7489525",
+      "status": "searched_extracted_text"
+    },
+    {
+      "path": "papers/archive/Empirical-Al-Betty-and-the-Outside-2026-11-27.pdf",
+      "bytes": 77714,
+      "sha256": "1cbe17e9a69f8029b6cbd5213296400889f99d5b878a0234ea04c430cbef22a3",
+      "status": "searched_extracted_text"
+    },
+    {
+      "path": "papers/archive/snapshots/Al-Betty-and-the-Outside-supplied-state-2026-11-27.zip",
+      "bytes": 195244,
+      "sha256": "9ad74f6bc63c8a553e3e87c99371f397f2d2f7c25ac2dd9040764808957348f6",
+      "status": "searched_readable_members",
+      "members": 81
+    },
+    {
+      "path": "papers/archive/snapshots/Al-Betty-and-the-Outside-supplied-state-2026-11-27.zip!/Al-Betty-and-the-Outside/papers and documents/Empirical-Al-Betty-and-the-Outside.pdf",
+      "bytes": 64116,
+      "sha256": "3f321d8c30d7d6d3a7281423197ee2ce3fdd0efc625f6e45c9c56ec1c9a80212",
+      "status": "searched_extracted_text"
+    },
+    {
+      "path": "papers/archive/snapshots/Al-Betty-and-the-Outside-supplied-state-2026-11-27.zip!/Al-Betty-and-the-Outside/papers and documents/TeamBuilding-Governance-Prompt.pdf",
+      "bytes": 33408,
+      "sha256": "fba6f77573b7b051fa2c2719db100d479c4eb9f206730185420233d2f56c9202",
+      "status": "searched_extracted_text"
+    },
+    {
+      "path": "papers/archive/snapshots/Al-Betty-and-the-Outside-supplied-state-2026-11-27.zip!/Al-Betty-and-the-Outside/test_x/runs/Test-Willow-27e9a4197734/record.zip.asc",
+      "bytes": 17189,
+      "sha256": "0b55968086e2d02abe35895c5fddf7a99d532201a0569ee272e270feb48a2374",
+      "status": "metadata_only_custody"
+    },
+    {
+      "path": "studies/portable-handoff-01/participant-kits/CAST_CHECKED.zip",
+      "bytes": 109422,
+      "sha256": "c3ab73df2c2635974be047c516c35eb83bb09cfc56ae9bd1b6bb9cc75be9d881",
+      "status": "metadata_only_custody"
+    },
+    {
+      "path": "studies/portable-handoff-01/participant-kits/CAST_RAW.zip",
+      "bytes": 78086,
+      "sha256": "783c73e8852c473542dbd8b2e7fb9b2785d60fcdc2b15e91844f43e38867a0cb",
+      "status": "metadata_only_custody"
+    },
+    {
+      "path": "studies/portable-handoff-01/participant-kits/TASK_CHECKED.zip",
+      "bytes": 101241,
+      "sha256": "212e7912524188ac1db0805cbc4f9341e06878132dcdf2a3b5c7b62cc19bdf4f",
+      "status": "metadata_only_custody"
+    },
+    {
+      "path": "studies/portable-handoff-01/participant-kits/TASK_RAW.zip",
+      "bytes": 69911,
+      "sha256": "19d3a92f343d6b31a33e79252c056357d1900548490178d79f2059c5453be895",
+      "status": "metadata_only_custody"
+    },
+    {
+      "path": "test_x/runs/Test-Orchid-80b6b8c0c370/record.zip.asc",
+      "bytes": 17059,
+      "sha256": "2a993965fe2a6576e1afa4bdad812e6f5ac89cc90abc84f8123b8ba62d088d24",
+      "status": "metadata_only_custody"
+    },
+    {
+      "path": "test_x/runs/Test-Willow-27e9a4197734/audited-supplied-record.zip.asc",
+      "bytes": 17193,
+      "sha256": "b2cc1d0aff8827ecb6debcd1fcc14292cd58fca359e26a569d81dd42592f4145",
+      "status": "metadata_only_custody"
+    },
+    {
+      "path": "test_x/runs/Test-Willow-27e9a4197734/record.zip.asc",
+      "bytes": 17189,
+      "sha256": "0b55968086e2d02abe35895c5fddf7a99d532201a0569ee272e270feb48a2374",
+      "status": "metadata_only_custody"
+    }
+  ],
+  "matches": [],
+  "not_searched": []
+}

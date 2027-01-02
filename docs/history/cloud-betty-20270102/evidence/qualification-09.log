@@ -1,0 +1,13 @@
+test_archive_does_not_accept_unsafe_member_paths (test_cast_loop.CastLoopTests.test_archive_does_not_accept_unsafe_member_paths) ... ok
+test_current_record_is_consistent (test_cast_loop.CastLoopTests.test_current_record_is_consistent) ... ok
+test_first_reviewer_mismatches_are_retained (test_cast_loop.CastLoopTests.test_first_reviewer_mismatches_are_retained) ... ok
+test_manifest_rejects_changed_and_unlisted_bytes (test_cast_loop.CastLoopTests.test_manifest_rejects_changed_and_unlisted_bytes) ... ok
+test_native_replay_does_not_fill_pilot (test_cast_loop.CastLoopTests.test_native_replay_does_not_fill_pilot) ... ok
+test_runtime_artifact_digest_uses_canonical_json_text (test_cast_loop.CastLoopTests.test_runtime_artifact_digest_uses_canonical_json_text) ... ok
+test_software_seats_do_not_erase_outer_ai_relay (test_cast_loop.CastLoopTests.test_software_seats_do_not_erase_outer_ai_relay) ... ok
+test_unresolved_output_cannot_be_marked_verified (test_cast_loop.CastLoopTests.test_unresolved_output_cannot_be_marked_verified) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK

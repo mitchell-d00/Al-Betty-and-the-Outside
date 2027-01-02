@@ -1,3 +1,30 @@
+# Current BOA archive-core update — 2 January 2027
+
+Mitchell authorized recording cloud Betty use, updating BOA documentation, and
+implementing archive-agnostic read/don't-read and write/don't-write gates. He
+identified the earlier MPLPB gates as the portable starting point. The source
+baseline is main `c9c502b1c0f341f1d3319af2d3e7064a070e940e` (merged PR15).
+
+Current entry: [archive contract](docs/ARCHIVE-ORCHESTRATION.md), [cloud Betty](docs/CLOUD-BETTY.md),
+[dated source/archive review](docs/history/cloud-betty-20270102/README.md).
+The implementation reuses three unchanged MPLPB-Swarm modules, retaining their
+MIT notice and upstream Git/blob/SHA-256 identities. New BOA code supplies exact
+read/write grants, Memory/SQLite adapters, metadata/body separation, version
+preconditions, actual readback and a durable no-redispatch journal. Host access,
+identity binding and verifier/reference protection remain explicit assumptions.
+
+This is direct continuing-Al implementation and source review. No new Betty
+worker, independent reviewer, comparative study or participant slot was launched.
+The current prompt/docs describe the general archive method and this implemented
+subset; they do not claim every backend or host is qualified. See the new
+qualification receipt for actual tests, demo, source pins and remaining limits.
+Earlier handoffs and all historical outcomes are retained below unchanged.
+
+Next owner: Mitchell and Al; inspect the exact tested head and choose a specific
+new backend or authorized worker integration after reviewing the retained limits.
+
+---
+
 # Current research documentation refresh — 28 December 2026
 
 Mitchell asked to update Synthetic-Users and Al-Betty-and-the-Outside to current research. This is direct continuing-Al maintenance under that direction, not a fresh independent review or a Test X assignment. Recovery selected the latest created PR14 (merged), checked default main `9338b7d0b44807047ab99f214a1380412cd061fb` and kept its earlier handoff below unchanged.

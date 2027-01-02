@@ -95,5 +95,15 @@
     "sources": "docs/research/current-research-20261228/SOURCES.json",
     "as_of": "2026-12-28",
     "scope": "Existing evidence crosswalk; no new participant or native benchmark execution."
-  }
+  },
+  "method_updates": [
+    {
+      "id": "cloud-betty-archive-core-20270102",
+      "path": "docs/history/cloud-betty-20270102/README.md",
+      "contract": "docs/ARCHIVE-ORCHESTRATION.md",
+      "sources": "docs/history/cloud-betty-20270102/sources.json",
+      "qualification": "docs/history/cloud-betty-20270102/qualification.json",
+      "status": "native_component_update_not_new_ai_trial"
+    }
+  ]
 }

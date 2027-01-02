@@ -1,5 +1,6 @@
 """Rebuild the two current PDF documents; never rewrite the historical PDF/ZIP."""
 
+import argparse
 import os
 from pathlib import Path
 import re
@@ -42,11 +43,19 @@ def pdf_text(source):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--document', choices=('all', 'governance', 'empirical'), default='all')
+    args = parser.parse_args()
     with tempfile.TemporaryDirectory(prefix="teambuilding-font-cache-") as cache:
         environment = dict(os.environ, SOURCE_DATE_EPOCH="1795737600", XDG_CACHE_HOME=cache)
         header = Path(cache) / "layout.tex"
         header.write_text(r"\usepackage{needspace}" + "\n", encoding="utf-8")
         for name, title in SOURCES:
+            governance = name == 'papers/TeamBuilding-Governance-Prompt.md'
+            if args.document != 'all' and (args.document == 'governance') != governance:
+                continue
+            date = '2 January 2027' if governance else '27 November 2026'
+            environment['SOURCE_DATE_EPOCH'] = '1798848000' if governance else '1795737600'
             source = ROOT / name
             command = [
                 "pandoc", "--from=markdown+smart", "--standalone", "--pdf-engine=xelatex",
@@ -55,7 +64,7 @@ def main():
                 "-V", "mainfont=DejaVu Serif", "-V", "monofont=DejaVu Sans Mono",
                 "-V", "colorlinks=true", "-V", "urlcolor=blue",
                 "-M", f"title={title}", "-M", "author=Mitchell D. McPhetridge",
-                "-M", "date=27 November 2026", "--output", str(source.with_suffix(".pdf")),
+                "-M", f"date={date}", "--output", str(source.with_suffix(".pdf")),
             ]
             subprocess.run(command, input=pdf_text(source), text=True, cwd=ROOT,
                            env=environment, check=True)

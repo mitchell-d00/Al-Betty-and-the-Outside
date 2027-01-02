@@ -24,3 +24,16 @@ no authority to launch a new study, mutate another project or fill a pilot slot.
 Read [README.md](README.md), [HANDOFF.md](HANDOFF.md), and the relevant evidence before continuing. [The workflow guide](docs/WORKFLOW.md) defines Al, Betty, and Outside. Start with Al for an existing project with an artifact to inspect. Start with Betty for an initial build and leave an Al note. Mitchell directs repository actions. Use the [Al Notes channel](al-notes/README.md) for versioned advice and Betty acknowledgments. Check Mitchell’s direction separately.
 
 Before extending the experiments, read [the current experiment record](experiments/README.md). Preserve existing sealed inputs and raw results when a change motivates a new packet. Run `python -B experiments/run.py` before handing off a change to the checked rules or runner. Give the exact tested revision, checks, open state, and question for Al in the next report.
+
+## Portable archive orchestration
+
+For ordinary development, read [the archive contract](docs/ARCHIVE-ORCHESTRATION.md)
+and [cloud Betty record](docs/CLOUD-BETTY.md). BOA targets any readable/writable
+archive; Git is this repository's publication adapter. Permission, source
+eligibility, conditional effects and observation remain separate. Reuse the
+pinned MPLPB subset rather than presenting its classification filter as access
+control. Keep original upstream files and MIT notice byte-identical. Native
+core changes require `python -B -m unittest discover -s tests -p 'test_*.py' -v`
+and a fresh demo output directory. No new model worker/study is implied. A
+continuing coordinator or inherited-context subagent supplies no independent
+review merely by changing its name. Host protection remains separately scoped.
