@@ -19,6 +19,10 @@ CAS, readback and retained uncertainty. The native tests and demo are not live
 Betty cycles, independent adjudication or replacements for prior Cast results.
 A provider worker/scheduler and additional archive adapters remain unimplemented.
 
+## Paper publication and long-task observation · 2 January 2027
+
+[Source-linked operational record](notes/paper-publication-continuity-20270102.md) records both paper merges, recovered task obligations, actual workspace publication audit, safe cleanup and retained first stops. It is a continuing-Al observation under maintainer direction, not a new fresh-context comparison or independent witness.
+
 ## Current research update · 28 December 2026
 
 [Current crosswalk](../research/current-research-20261228/README.md) links the native 5,096-case revisit, already available retention-v2 checks, completed earlier Cast turns, snapshot recovery results and seven remaining questions. The [dated native receipt](notes/native-stress-revisit-20261228.md) registers existing published native evidence; this documentation update reruns no native benchmark and fills no AI/pilot slot. [Synthetic Users](https://github.com/mitchell-d00/Synthetic-Users) provides the corresponding tester/automation entry.

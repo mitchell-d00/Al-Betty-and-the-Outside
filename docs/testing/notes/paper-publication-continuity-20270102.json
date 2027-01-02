@@ -1,0 +1,381 @@
+{
+  "schema": "boa-operational-continuity-observation-v1",
+  "id": "paper-publication-continuity-20270102",
+  "observed_utc": "2027-01-02T15:43:31.521861+00:00",
+  "scope": "One maintainer-directed continuing-Al paper/publication/workspace task. No new Betty/Outside context, matched experiment, independent replication or provider telemetry.",
+  "maintainer_observation": "Maintainer identified the long task as an informal whole-artifact/context-continuity observation and agreed to retain drift/corrections alongside results.",
+  "goal_outcomes": {
+    "new_boa_paper_pdf_source_zip": "completed; 11-page paper and byte-verified package",
+    "boa_publication": {
+      "merged": true,
+      "url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/pull/17",
+      "merge_sha": "ac8a4bd8cdce01ceb6d0a0a2d76cd10b15db5772",
+      "tested_head": "bf76ab9fa2a48170517335aae49af2ff2efa94db",
+      "tested_tree": "59b96b1838d2f6909ca4d1f9f44e6776a3e500d2",
+      "merge_tree": "59b96b1838d2f6909ca4d1f9f44e6776a3e500d2",
+      "checks": "Both candidate replay checks passed"
+    },
+    "btests_publication": {
+      "merged": true,
+      "url": "https://github.com/mitchell-d00/B-Tests/pull/37",
+      "merge_sha": "624aceea7e00399bf139a691105f6920222d2e97",
+      "tested_head": "fd65883d512f35411e49629652fcd471cfaf91e2",
+      "tested_tree": "02137dfd950d2ac98e7690725ec21be24020ad97",
+      "merge_tree": "02137dfd950d2ac98e7690725ec21be24020ad97",
+      "checks": [
+        {
+          "id": 165117802803,
+          "name": "native-comparison",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/mitchell-d00/B-Tests/actions/runs/53314782254/job/165117802803"
+        },
+        {
+          "id": 165109796583,
+          "name": "native-comparison",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/mitchell-d00/B-Tests/actions/runs/53314790086/job/165109796583"
+        },
+        {
+          "id": 165109796449,
+          "name": "offline-unit-tests",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/mitchell-d00/B-Tests/actions/runs/53314790091/job/165109796449"
+        },
+        {
+          "id": 165109771965,
+          "name": "offline-unit-tests",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/mitchell-d00/B-Tests/actions/runs/53314782825/job/165109771965"
+        },
+        {
+          "id": 165109770440,
+          "name": "paired-mplpb",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/mitchell-d00/B-Tests/actions/runs/53314782252/job/165109770440"
+        }
+      ],
+      "historical_first_failure_retained": true
+    },
+    "matching_cross_repository_paper_zip_bytes": true,
+    "workspace_audit": {
+      "git_checkouts_at_capture": 65,
+      "owned_public_unique_heads": 45,
+      "public_repositories": 14,
+      "dirty_partial_checkouts_preserved": 10
+    },
+    "safe_cleanup": {
+      "worktrees_removed": 6,
+      "observed_reclaimed_bytes": 2136014848,
+      "all_git_refs_unchanged_during_removal": true,
+      "local_blobs_retained": true,
+      "force_used": false
+    }
+  },
+  "published_head_objects": [
+    {
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "head": "e71ec20cae3eb1b0f685fccbe08efe4bb72ca871"
+    },
+    {
+      "repository": "mitchell-d00/B-Tests",
+      "head": "d4b6962b964595b234b82762d34b2ef6662a7677"
+    },
+    {
+      "repository": "mitchell-d00/B-Tests",
+      "head": "38647a7b5315effa1349457dfbd198bcc44f6807"
+    },
+    {
+      "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+      "head": "bf76ab9fa2a48170517335aae49af2ff2efa94db"
+    },
+    {
+      "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+      "head": "8a688e6d1dac3d5759e6d2a65b4e04094c4d5dfa"
+    },
+    {
+      "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+      "head": "ecb5e721be4093f66b3531c20ae0be79380643be"
+    },
+    {
+      "repository": "mitchell-d00/B-Tests",
+      "head": "fd65883d512f35411e49629652fcd471cfaf91e2"
+    },
+    {
+      "repository": "mitchell-d00/B-Tests",
+      "head": "cc4dc3f0baff23fc90261957c0ec016c3dc1935b"
+    },
+    {
+      "repository": "mitchell-d00/B-Tests",
+      "head": "d58ebbec2df53069d5dc11086f41a6de3bda24eb"
+    },
+    {
+      "repository": "mitchell-d00/B-Tests",
+      "head": "96872a62e5e3264f1a4efea4a66d6b86dee9793c"
+    },
+    {
+      "repository": "mitchell-d00/B-Tests",
+      "head": "856b8d55f26a24e609ab1110b20c3496f3a07292"
+    },
+    {
+      "repository": "mitchell-d00/B-Tests",
+      "head": "21f7aed0fd0e8a2f286a6786c60698f60cbf62e8"
+    },
+    {
+      "repository": "mitchell-d00/B-Tests",
+      "head": "26ee769f55fbb2e9ec8f0c53db2ee44898ca9997"
+    },
+    {
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "head": "252ccc5f636ea17b994d4c429dc9b89db44f712d"
+    },
+    {
+      "repository": "mitchell-d00/B-Tests",
+      "head": "684e5a33ef61caf7926c6870dbd7fb18d7f1c6af"
+    },
+    {
+      "repository": "mitchell-d00/B-Tests",
+      "head": "5207e821b47527a070e6afe6165fdead19aa0102"
+    },
+    {
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "head": "7a2ae5b6600e5d803924133dacd87a42f9fa32d9"
+    },
+    {
+      "repository": "mitchell-d00/SMART-LOCAL-MPLPB-A-Retrieval-Bounded-Front-End-for-a-Local-Web",
+      "head": "244465807977933a04b42cf6ab43b7898c89ea17"
+    },
+    {
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "head": "cc3eba2a81fa6643de42b76972c12aa8b4718523"
+    },
+    {
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "head": "cd233246032740ba3e219a4c5659a9310c30d5aa"
+    },
+    {
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "head": "244ac4ed1bd6b20488c21349ee3afbed680b3e5a"
+    },
+    {
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "head": "b765ca8272066cb4755a56ef1402a5e38488c8c1"
+    },
+    {
+      "repository": "mitchell-d00/emergence-lab",
+      "head": "f440d645ff5871667ada5a199854e0bc5a32b412"
+    },
+    {
+      "repository": "mitchell-d00/emergence-lab",
+      "head": "29da4fd56ed4216fe8427b43b6403b3dc6a27340"
+    },
+    {
+      "repository": "mitchell-d00/ghidra-browser-lab",
+      "head": "bf9c38edc11dc3f1ab452cfc4bd3e95cd29d5ede"
+    },
+    {
+      "repository": "mitchell-d00/mplpb-residual-experiment",
+      "head": "5ad151d8a009abdbe4cd394691754d8450c8ea28"
+    },
+    {
+      "repository": "mitchell-d00/portable-evidence-runtime",
+      "head": "cb208f1aed324d233ca6f3d2e2fb876f7970fa72"
+    },
+    {
+      "repository": "mitchell-d00/scatter-sandbox-and-test-harness",
+      "head": "bf707940ba9a0b8e7df1555088b09f379e524d7e"
+    },
+    {
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "head": "3ff6fb56444e300c29a6e52d6a78d78d0e84dba0"
+    },
+    {
+      "repository": "mitchell-d00/Mitchell-D-Checkers",
+      "head": "3de3e1d8a23cefd5ccb62b6c3c3a1851e8028c20"
+    },
+    {
+      "repository": "mitchell-d00/Mitchell-Tech-V120.2-A-self-teaching-scientific-and-graphing-calculator-",
+      "head": "d6f6ccb4fddf11890c0b6b5aaa510157e7308ac6"
+    },
+    {
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "head": "bd60fc7d460ae9324ef30c137ef037b45264f98f"
+    },
+    {
+      "repository": "mitchell-d00/OneOwner-powered-by-MPLPB",
+      "head": "fd22c597ea441e79724c9036315554ebb3d1861f"
+    },
+    {
+      "repository": "mitchell-d00/OneOwner-powered-by-MPLPB",
+      "head": "574341cc3d36d5c1375bd737333e41d31c6dfccf"
+    },
+    {
+      "repository": "mitchell-d00/OneOwner-powered-by-MPLPB",
+      "head": "4b28db7b5156f37fc75a2be0a1d8bdd9e3fec060"
+    },
+    {
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "head": "878341967a86c9cc7d46718d821c7f752886c57c"
+    },
+    {
+      "repository": "mitchell-d00/AI-Othello",
+      "head": "7660b1efcc4b2843741e89448ca7249ea4350369"
+    },
+    {
+      "repository": "mitchell-d00/B-Tests",
+      "head": "8c32797997f8ff5e9d76370051b1af89d4ce8b34"
+    },
+    {
+      "repository": "mitchell-d00/portable-evidence-runtime",
+      "head": "4beef2eac0e58b54d15a423ccdf5286f0c200f03"
+    },
+    {
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "head": "ee4383b11d68eaac2775238e3d92a8be50847d62"
+    },
+    {
+      "repository": "mitchell-d00/Al-Betty-and-the-Outside",
+      "head": "329e3a025a9a30459eee0661a74d1ad5586bcb5c"
+    },
+    {
+      "repository": "mitchell-d00/Synthetic-Users",
+      "head": "e52b4e1a7468b4e9f3e8e1d26af2a47d94b2887c"
+    },
+    {
+      "repository": "mitchell-d00/scatter-sandbox-and-test-harness",
+      "head": "0d73ec3ccdb9d81226cff29ec78b8089ab93e5db"
+    },
+    {
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "head": "cda5fc7849feb0f4776f96027f2c2f1883d804b1"
+    },
+    {
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "head": "69fad34329c13c099a0b9cf508ccf3012e122792"
+    }
+  ],
+  "publication_ci_first_failure": {
+    "schema": "boa-paper-native-ci-first-failure-v1",
+    "observed_utc": "2027-01-02T15:26:04.329747+00:00",
+    "candidate": "fd65883d512f35411e49629652fcd471cfaf91e2",
+    "failed_run": 53314782254,
+    "failed_attempt": 1,
+    "failed_job": 165109770916,
+    "failed_step": "Bundled historical components and adoption",
+    "native_source": "cc21ce300b5ec228c07fc77a149804fba6c89792",
+    "failed_suite": "networked",
+    "suite_tests": 61,
+    "source_changed": false,
+    "parallel_same_head_run": 53314790086,
+    "parallel_same_head_conclusion": "success",
+    "original_test_diagnostic": "Unavailable: the pinned original checker captures then discards per-test stdout/stderr, retaining only suite label/verdict.",
+    "root_cause": "UNRESOLVED; do not call this a proven infrastructure failure or a repaired native bug.",
+    "bounded_local_reproduction": {
+      "revision": "cc21ce300b5ec228c07fc77a149804fba6c89792",
+      "native_tree": "parts/networked",
+      "original_source_unmodified": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "exit_code": 0,
+          "seconds": 17.031210693000503
+        },
+        {
+          "attempt": 2,
+          "exit_code": 0,
+          "seconds": 17.07985537999957
+        },
+        {
+          "attempt": 3,
+          "exit_code": 0,
+          "seconds": 17.292663434999668
+        },
+        {
+          "attempt": 4,
+          "exit_code": 0,
+          "seconds": 17.240247504000763
+        },
+        {
+          "attempt": 5,
+          "exit_code": 0,
+          "seconds": 17.083868188999986
+        }
+      ],
+      "pinned_input_files_verified_unchanged_after_replays": 61
+    },
+    "retry_policy": "One rerun of failed job on same head; no native source, expected result or acceptance-rule change.",
+    "retry_status": "requested",
+    "original_artifact_sha256": "3532709fa016fbddc2c12bfc914e9ff2779377790af88f4396fe4a658d4f873d",
+    "primary_scope": "Publication CI observation about an unchanged historical component, not a new live model/comparative study or a changed core-0.1 grade.",
+    "retry_status_at_first_record": "requested",
+    "retry_result": {
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "observed_utc": "2027-01-02T15:43:17.235361+00:00",
+      "job": 165117802803,
+      "url": "https://github.com/mitchell-d00/B-Tests/actions/runs/53314782254/attempts/2",
+      "summary_path": "evidence/paper-publication-ci-20270102/retry-components-summary.json",
+      "native_source_and_acceptance_rules_changed": false,
+      "first_failure_cause": "UNRESOLVED"
+    }
+  },
+  "retained_process_stops": [
+    "A new duplicate B-Tests checkout exceeded available storage; an existing clean checkout was reused, without deleting earlier work.",
+    "First paper render clipped an inline revision and used an undersized diagram; display/layout repairs and final bounding-box checks are recorded in the paper validation.",
+    "First workspace audit stdout was overlong because partial archived checkouts listed many deletions; the full inventory was gzip-retained with round-trip identity and summarized. No deletion list was pushed as source work.",
+    "One push CI historical-networked suite failed with only a summary; the parallel PR run and five unchanged local suite replays passed. First failure remains, and its cause is not established."
+  ],
+  "interpretation": "The stated task obligations were recovered, checkpointed and completed in this observed continuation. The record does not isolate a causal benefit of BOA or prove reliability across arbitrary context limits.",
+  "unmeasured": [
+    "exact context occupancy/compaction events",
+    "complete provider tokens/time/labor",
+    "counterfactual task performance without the artifact method",
+    "independent adjudication"
+  ],
+  "custody": {
+    "private_chat_transcripts_published": false,
+    "raw_workspace_inventory_published": false,
+    "private_held_unique_material_deleted": false,
+    "public_source_only": "Commit IDs and approved own summaries; raw local inventory remains with operator."
+  },
+  "cleanup_measurement_limit": "Observed available filesystem space on the shared host, not exclusive allocation accounting or an independent custody audit.",
+  "published_file_readback": {
+    "observed_utc": "2027-01-02T15:43:28.159715+00:00",
+    "checks": [
+      {
+        "repository": "Al-Betty-and-the-Outside",
+        "revision": "ac8a4bd8cdce01ceb6d0a0a2d76cd10b15db5772",
+        "path": "handoff/BOA_Archive_Orchestration_v1.0.zip",
+        "bytes": 257137,
+        "sha256": "d5894df94bfec97c68e51d22df4d489e709924a8536d5274677f3679aa186a54"
+      },
+      {
+        "repository": "Al-Betty-and-the-Outside",
+        "revision": "ac8a4bd8cdce01ceb6d0a0a2d76cd10b15db5772",
+        "path": "papers/boa-archive-orchestration-2027-01-02/BOA_Archive_Orchestration.pdf",
+        "bytes": 117203,
+        "sha256": "e3bf22703b6d124dd9109014d137bad465ecf3c0b5f2a1946ba2694605f87694"
+      },
+      {
+        "repository": "B-Tests",
+        "revision": "624aceea7e00399bf139a691105f6920222d2e97",
+        "path": "handoff/BOA_Archive_Orchestration_v1.0.zip",
+        "bytes": 257137,
+        "sha256": "d5894df94bfec97c68e51d22df4d489e709924a8536d5274677f3679aa186a54"
+      },
+      {
+        "repository": "B-Tests",
+        "revision": "624aceea7e00399bf139a691105f6920222d2e97",
+        "path": "papers/boa-archive-orchestration-2027-01-02/BOA_Archive_Orchestration.pdf",
+        "bytes": 117203,
+        "sha256": "e3bf22703b6d124dd9109014d137bad465ecf3c0b5f2a1946ba2694605f87694"
+      }
+    ],
+    "all_exact": true
+  }
+}
