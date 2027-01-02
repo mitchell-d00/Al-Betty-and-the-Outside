@@ -4,6 +4,8 @@
 papers, prior results and participant archives unopened until the first answer
 closes. The exercise is public; this is staged access, not technical blinding.
 
+**New adoption paper:** [BOA: Archive-Agnostic Orchestration for Human-Directed AI Work](boa-archive-orchestration-2027-01-02/README.md), version 1.0, 2 January 2027. [PDF](boa-archive-orchestration-2027-01-02/BOA_Archive_Orchestration.pdf) · [paper/adoption ZIP](../handoff/BOA_Archive_Orchestration_v1.0.zip). A new methods/software adoption synthesis with pinned examples and explicit evidence limits; not a new live-agent study.
+
 | Document | Location and status |
 | --- | --- |
 | *Al, Betty, and the Outside* · 25 November 2026 | [Original PDF](archive/Al-Betty-and-the-Outside-2026-11-25.pdf), unchanged historical methods paper |
