@@ -1,3 +1,11 @@
+# BOA adoption paper publication — 2 January 2027
+
+Mitchell requested a new appropriately titled paper from the prior paper, all major BOA evidence families and pinned examples, easy for people/machines to adopt with any archive. He explicitly authorized push and merge in BOA and B-Tests and requested a ZIP. The new edition is [BOA: Archive-Agnostic Orchestration for Human-Directed AI Work](papers/boa-archive-orchestration-2027-01-02/README.md). It cites merged core 3bb96df049b7bc5e6433e2d56a111a1e3aa7bc5c; native code, prior papers/grades and protected participant material remain unchanged.
+
+Current package includes the PDF/source, diagram, 21 pinned reference entries, short adoption guide, machine entry, assignment template, unchanged 0.1 core kit, checks and hashes. Qualification belongs to its stated source/cases; this is no new live AI trial or independent review. Academia.edu upload remains with Mitchell. Publication and the subsequent workspace pending-work audit/safe space reclamation have separate receipts; do not drop the latter obligation after the paper is merged.
+
+---
+
 # Current BOA archive-core update — 2 January 2027
 
 Mitchell authorized recording cloud Betty use, updating BOA documentation, and

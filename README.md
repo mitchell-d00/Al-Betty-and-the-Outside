@@ -21,6 +21,9 @@ Its public self-administered results are separate from the sealed A/B study.
 
 <!-- end: participant entry -->
 
+**New paper · 2 January 2027:** [BOA: Archive-Agnostic Orchestration for Human-Directed AI Work](papers/boa-archive-orchestration-2027-01-02/README.md) — [PDF](papers/boa-archive-orchestration-2027-01-02/BOA_Archive_Orchestration.pdf), [complete adoption ZIP](handoff/BOA_Archive_Orchestration_v1.0.zip), and [machine-readable entry](papers/boa-archive-orchestration-2027-01-02/adoption.json). New synthesis and adoption guide; historical results keep their separate scopes.
+
+
 **Current BOA · 2 January 2027:** [archive-agnostic orchestration and executable gates](docs/ARCHIVE-ORCHESTRATION.md), [cloud Betty method and witness boundary](docs/CLOUD-BETTY.md), and [dated archive/source record](docs/history/cloud-betty-20270102/README.md). The portable core includes real pinned MPLPB-Swarm gates, independent read/write grants, Memory/SQLite adapters, version-conditional writes and actual readback. It runs offline with Python 3.10+; a new unattended model worker is not installed. [Current governance prompt](papers/TeamBuilding-Governance-Prompt.md) · [PDF](papers/TeamBuilding-Governance-Prompt.pdf) · [portable core ZIP](deliveries/BOA-Archive-Core-0.1.zip).
 
 ```sh
